@@ -5,6 +5,7 @@ import { v2Href } from "@/components/v2/v2-nav-data";
 import V2HeroCanvas from "@/components/v2/V2HeroCanvas";
 import V2Reveal from "@/components/v2/V2Reveal";
 import V2Manifest from "@/components/v2/V2Manifest";
+import V2Strike from "@/components/v2/V2Strike";
 import V2Beliefs from "@/components/v2/V2Beliefs";
 
 export const metadata: Metadata = {
@@ -60,9 +61,7 @@ export default function V2About() {
 
       <section className="v2-ab-sec">
         <p className="v2-chapter-kicker">What we refuse to do</p>
-        <ul className="v2-ab-no">
-          {NO.map((t, i) => (<li key={t} style={{ ["--d" as string]: `${i * 0.18}s` }}><s>{t}</s></li>))}
-        </ul>
+        <V2Strike items={NO} />
       </section>
 
       <section className="v2-ab-sec">
