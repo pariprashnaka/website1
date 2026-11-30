@@ -6,6 +6,8 @@ export type ReelSlide = { n: number; title: string; caption: string; src?: strin
 export default function V2ProductReel({ name, slides }: { name: string; slides: ReelSlide[] }) {
   const items = slides.filter((s) => s.src);
   const [i, setI] = useState(0);
+  const [prev, setPrev] = useState(-1);
+  const go = useCallback((n: number) => { setI((c) => { setPrev(c); return n; }); }, []);
   const [hold, setHold] = useState(false);
   const [vis, setVis] = useState(false);
   const [reduce, setReduce] = useState(false);
@@ -24,9 +26,9 @@ export default function V2ProductReel({ name, slides }: { name: string; slides: 
   const dur = items[i]?.tall ? 6200 : 3200;
   useEffect(() => {
     if (!vis || hold || reduce || items.length < 2) return;
-    const t = setTimeout(() => setI((x) => (x + 1) % items.length), dur);
+    const t = setTimeout(() => go((i + 1) % items.length), dur);
     return () => clearTimeout(t);
-  }, [i, vis, hold, reduce, items.length, dur]);
+  }, [i, vis, hold, reduce, items.length, dur, go]);
 
   const measure = useCallback((img: HTMLImageElement) => {
     const st = stage.current;
@@ -51,7 +53,7 @@ export default function V2ProductReel({ name, slides }: { name: string; slides: 
               src={s.src ?? undefined}
               alt={`${name}: ${s.title}`}
               loading={k === 0 ? "eager" : "lazy"}
-              className={`v2-reel-img${s.tall ? " tall" : ""}${k === i ? " on" : ""}`}
+              className={`v2-reel-img${s.tall ? " tall" : ""}${k === i ? " on" : k === prev ? " prev" : ""}`}
               style={s.tall && k === i && !hold ? { animationDuration: `${dur}ms` } : undefined}
               onLoad={(e) => s.tall && measure(e.currentTarget)}
             />
@@ -60,7 +62,7 @@ export default function V2ProductReel({ name, slides }: { name: string; slides: 
         <ol className="v2-reel-seg" aria-label={`${name} walkthrough`}>
           {items.map((s, k) => (
             <li key={s.n}>
-              <button type="button" aria-label={s.title} aria-current={k === i} onClick={() => { setI(k); setHold(true); }} className={k < i ? "done" : k === i ? "on" : ""}>
+              <button type="button" aria-label={s.title} aria-current={k === i} onClick={() => { go(k); setHold(true); }} className={k < i ? "done" : k === i ? "on" : ""}>
                 <i className={k === i && !hold && vis && !reduce ? "run" : ""} style={k === i && !hold && vis && !reduce ? { animationDuration: `${dur}ms` } : undefined} />
               </button>
             </li>

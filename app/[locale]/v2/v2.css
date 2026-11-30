@@ -1049,3 +1049,14 @@ html:has(.v2-root), body:has(.v2-root) { overflow-x: clip; }
 .v2-reel-seg button.on i { width: 100%; opacity: .4; }
 .v2-reel-seg button i.run { width: 0; opacity: 1; animation: v2reelbar linear forwards; }
 @media (max-width: 700px) { .v2-reel-tag { left: 8px; top: 8px; font-size: 12px; } }
+
+/* reel v3: clean crossfade, outgoing stays beneath */
+.v2-reel-img { filter: none !important; transition: opacity .7s ease; transform: scale(1.015); z-index: 0; }
+.v2-reel-img.prev { opacity: 1; z-index: 1; transform: scale(1); transition: none; }
+.v2-reel-img.on { opacity: 1; z-index: 2; transform: scale(1); animation: v2reelin .7s ease both; }
+.v2-reel-img.tall { transform: translate(-50%, 0); }
+.v2-reel-img.tall.prev { transform: translate(-50%, var(--pan, 0px)); }
+.v2-reel-img.tall.on { animation: v2reelpan 6.2s ease-in-out both; }
+@keyframes v2reelin { from { opacity: 0; transform: scale(1.02); } to { opacity: 1; transform: scale(1); } }
+.v2-reel-img.tall.on { animation-name: v2reelpan; }
+@keyframes v2reelpan { 0% { opacity: 0; transform: translate(-50%, 0); } 11%, 14% { opacity: 1; transform: translate(-50%, 0); } 88%, 100% { opacity: 1; transform: translate(-50%, var(--pan, 0px)); } }
