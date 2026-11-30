@@ -52,6 +52,14 @@ export default function V2UseCasesPage() {
         </p>
       </section>
 
+      <section className="v2-chapter v2-chapter--video v2-book-chapter" data-reveal>
+        <V2LazyVideo className="v2-chapter-video" src="/videos/usecases-book.mp4" />
+        <div className="v2-chapter-scrim" />
+        <p className="v2-chapter-kicker">The library</p>
+        <h2 className="v2-chapter-h2">Every problem is a <em>book.</em></h2>
+        <p className="v2-lead">Pick one. Read how it ended.</p>
+      </section>
+
       <V2UseCaseLibrary books={books} />
 
       <details className="v2-lib-seo v2-lib-fold">
