@@ -41,8 +41,8 @@ export default function V2About() {
         <div className="v2-chapter-scrim" />
         <div className="v2-contact-inner">
           <p className="v2-chapter-kicker">About</p>
-          <h1 className="v2-page-h1">Software that<br /><em>fits you.</em></h1>
-          <p className="v2-page-sub">Built in Buxar, Bihar, for businesses the big platforms forgot.</p>
+          <h1 className="v2-page-h1">We are here<br /><em>for everyone.</em></h1>
+          <p className="v2-page-sub">Whatever you do, whatever you sell, wherever you work. If you run a business, we build software that fits it. From Buxar, Bihar.</p>
         </div>
       </section>
 
