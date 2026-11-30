@@ -6,6 +6,7 @@
 import { Instrument_Serif } from "next/font/google";
 import V2Nav from "@/components/v2/V2Nav";
 import V2Footer from "@/components/v2/V2Footer";
+import V2Concierge from "@/components/v2/V2Concierge";
 import "../../globals.css";
 import "./v2.css";
 
@@ -23,6 +24,7 @@ export default function V2Layout({ children }: { children: React.ReactNode }) {
       <V2Nav />
       {children}
       <V2Footer />
+      <V2Concierge />
     </div>
   );
 }
