@@ -43,7 +43,7 @@ export default function V2ProductReel({ name, slides }: { name: string; slides: 
       <div className="v2-rl-frame">
         <div className="v2-shot-bar"><i /><i /><i /><span>{name}</span></div>
         <div className="v2-rl-stage" ref={stage}>
-          <div className="v2-rl-track" style={{ transform: `translateX(${14 - i * 76}%)` }}>
+          <div className="v2-rl-track" style={{ transform: `translateX(${-i * 100}%)` }}>
             {items.map((s, k) => (
               <figure key={s.n} className={`v2-rl-card${k === i ? " act" : ""}${s.tall ? " tall" : ""}`} onClick={() => { setI(k); setHold(true); }}>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
