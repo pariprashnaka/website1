@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import V2LazyVideo from "@/components/v2/V2LazyVideo";
 import { Link } from "@/i18n/navigation";
 import { products } from "@/lib/content";
 import { v2Href } from "@/components/v2/v2-nav-data";
@@ -39,7 +40,9 @@ export default function V2UseCasesPage() {
   return (
     <main>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
-      <section className="v2-page-hero">
+      <section className="v2-page-hero v2-chapter--video">
+        <V2LazyVideo className="v2-chapter-video v2-svc-vid v2-pl-vid" src="/videos/problem-library-hero.mp4" />
+        <div className="v2-chapter-scrim" />
         <p className="v2-chapter-kicker">Use cases</p>
         <h1 className="v2-page-h1">
           The Problem<br /><em>Library.</em>

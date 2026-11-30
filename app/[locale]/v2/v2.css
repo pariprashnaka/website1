@@ -1108,3 +1108,5 @@ html:has(.v2-root), body:has(.v2-root) { overflow-x: clip; }
 @media (max-width: 760px) { .v2-svc-vid { display: block; } }
 .v2-page-hero.v2-chapter--video:not(.v2-product-hero) .v2-chapter-scrim { opacity: .35; }
 .v2-svc-vid { opacity: 1; }
+.v2-pl-vid { filter: grayscale(1) brightness(.3) contrast(1.15); }
+.v2-pl-vid ~ .v2-chapter-scrim { opacity: .6 !important; }
