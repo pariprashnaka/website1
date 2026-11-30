@@ -21,7 +21,7 @@ export default function V2ProductReel({ name, slides }: { name: string; slides: 
     return () => io.disconnect();
   }, []);
 
-  const dur = items[i]?.tall ? 6400 : 3000;
+  const dur = items[i]?.tall ? 4200 : 3000;
   const run = !hold && vis && !reduce;
   useEffect(() => {
     if (!run || items.length < 2) return;
