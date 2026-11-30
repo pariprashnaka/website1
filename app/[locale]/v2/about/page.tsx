@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Link } from "@/i18n/navigation";
 import { foundingNote, values, whyUs, products, services, process } from "@/lib/content";
 import { v2Href } from "@/components/v2/v2-nav-data";
-import V2HeroCanvas from "@/components/v2/V2HeroCanvas";
+import V2LazyVideo from "@/components/v2/V2LazyVideo";
 import V2Reveal from "@/components/v2/V2Reveal";
 import V2Manifest from "@/components/v2/V2Manifest";
 import V2Strike from "@/components/v2/V2Strike";
@@ -37,7 +37,8 @@ export default function V2About() {
     <main>
       <V2Reveal />
       <section className="v2-contact-hero">
-        <V2HeroCanvas />
+        <V2LazyVideo className="v2-chapter-video v2-svc-vid v2-pl-vid" src="/videos/about-hero.mp4" />
+        <div className="v2-chapter-scrim" />
         <div className="v2-contact-inner">
           <p className="v2-chapter-kicker">About</p>
           <h1 className="v2-page-h1">Software that<br /><em>fits you.</em></h1>
