@@ -41,7 +41,7 @@ export default function V2UseCasesPage() {
     <main>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
       <section className="v2-page-hero v2-chapter--video">
-        <V2LazyVideo className="v2-chapter-video v2-svc-vid v2-pl-vid" src="/videos/problem-library-hero.mp4" />
+        <V2LazyVideo className="v2-chapter-video v2-svc-vid v2-pl-vid" src="/videos/usecases-book.mp4" />
         <div className="v2-chapter-scrim" />
         <p className="v2-chapter-kicker">Use cases</p>
         <h1 className="v2-page-h1">
@@ -50,14 +50,6 @@ export default function V2UseCasesPage() {
         <p className="v2-page-sub">
           {books.length} real operational headaches that SystemFriendly <span className="v2-labs">Labs</span> has solved for Indian businesses. Pick a book, read how it ended, and try to collect them all.
         </p>
-      </section>
-
-      <section className="v2-chapter v2-chapter--video v2-book-chapter" data-reveal>
-        <V2LazyVideo className="v2-chapter-video" src="/videos/usecases-book.mp4" />
-        <div className="v2-chapter-scrim" />
-        <p className="v2-chapter-kicker">The library</p>
-        <h2 className="v2-chapter-h2">Every problem is a <em>book.</em></h2>
-        <p className="v2-lead">Pick one. Read how it ended.</p>
       </section>
 
       <V2UseCaseLibrary books={books} />
