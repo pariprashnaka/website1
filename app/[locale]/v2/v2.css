@@ -1117,3 +1117,4 @@ html:has(.v2-root), body:has(.v2-root) { overflow-x: clip; }
 .v2-blog-vid { filter: brightness(.22) contrast(1.1); }
 .v2-cs-vid { filter: brightness(.38) contrast(1.1); object-position: 75% center; }
 @media (max-width: 760px) { .v2-contact-inner { text-align: center; } .v2-contact-hero { justify-content: center; } }
+@media (max-width: 760px) { .v2-cs-vid { object-position: 45% center; } }
