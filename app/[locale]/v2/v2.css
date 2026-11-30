@@ -1032,3 +1032,20 @@ html:has(.v2-root), body:has(.v2-root) { overflow-x: clip; }
 .v2-reel-cap strong { color: #fff; font-weight: 500; }
 @media (max-width: 700px) { .v2-reel-stage { aspect-ratio: 4 / 3; } .v2-reel-img.tall { width: 78%; } .v2-reel-steps button { font-size: 13px; padding: 9px 13px 11px; } }
 @media (prefers-reduced-motion: reduce) { .v2-reel-img, .v2-reel-img.on, .v2-reel-img.tall.on { animation: none; transition: opacity .2s; } .v2-reel-cap { animation: none; } }
+
+/* reel: single-slot flow */
+.v2-reel-img { transition: opacity .55s ease, transform .7s cubic-bezier(.2,.7,.2,1), filter .55s; transform: translateX(4%) scale(1.03); filter: blur(6px); }
+.v2-reel-img.on { transform: none; filter: none; animation: v2reelzoom 3.4s ease-out both; }
+.v2-reel-img.tall { transform: translate(-50%, 6%) scale(1.02); }
+.v2-reel-img.tall.on { filter: none; animation: v2reelpan 6.2s ease-in-out both; }
+.v2-reel-tag { position: absolute; z-index: 3; left: 14px; top: 14px; display: flex; align-items: center; gap: 10px; padding: 8px 14px 8px 8px; border-radius: 999px; background: rgba(12,12,14,.82); color: #fff; font-size: 13px; backdrop-filter: blur(10px); animation: v2belin .45s ease both; }
+.v2-reel-tag em { font-style: normal; font-size: 11px; letter-spacing: .1em; background: var(--v2-orange); color: #fff; border-radius: 999px; padding: 3px 8px; }
+.v2-reel-seg { list-style: none; margin: 0; padding: 12px 14px; display: flex; gap: 6px; background: #101012; }
+.v2-reel-seg li { flex: 1; }
+.v2-reel-seg button { display: block; width: 100%; height: 22px; padding: 0; border: 0; background: none; cursor: pointer; position: relative; }
+.v2-reel-seg button::before { content: ""; position: absolute; left: 0; right: 0; top: 10px; height: 3px; border-radius: 3px; background: rgba(255,255,255,.18); }
+.v2-reel-seg button.done::before { background: var(--v2-orange); }
+.v2-reel-seg button i { position: absolute; left: 0; top: 10px; height: 3px; border-radius: 3px; width: 0; background: var(--v2-orange); }
+.v2-reel-seg button.on i { width: 100%; opacity: .4; }
+.v2-reel-seg button i.run { width: 0; opacity: 1; animation: v2reelbar linear forwards; }
+@media (max-width: 700px) { .v2-reel-tag { left: 8px; top: 8px; font-size: 12px; } }

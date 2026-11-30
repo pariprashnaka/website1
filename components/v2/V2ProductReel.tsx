@@ -21,7 +21,7 @@ export default function V2ProductReel({ name, slides }: { name: string; slides: 
     return () => io.disconnect();
   }, []);
 
-  const dur = items[i]?.tall ? 9000 : 5200;
+  const dur = items[i]?.tall ? 6200 : 3200;
   useEffect(() => {
     if (!vis || hold || reduce || items.length < 2) return;
     const t = setTimeout(() => setI((x) => (x + 1) % items.length), dur);
@@ -40,20 +40,10 @@ export default function V2ProductReel({ name, slides }: { name: string; slides: 
   return (
     <div ref={root} className="v2-reel" onMouseEnter={() => setHold(true)} onMouseLeave={() => setHold(false)}>
       <div className="v2-reel-glow" aria-hidden="true" style={{ backgroundImage: `url(${cur.src})` }} />
-      <ol className="v2-reel-steps" aria-label={`${name} walkthrough`}>
-        {items.map((s, k) => (
-          <li key={s.n}>
-            <button type="button" className={k === i ? "on" : k < i ? "done" : ""} aria-current={k === i} onClick={() => { setI(k); setHold(true); }}>
-              <em>{String(k + 1).padStart(2, "0")}</em><span>{s.title}</span>
-              <i style={k === i && !hold && vis && !reduce ? { animationDuration: `${dur}ms` } : undefined} className={k === i && !hold && vis && !reduce ? "run" : ""} />
-            </button>
-          </li>
-        ))}
-      </ol>
-
       <div className="v2-reel-frame">
         <div className="v2-shot-bar"><i /><i /><i /><span>{name}</span></div>
         <div className="v2-reel-stage" ref={stage}>
+          <div key={cur.n} className="v2-reel-tag"><em>{String(i + 1).padStart(2, "0")}</em>{cur.title}</div>
           {items.map((s, k) => (
             // eslint-disable-next-line @next/next/no-img-element
             <img
@@ -67,6 +57,15 @@ export default function V2ProductReel({ name, slides }: { name: string; slides: 
             />
           ))}
         </div>
+        <ol className="v2-reel-seg" aria-label={`${name} walkthrough`}>
+          {items.map((s, k) => (
+            <li key={s.n}>
+              <button type="button" aria-label={s.title} aria-current={k === i} onClick={() => { setI(k); setHold(true); }} className={k < i ? "done" : k === i ? "on" : ""}>
+                <i className={k === i && !hold && vis && !reduce ? "run" : ""} style={k === i && !hold && vis && !reduce ? { animationDuration: `${dur}ms` } : undefined} />
+              </button>
+            </li>
+          ))}
+        </ol>
       </div>
       <p key={cur.n} className="v2-reel-cap"><strong>{cur.title}.</strong> {cur.caption}</p>
     </div>
