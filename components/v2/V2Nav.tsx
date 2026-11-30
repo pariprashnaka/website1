@@ -38,7 +38,7 @@ export default function V2Nav() {
   };
 
   return (
-    <header className={`v2-nav${scrolled || menu ? " scrolled" : ""}`}>
+    <header className={`v2-nav${scrolled || menu ? " scrolled" : ""}${menu ? " menu-open" : ""}`}>
       <Link href={V2_BASE || "/"} className="v2-nav-logo">
         SystemFriendly <span>Labs</span>
       </Link>

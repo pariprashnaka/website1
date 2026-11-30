@@ -1118,3 +1118,4 @@ html:has(.v2-root), body:has(.v2-root) { overflow-x: clip; }
 .v2-cs-vid { filter: brightness(.38) contrast(1.1); object-position: 75% center; }
 @media (max-width: 760px) { .v2-contact-inner { text-align: center; } .v2-contact-hero { justify-content: center; } }
 @media (max-width: 760px) { .v2-cs-vid { object-position: 45% center; } }
+.v2-nav.menu-open { backdrop-filter: none; -webkit-backdrop-filter: none; background: #000; }
