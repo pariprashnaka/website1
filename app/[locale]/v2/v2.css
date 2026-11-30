@@ -1116,3 +1116,4 @@ html:has(.v2-root), body:has(.v2-root) { overflow-x: clip; }
 .v2-contact-hero::after { content: ""; position: absolute; bottom: 36px; left: 50%; transform: translateX(-50%); z-index: 2; width: 1px; height: 46px; background: linear-gradient(var(--v2-md), transparent); opacity: 0; animation: v2fadein 1s ease 1.2s forwards; }
 .v2-blog-vid { filter: brightness(.22) contrast(1.1); }
 .v2-cs-vid { filter: brightness(.38) contrast(1.1); object-position: 75% center; }
+@media (max-width: 760px) { .v2-contact-inner { text-align: center; } .v2-contact-hero { justify-content: center; } }
