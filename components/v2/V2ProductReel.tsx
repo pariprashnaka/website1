@@ -1,13 +1,11 @@
 "use client";
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 export type ReelSlide = { n: number; title: string; caption: string; src?: string | null; tall?: boolean };
 
 export default function V2ProductReel({ name, slides }: { name: string; slides: ReelSlide[] }) {
   const items = slides.filter((s) => s.src);
   const [i, setI] = useState(0);
-  const [prev, setPrev] = useState(-1);
-  const go = useCallback((n: number) => { setI((c) => { setPrev(c); return n; }); }, []);
   const [hold, setHold] = useState(false);
   const [vis, setVis] = useState(false);
   const [reduce, setReduce] = useState(false);
@@ -23,47 +21,43 @@ export default function V2ProductReel({ name, slides }: { name: string; slides: 
     return () => io.disconnect();
   }, []);
 
-  const dur = items[i]?.tall ? 6200 : 3200;
+  const dur = items[i]?.tall ? 6400 : 3000;
+  const run = !hold && vis && !reduce;
   useEffect(() => {
-    if (!vis || hold || reduce || items.length < 2) return;
-    const t = setTimeout(() => go((i + 1) % items.length), dur);
+    if (!run || items.length < 2) return;
+    const t = setTimeout(() => setI((x) => (x + 1) % items.length), dur);
     return () => clearTimeout(t);
-  }, [i, vis, hold, reduce, items.length, dur, go]);
+  }, [i, run, items.length, dur]);
 
-  const measure = useCallback((img: HTMLImageElement) => {
-    const st = stage.current;
-    if (!st) return;
-    img.style.setProperty("--pan", `${Math.min(0, st.clientHeight - img.clientHeight)}px`);
-  }, []);
+  const fit = (img: HTMLImageElement) => {
+    const card = img.parentElement;
+    if (card) img.style.setProperty("--pan", `${Math.min(0, card.clientHeight - img.clientHeight)}px`);
+  };
 
   if (items.length === 0) return null;
   const cur = items[i];
 
   return (
-    <div ref={root} className="v2-reel" onMouseEnter={() => setHold(true)} onMouseLeave={() => setHold(false)}>
-      <div className="v2-reel-glow" aria-hidden="true" style={{ backgroundImage: `url(${cur.src})` }} />
-      <div className="v2-reel-frame">
+    <div ref={root} className="v2-rl" onMouseEnter={() => setHold(true)} onMouseLeave={() => setHold(false)}>
+      <div className="v2-rl-glow" aria-hidden="true" style={{ backgroundImage: `url(${cur.src})` }} />
+      <div className="v2-rl-frame">
         <div className="v2-shot-bar"><i /><i /><i /><span>{name}</span></div>
-        <div className="v2-reel-stage" ref={stage}>
-          <div key={cur.n} className="v2-reel-tag"><em>{String(i + 1).padStart(2, "0")}</em>{cur.title}</div>
-          {items.map((s, k) => (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img
-              key={s.n}
-              src={s.src ?? undefined}
-              alt={`${name}: ${s.title}`}
-              loading={k === 0 ? "eager" : "lazy"}
-              className={`v2-reel-img${s.tall ? " tall" : ""}${k === i ? " on" : k === prev ? " prev" : ""}`}
-              style={s.tall && k === i && !hold ? { animationDuration: `${dur}ms` } : undefined}
-              onLoad={(e) => s.tall && measure(e.currentTarget)}
-            />
-          ))}
+        <div className="v2-rl-stage" ref={stage}>
+          <div className="v2-rl-track" style={{ transform: `translateX(${14 - i * 76}%)` }}>
+            {items.map((s, k) => (
+              <figure key={s.n} className={`v2-rl-card${k === i ? " act" : ""}${s.tall ? " tall" : ""}`} onClick={() => { setI(k); setHold(true); }}>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={s.src ?? undefined} alt={`${name}: ${s.title}`} loading={k < 2 ? "eager" : "lazy"} onLoad={(e) => s.tall && fit(e.currentTarget)} />
+                <figcaption><em>{String(k + 1).padStart(2, "0")}</em>{s.title}</figcaption>
+              </figure>
+            ))}
+          </div>
         </div>
         <ol className="v2-reel-seg" aria-label={`${name} walkthrough`}>
           {items.map((s, k) => (
             <li key={s.n}>
-              <button type="button" aria-label={s.title} aria-current={k === i} onClick={() => { go(k); setHold(true); }} className={k < i ? "done" : k === i ? "on" : ""}>
-                <i className={k === i && !hold && vis && !reduce ? "run" : ""} style={k === i && !hold && vis && !reduce ? { animationDuration: `${dur}ms` } : undefined} />
+              <button type="button" aria-label={s.title} aria-current={k === i} onClick={() => { setI(k); setHold(true); }} className={k < i ? "done" : k === i ? "on" : ""}>
+                <i className={k === i && run ? "run" : ""} style={k === i && run ? { animationDuration: `${dur}ms` } : undefined} />
               </button>
             </li>
           ))}
