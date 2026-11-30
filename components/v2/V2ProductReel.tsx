@@ -58,7 +58,7 @@ export default function V2ProductReel({ name, slides }: { name: string; slides: 
             // eslint-disable-next-line @next/next/no-img-element
             <img
               key={s.n}
-              src={s.src}
+              src={s.src ?? undefined}
               alt={`${name}: ${s.title}`}
               loading={k === 0 ? "eager" : "lazy"}
               className={`v2-reel-img${s.tall ? " tall" : ""}${k === i ? " on" : ""}`}
