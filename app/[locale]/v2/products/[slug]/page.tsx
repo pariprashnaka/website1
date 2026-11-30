@@ -5,6 +5,7 @@ import { products } from "@/lib/content";
 import { v2Href } from "@/components/v2/v2-nav-data";
 import { productVideo } from "@/components/v2/v2-product-media";
 import V2LazyVideo from "@/components/v2/V2LazyVideo";
+import V2ProductReel from "@/components/v2/V2ProductReel";
 import { PRODUCT_SCREENS } from "@/components/v2/v2-product-screens";
 import { USE_CASES } from "@/components/v2/v2-use-cases";
 import fs from "node:fs";
@@ -102,6 +103,9 @@ export default async function V2ProductDetail({
         <section className="v2-shots" aria-label={`${p.name} screens`}>
           <p className="v2-chapter-kicker">Inside the product</p>
           <h2 className="v2-chapter-h2 v2-left">See what you&rsquo;re getting.</h2>
+          {screens.some((x) => x.src) ? (
+            <V2ProductReel name={p.name} slides={screens} />
+          ) : (
           <div className="v2-shot-tabs">
             {screens.map((x, i) => (
               <input key={`r${x.n}`} type="radio" name="shot" id={`shot${x.n}`} defaultChecked={i === 0} className="v2-shot-radio" />
@@ -126,6 +130,7 @@ export default async function V2ProductDetail({
               ))}
             </div>
           </div>
+          )}
         </section>
       )}
 

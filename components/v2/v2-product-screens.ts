@@ -1,6 +1,6 @@
 // Screenshot slots per product. Drop images at public/screenshots/<slug>/<n>.png (or .webp/.jpg),
 // n = 1..4. A slot with no file shows a neutral placeholder frame.
-export type Screen = { n: number; title: string; caption: string };
+export type Screen = { n: number; title: string; caption: string; tall?: boolean };
 
 export const PRODUCT_SCREENS: Record<string, Screen[]> = {
   "sf-inventory-system": [
@@ -10,10 +10,11 @@ export const PRODUCT_SCREENS: Record<string, Screen[]> = {
     { n: 4, title: "Purchase orders", caption: "Supplier orders, receipts and payables in one flow." },
   ],
   "sf-lims": [
-    { n: 1, title: "Lab queue", caption: "Every sample and its live status, from collection to report." },
-    { n: 2, title: "Result review", caption: "Reference ranges, abnormal flags and an AI-drafted summary for the doctor." },
-    { n: 3, title: "Approved report", caption: "View, download, print or share the approved report on WhatsApp." },
-    { n: 4, title: "New sample", caption: "Patient, tests, sample IDs and payment on one screen." },
+    { n: 1, title: "Register", caption: "Patient, tests, sample IDs and payment on one screen." },
+    { n: 2, title: "Lab queue", caption: "Every sample and its live status, from collection to report." },
+    { n: 3, title: "Review", caption: "Reference ranges, abnormal flags and an AI-drafted summary for the doctor." },
+    { n: 4, title: "Approve & share", caption: "View, download, print or share the approved report on WhatsApp." },
+    { n: 5, title: "Patient report", caption: "A clean, branded report with QR verification and the pathologist's sign-off.", tall: true },
   ],
   "sfhms": [
     { n: 1, title: "Appointments", caption: "Slots, walk-ins and the waitlist for the day, in one view." },
