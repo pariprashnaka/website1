@@ -1,3 +1,4 @@
+import V2LazyVideo from "@/components/v2/V2LazyVideo";
 import type { Metadata } from "next";
 import { Link } from "@/i18n/navigation";
 import { caseStudies } from "@/lib/content";
@@ -12,7 +13,9 @@ export const metadata: Metadata = {
 export default function V2CaseStudies() {
   return (
     <main>
-      <section className="v2-page-hero">
+      <section className="v2-page-hero v2-chapter--video">
+        <V2LazyVideo className="v2-chapter-video v2-svc-vid v2-cs-vid" src="/videos/case-studies-robot.mp4" />
+        <div className="v2-chapter-scrim" />
         <p className="v2-chapter-kicker">Case studies</p>
         <h1 className="v2-page-h1">Proof,<br /><em>not promises.</em></h1>
         <p className="v2-page-sub">Real operations, the problems they started with, and what changed.</p>
