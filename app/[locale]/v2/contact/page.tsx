@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import V2ContactForm from "@/components/v2/V2ContactForm";
-import V2HeroCanvas from "@/components/v2/V2HeroCanvas";
+import V2LazyVideo from "@/components/v2/V2LazyVideo";
 import V2Reveal from "@/components/v2/V2Reveal";
 
 export const metadata: Metadata = {
@@ -20,7 +20,8 @@ export default function V2Contact() {
     <main>
       <V2Reveal />
       <section className="v2-contact-hero">
-        <V2HeroCanvas />
+        <V2LazyVideo className="v2-chapter-video v2-svc-vid v2-ct-vid" src="/videos/contact-hero.mp4" />
+        <div className="v2-chapter-scrim" />
         <div className="v2-contact-inner">
           <p className="v2-chapter-kicker">Contact</p>
           <h1 className="v2-page-h1">Let&rsquo;s build<br /><em>what&rsquo;s next.</em></h1>
