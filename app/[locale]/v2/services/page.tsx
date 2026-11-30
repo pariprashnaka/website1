@@ -1,3 +1,4 @@
+import V2LazyVideo from "@/components/v2/V2LazyVideo";
 import type { Metadata } from "next";
 import { Link } from "@/i18n/navigation";
 import { services, process, stack } from "@/lib/content";
@@ -24,7 +25,9 @@ export default function V2Services() {
 
   return (
     <main>
-      <section className="v2-page-hero">
+      <section className="v2-page-hero v2-chapter--video">
+        <V2LazyVideo className="v2-chapter-video v2-svc-vid" src="/videos/services-hero.mp4" />
+        <div className="v2-chapter-scrim" />
         <p className="v2-chapter-kicker">Services</p>
         <h1 className="v2-page-h1">Every system is a stack.<br /><em>We build it from the ground up.</em></h1>
         <p className="v2-page-sub">Scroll down and watch it assemble: from the cloud underneath to the app in your customer&rsquo;s hand.</p>
