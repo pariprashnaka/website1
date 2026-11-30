@@ -999,3 +999,8 @@ html:has(.v2-root), body:has(.v2-root) { overflow-x: clip; }
   .v2-cc-panel { width: 100%; height: min(82dvh, 700px); border-radius: 26px 26px 0 0; transform: translateY(40px); }
 }
 @media (prefers-reduced-motion: reduce) { .v2-orb, .v2-orb::before, .v2-orb::after, .v2-cc-msg.dots i { animation: none; } }
+@media (max-width: 600px) {
+  .v2-cc-nudge { display: none; }
+  .v2-cc-launch { width: 54px; height: 54px; right: max(12px, env(safe-area-inset-right, 0px)); bottom: max(12px, env(safe-area-inset-bottom, 0px)); }
+  .v2-cc-launch .v2-orb { width: 44px; height: 44px; }
+}

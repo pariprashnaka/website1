@@ -49,7 +49,8 @@ export default function V2Concierge() {
 
   useEffect(() => {
     const t = setTimeout(() => setNudge(true), 9000);
-    return () => clearTimeout(t);
+    const h = setTimeout(() => setNudge(false), 16000);
+    return () => { clearTimeout(t); clearTimeout(h); };
   }, []);
   useEffect(() => { if (open) { setNudge(false); setTimeout(() => inputRef.current?.focus(), 250); } }, [open]);
   useEffect(() => {
