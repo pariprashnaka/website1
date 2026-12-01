@@ -29,7 +29,7 @@ const FACTS: [string, string][] = [
   [String(products.length), "products on one platform"],
   [String(services.length), "service layers to build on"],
   ["Weekly", "working demos, together with you"],
-  ["100%", "of the source code is yours"],
+  ["5", "steps from first conversation to launch"],
 ];
 
 export default function V2About() {

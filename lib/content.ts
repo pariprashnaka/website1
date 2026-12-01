@@ -479,7 +479,7 @@ export const stack = [
 export const whyUs = [
   { num: "01", title: "Senior engineers only", desc: "Experienced engineers working directly with you, from the first conversation." },
   { num: "02", title: "Fixed scope, fixed price", desc: "You know the cost and timeline before we write a line of code." },
-  { num: "03", title: "You own the code", desc: "Full source code and documentation handed over to you." },
+  { num: "03", title: "Everything in writing", desc: "Clear documentation at every stage, so you always know where things stand." },
   { num: "04", title: "We stay after launch", desc: "Post-launch support is part of every engagement." },
 ];
 
