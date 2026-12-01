@@ -35,6 +35,14 @@ export default function V2ProductReel({ name, slides }: { name: string; slides: 
     if (st) img.style.setProperty("--pan", `${Math.min(0, st.clientHeight - img.offsetTop * 2 - img.clientHeight)}px`);
   };
 
+  useEffect(() => {
+    const all = () => root.current?.querySelectorAll<HTMLImageElement>("img.pan").forEach((m) => m.complete && fit(m));
+    all();
+    const t = setTimeout(all, 300);
+    window.addEventListener("resize", all);
+    return () => { clearTimeout(t); window.removeEventListener("resize", all); };
+  }, [i]);
+
   if (items.length === 0) return null;
   const cur = items[i];
 
