@@ -38,15 +38,15 @@ export const PRODUCT_SCREENS: Record<string, Screen[]> = {
     { n: 4, title: "Employee portal", caption: "Payslips, leave and requests, self-service." },
   ],
   "smart-agriculture-platform": [
-    { n: 1, title: "Farm overview", caption: "Every plot and its current condition on one screen." },
-    { n: 2, title: "Soil health", caption: "Soil monitoring with alerts when something drifts." },
-    { n: 3, title: "Recommendations", caption: "Crop and irrigation guidance from combined data sources." },
-    { n: 4, title: "Carbon reporting", caption: "Carbon accounting and MRV reports." },
+    { n: 1, title: "Farm overview", caption: "Every field, its crop and its soil moisture on one screen." },
+    { n: 2, title: "Soil health", caption: "Live soil readings, with a suggested action when something drifts." },
+    { n: 3, title: "Crop health map", caption: "A satellite view of plant vigour across all your fields." },
+    { n: 4, title: "Alerts & advice", caption: "What needs attention today, and what to do about it." },
   ],
   "drone-tea-estate": [
-    { n: 1, title: "Crop health map", caption: "Aerial imagery showing where the crop needs attention." },
-    { n: 2, title: "Spray plan", caption: "AI-assisted plans, flown with GPS-guided precision." },
-    { n: 3, title: "Mission log", caption: "Digital records of every flight for compliance." },
-    { n: 4, title: "Estate analytics", caption: "Results across blocks and seasons." },
+    { n: 1, title: "Missions", caption: "Every survey and spray flight on your estate, in one list." },
+    { n: 2, title: "Plantation health map", caption: "An aerial survey showing which sections need attention." },
+    { n: 3, title: "Spray mission", caption: "Area covered, liquid used and a saved log for every flight." },
+    { n: 4, title: "Estate report", caption: "Chemical use and cost by block, ready whenever you need it." },
   ],
 };
