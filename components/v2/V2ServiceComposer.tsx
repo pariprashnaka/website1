@@ -98,15 +98,13 @@ export default function V2ServiceComposer({ items, ctaHref }: { items: CompItem[
             <p className="v2-cmp-empty">Choose at least one layer, or start from a template above.</p>
           ) : (
             <>
+              <div className="v2-cmp-scroll">
               <h3 className="v2-cmp-h">What we would build, in order</h3>
               <ol className="v2-cmp-order">
                 {order.map((it) => (
                   <li key={it.slug}><b>{it.title}</b><span>{it.short}</span><Link href={it.href}>Read more →</Link></li>
                 ))}
               </ol>
-              {ctaHref && (
-                <Link className="v2-cmp-cta" href={`${ctaHref}?layers=${sel.join(",")}`}>Start with this system →</Link>
-              )}
               <h3 className="v2-cmp-h">How they connect <em>({active.length})</em></h3>
               {active.length === 0 ? (
                 <p className="v2-cmp-empty">Add a second layer to see them connect.</p>
@@ -114,6 +112,10 @@ export default function V2ServiceComposer({ items, ctaHref }: { items: CompItem[
                 <ul className="v2-cmp-links">
                   {active.map(([a, b, t]) => (<li key={a + b}><b>{label(a)} ↔ {label(b)}</b> {t}</li>))}
                 </ul>
+              )}
+              </div>
+              {ctaHref && (
+                <Link className="v2-cmp-cta" href={`${ctaHref}?layers=${sel.join(",")}`}>Start with this system →</Link>
               )}
             </>
           )}

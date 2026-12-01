@@ -1137,3 +1137,9 @@ html:has(.v2-root), body:has(.v2-root) { overflow-x: clip; }
 .v2-rs-page.pan.wide { width: min(82%, 920px); }
 @media (max-width: 700px) { .v2-rs-page.pan.wide { width: 92%; } }
 @media (max-width: 700px) { .v2-rs-page:not(.pan) { height: auto; width: auto; max-width: 94%; max-height: 78%; top: 18%; } }
+
+.v2-cmp-side { display: flex; flex-direction: column; height: 640px; min-height: 0; }
+.v2-cmp-scroll { flex: 1; min-height: 0; overflow-y: auto; padding-right: 6px; margin-right: -6px; scrollbar-width: thin; scrollbar-color: rgba(232,115,26,.4) transparent; -webkit-mask-image: linear-gradient(#000 calc(100% - 28px), transparent); mask-image: linear-gradient(#000 calc(100% - 28px), transparent); }
+.v2-cmp-scroll > .v2-cmp-h:first-child { margin-top: 18px; }
+.v2-cmp-side > .v2-cmp-cta { align-self: flex-start; flex-shrink: 0; margin-top: 14px; }
+@media (max-width: 900px) { .v2-cmp-side { height: auto; } .v2-cmp-scroll { max-height: 440px; } }
