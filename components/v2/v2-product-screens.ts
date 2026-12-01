@@ -26,10 +26,12 @@ export const PRODUCT_SCREENS: Record<string, Screen[]> = {
     { n: 4, title: "Billing", caption: "Consultation and pharmacy bills, raised separately." },
   ],
   "smart-cafe-platform": [
-    { n: 1, title: "Order dashboard", caption: "Dine-in, takeaway and delivery orders tracked in real time." },
-    { n: 2, title: "Menu & pricing", caption: "Edit items and prices once; every outlet stays in sync." },
-    { n: 3, title: "Customer ordering", caption: "Guests order directly from the café, with no middleman." },
-    { n: 4, title: "Sales analytics", caption: "What sells, when, and to whom." },
+    { n: 1, title: "Customer · Menu", caption: "Guests browse the menu and add items from their own phone." },
+    { n: 2, title: "Customer · Your order", caption: "A clear total, and a choice of paying by UPI or at the counter." },
+    { n: 3, title: "Customer · Order status", caption: "Guests see when their order is received, being prepared and ready." },
+    { n: 4, title: "Owner · Orders", caption: "Dine-in, takeaway and delivery orders, live as they come in." },
+    { n: 5, title: "Owner · Stock", caption: "What is in the kitchen, and what is running low." },
+    { n: 6, title: "Owner · Sales", caption: "Sales by hour and the items guests order most." },
   ],
   "smart-hrms-platform": [
     { n: 1, title: "Workforce overview", caption: "Headcount, attendance and leave for today, by department." },
