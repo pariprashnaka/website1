@@ -10,26 +10,26 @@ import V2Beliefs from "@/components/v2/V2Beliefs";
 
 export const metadata: Metadata = {
   title: "About — SystemFriendly Labs",
-  description: "SystemFriendly Labs builds software for real operations, from Buxar, Bihar. Why we exist, what we refuse to do, and how we work.",
+  description: "SystemFriendly Labs builds software for real operations, from Buxar, Bihar. Why we exist, what we believe, and how we work with you.",
   alternates: { canonical: "/about" },
 };
 
 const MANIFEST =
-  "Most software is built for a demo. We build for a Tuesday afternoon, a power cut, and a staff member who has never used an app. If it does not survive the shop floor, the lab bench and the ward round, it is not finished.";
+  "We sit with the people who will use the software, on the shop floor, at the lab bench, on the ward round, and build it for a Tuesday afternoon, a power cut, and a staff member who has never used an app. It is finished when it works for them.";
 
 const NO = [
-  "Slide decks about progress",
   "Features nobody asked for",
-  "Contracts you cannot read",
+  "Fine print you cannot read",
   "Promises we cannot keep",
-  "Software that needs a manual to log in",
+  "Screens that need a manual",
+  "Surprises on handover day"
 ];
 
 const FACTS: [string, string][] = [
   [String(products.length), "products on one platform"],
   [String(services.length), "service layers to build on"],
-  ["1", "hidden fees or lock-in"],
-  ["0", "slide decks about progress"],
+  ["Weekly", "working demos, together with you"],
+  ["100%", "of the source code is yours"],
 ];
 
 export default function V2About() {
@@ -61,7 +61,7 @@ export default function V2About() {
       </section>
 
       <section className="v2-ab-sec">
-        <p className="v2-chapter-kicker">What we refuse to do</p>
+        <p className="v2-chapter-kicker">What we leave out</p>
         <V2Strike items={NO} />
       </section>
 

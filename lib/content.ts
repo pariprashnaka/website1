@@ -23,7 +23,7 @@ export const services: Service[] = [
     icon: "grid",
     short: "Inventory, finance, and operations unified into one system your whole company actually uses.",
     detail:
-      "Inventory, finance, procurement, and operations, unified into one system instead of five disconnected tools your team copy-pastes between. We build ERP software around your actual workflows, not a generic template you have to bend your business to fit.",
+      "Inventory, finance, procurement, and operations, brought together in one connected system. We sit with your team and build ERP software around the way you actually work.",
     tags: ["Inventory", "Procurement", "Finance", "Reporting"],
   },
   {
@@ -461,7 +461,7 @@ export const contactFaqs = [
 export const process = [
   { idx: "01", title: "Discover", desc: "We map your operations, constraints, and existing systems before proposing anything." },
   { idx: "02", title: "Architect", desc: "A written architecture document you can review, question, and sign off on before code starts." },
-  { idx: "03", title: "Build", desc: "Weekly demos against a working system, not slide decks about progress." },
+  { idx: "03", title: "Build", desc: "Weekly demos of the working system, built together with you." },
   { idx: "04", title: "Deploy", desc: "Staged rollout with monitoring and rollback plans in place from day one." },
   { idx: "05", title: "Scale", desc: "Ongoing ownership of performance, cost, and reliability as your usage grows." },
 ];
@@ -477,16 +477,16 @@ export const stack = [
 ];
 
 export const whyUs = [
-  { num: "01", title: "Senior engineers only", desc: "No junior developers learning on your production system." },
+  { num: "01", title: "Senior engineers only", desc: "Experienced engineers working directly with you, from the first conversation." },
   { num: "02", title: "Fixed scope, fixed price", desc: "You know the cost and timeline before we write a line of code." },
-  { num: "03", title: "You own the code", desc: "Full source and documentation handed over, no vendor lock-in." },
-  { num: "04", title: "We stay after launch", desc: "Post-launch support built into every engagement, not sold separately." },
+  { num: "03", title: "You own the code", desc: "Full source code and documentation handed over to you." },
+  { num: "04", title: "We stay after launch", desc: "Post-launch support is part of every engagement." },
 ];
 
-export const foundingNote = "We're a brand new company. There's no multi-year history to show yet — what we can tell you is why we started: we kept seeing businesses stuck with software that didn't actually fit them, and decided the honest answer was to build things properly instead of promising more than we could deliver. Everything else, we're building now, with the people who choose to work with us early.";
+export const foundingNote = "We're a brand new company. There's no multi-year history to show yet — what we can tell you is why we started: we kept meeting business owners who wanted software shaped around the way they work, and decided the honest answer was to sit down with them and build it together. Everything else, we're building now, with the people who choose to work with us early.";
 
 export const values = [
-  { title: "We actually listen first", desc: "Before we talk about what we can build, we want to understand what's actually broken. Most of our best work starts with a conversation, not a pitch." },
+  { title: "We actually listen first", desc: "Before we talk about what we can build, we want to understand what you need. Our best work starts with a conversation." },
   { title: "We say what we mean", desc: "If something won't work, we'll tell you before you spend a rupee on it. If a timeline is unrealistic, we'll say so upfront, not three weeks in." },
   { title: "We show up when we say we will", desc: "A deadline we agreed to is a promise, not a target. If we're going to be late, you'll hear it from us early — not find out on the day." },
   { title: "The problem is what keeps us interested", desc: "The projects we remember years later are the hard ones — the ones that made us think. That's what actually keeps us doing this." },

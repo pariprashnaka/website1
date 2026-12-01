@@ -17,8 +17,8 @@ export default function V2CaseStudies() {
         <V2LazyVideo className="v2-chapter-video v2-svc-vid v2-cs-vid" src="/videos/case-studies-robot.mp4" />
         <div className="v2-chapter-scrim" />
         <p className="v2-chapter-kicker">Case studies</p>
-        <h1 className="v2-page-h1">Proof,<br /><em>not promises.</em></h1>
-        <p className="v2-page-sub">Real operations, the problems they started with, and what changed.</p>
+        <h1 className="v2-page-h1">Real operations,<br /><em>built together.</em></h1>
+        <p className="v2-page-sub">The problems each team started with, and what changed once we built it with them.</p>
       </section>
       <section className="v2-uc-list">
         {caseStudies.map((c) => (
