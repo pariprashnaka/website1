@@ -4,10 +4,12 @@ export type Screen = { n: number; title: string; caption: string; tall?: boolean
 
 export const PRODUCT_SCREENS: Record<string, Screen[]> = {
   "sf-inventory-system": [
-    { n: 1, title: "Dashboard", caption: "Today's sales, stock health and profit in one live view." },
-    { n: 2, title: "GST invoice", caption: "CGST, SGST and IGST calculated automatically on every bill." },
-    { n: 3, title: "Stock by warehouse", caption: "Real-time quantities, low-stock alerts and stock ageing." },
-    { n: 4, title: "Purchase orders", caption: "Supplier orders, receipts and payables in one flow." },
+    { n: 1, title: "Dashboard", caption: "Revenue, profit, stock value and what needs attention, in one live view." },
+    { n: 2, title: "Record a sale", caption: "Add items to the cart, pick a warehouse and complete the sale in one go." },
+    { n: 3, title: "Stock levels", caption: "Quantities by warehouse, low-stock and expiry alerts, and orders waiting for stock." },
+    { n: 4, title: "Bill", caption: "A clean bill with a PDF download, WhatsApp sharing and print." },
+    { n: 5, title: "Receivables & payables", caption: "Who owes you, who you owe, and how old each balance is." },
+    { n: 6, title: "Profit & loss", caption: "Revenue, cost of goods, waste and net profit for any period." },
   ],
   "sf-lims": [
     { n: 1, title: "Register", caption: "Patient, tests, sample IDs and payment on one screen." },
