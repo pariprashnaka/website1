@@ -32,10 +32,10 @@ export const PRODUCT_SCREENS: Record<string, Screen[]> = {
     { n: 4, title: "Sales analytics", caption: "What sells, when, and to whom." },
   ],
   "smart-hrms-platform": [
-    { n: 1, title: "Workforce overview", caption: "Headcount, attendance and leave at a glance." },
-    { n: 2, title: "Payroll run", caption: "Salaries and statutory deductions, computed automatically." },
-    { n: 3, title: "Attendance", caption: "Biometric attendance feeding straight into payroll." },
-    { n: 4, title: "Employee portal", caption: "Payslips, leave and requests, self-service." },
+    { n: 1, title: "Workforce overview", caption: "Headcount, attendance and leave for today, by department." },
+    { n: 2, title: "Payroll run", caption: "Salaries and statutory deductions, worked out for you." },
+    { n: 3, title: "Attendance", caption: "Biometric check-ins feeding straight into payroll." },
+    { n: 4, title: "Employee portal", caption: "Payslips, leave balance and requests, self-service." },
   ],
   "smart-agriculture-platform": [
     { n: 1, title: "Farm overview", caption: "Every field, its crop and its soil moisture on one screen." },
