@@ -11,10 +11,11 @@ export const PRODUCT_SCREENS: Record<string, Screen[]> = {
   ],
   "sf-lims": [
     { n: 1, title: "Register", caption: "Patient, tests, sample IDs and payment on one screen." },
-    { n: 2, title: "Lab queue", caption: "Every sample and its live status, from collection to report." },
-    { n: 3, title: "Review", caption: "Reference ranges, abnormal flags and an AI-drafted summary for the doctor." },
-    { n: 4, title: "Approve & share", caption: "View, download, print or share the approved report on WhatsApp." },
-    { n: 5, title: "Patient report", caption: "A clean, branded report with QR verification and the pathologist's sign-off.", tall: true },
+    { n: 2, title: "Samples saved", caption: "Every tube gets its sample ID, marked received, with payment settled." },
+    { n: 3, title: "Today's work", caption: "What needs attention, what is running and what is waiting to print." },
+    { n: 4, title: "Enter results", caption: "Reference ranges and abnormal flags appear as values are typed.", tall: true },
+    { n: 5, title: "Approve & share", caption: "View, download, print or share the approved report on WhatsApp.", tall: true },
+    { n: 6, title: "Patient report", caption: "A clean, branded report with QR verification and the pathologist's sign-off." },
   ],
   "sfhms": [
     { n: 1, title: "Appointments", caption: "Slots, walk-ins and the waitlist for the day, in one view." },
