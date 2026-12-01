@@ -16,13 +16,18 @@ export default function V2ProductReel({ name, slides }: { name: string; slides: 
   useEffect(() => {
     const el = root.current;
     if (!el) return;
-    const io = new IntersectionObserver(([e]) => setVis(e.isIntersecting), { threshold: 0.35 });
+    const io = new IntersectionObserver(([e]) => setVis(e.isIntersecting), { threshold: 0.15 });
     io.observe(el);
     return () => io.disconnect();
   }, []);
 
-  const go = (n: number) => { setPrev(i); setI(n); };
-  const dur = items[i]?.tall ? 5600 : 3400;
+  const resume = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const go = (n: number) => {
+    setPrev(i); setI(n); setHold(true);
+    if (resume.current) clearTimeout(resume.current);
+    resume.current = setTimeout(() => setHold(false), 7000);
+  };
+  const dur = items[i]?.tall ? 4600 : 3400;
   const run = !hold && vis && !reduce;
   useEffect(() => {
     if (!run || items.length < 2) return;
@@ -30,16 +35,11 @@ export default function V2ProductReel({ name, slides }: { name: string; slides: 
     return () => clearTimeout(t);
   }, [i, run, items.length, dur]);
 
-  const fit = (img: HTMLImageElement) => {
-    const st = img.parentElement;
-    if (st) img.style.setProperty("--pan", `${Math.min(0, st.clientHeight - img.offsetTop * 2 - img.clientHeight)}px`);
-  };
-
   if (items.length === 0) return null;
   const cur = items[i];
 
   return (
-    <div ref={root} className="v2-rs" onMouseEnter={() => setHold(true)} onMouseLeave={() => setHold(false)}>
+    <div ref={root} className="v2-rs" >
       <div className="v2-rs-glow" aria-hidden="true" style={{ backgroundImage: `url(${cur.src})` }} />
       <div className="v2-rl-frame">
         <div className="v2-shot-bar"><i /><i /><i /><span>{name}</span></div>
@@ -51,9 +51,7 @@ export default function V2ProductReel({ name, slides }: { name: string; slides: 
               src={s.src ?? undefined}
               alt={`${name}: ${s.title}`}
               loading={k < 2 ? "eager" : "lazy"}
-              className={`v2-rs-page${s.tall ? " pan" : ""}${k === i ? " on" : k === prev ? " out" : ""}`}
-              style={s.tall && k === i && run ? { animationDuration: `${Math.max(dur - 1400, 2500)}ms` } : undefined}
-              onLoad={(e) => s.tall && fit(e.currentTarget)}
+              className={`v2-rs-page${k === i ? " on" : k === prev ? " out" : ""}`}
             />
           ))}
           <div key={cur.n} className="v2-rl-card-tag v2-rs-tag"><em>{String(i + 1).padStart(2, "0")}</em>{cur.title}</div>
@@ -61,7 +59,7 @@ export default function V2ProductReel({ name, slides }: { name: string; slides: 
         <ol className="v2-reel-seg" aria-label={`${name} walkthrough`}>
           {items.map((s, k) => (
             <li key={s.n}>
-              <button type="button" aria-label={s.title} aria-current={k === i} onClick={() => { go(k); setHold(true); }} className={k < i ? "done" : k === i ? "on" : ""}>
+              <button type="button" aria-label={s.title} aria-current={k === i} onClick={() => go(k)} className={k < i ? "done" : k === i ? "on" : ""}>
                 <i className={k === i && run ? "run" : ""} style={k === i && run ? { animationDuration: `${dur}ms` } : undefined} />
               </button>
             </li>

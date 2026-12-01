@@ -1134,3 +1134,8 @@ html:has(.v2-root), body:has(.v2-root) { overflow-x: clip; }
 .v2-rs-tag em { font-style: normal; font-size: 11px; letter-spacing: .1em; background: var(--v2-orange); border-radius: 999px; padding: 3px 8px; }
 @media (max-width: 700px) { .v2-rs-stage { aspect-ratio: 4 / 5; } .v2-rs-page.pan { width: 74%; } .v2-rs-page { max-width: 94%; } }
 @media (prefers-reduced-motion: reduce) { .v2-rs-page.on, .v2-rs-page.out { transition-duration: .01s; } .v2-rs-page.pan.on { animation: none; } }
+
+/* reel: always show full pages, taller stage, no pan */
+.v2-rs-stage { aspect-ratio: auto; height: clamp(520px, 78vh, 800px); }
+.v2-rs-page { max-width: 94%; }
+@media (max-width: 700px) { .v2-rs-stage { height: clamp(420px, 66vh, 560px); } .v2-rs-page { max-width: 94%; } }
