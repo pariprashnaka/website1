@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 
-export type ReelSlide = { n: number; title: string; caption: string; src?: string | null; tall?: boolean };
+export type ReelSlide = { n: number; title: string; caption: string; src?: string | null; tall?: boolean; wide?: boolean };
 
 export default function V2ProductReel({ name, slides }: { name: string; slides: ReelSlide[] }) {
   const items = slides.filter((s) => s.src);
@@ -51,7 +51,7 @@ export default function V2ProductReel({ name, slides }: { name: string; slides: 
               src={s.src ?? undefined}
               alt={`${name}: ${s.title}`}
               loading={k < 2 ? "eager" : "lazy"}
-              className={`v2-rs-page${s.tall ? " pan" : ""}${k === i ? " on" : k === prev ? " out" : ""}`}
+              className={`v2-rs-page${s.tall ? " pan" : ""}${s.wide ? " wide" : ""}${k === i ? " on" : k === prev ? " out" : ""}`}
               style={s.tall && k === i && run ? { animationDuration: `${Math.max(dur - 1400, 2500)}ms` } : undefined}
               onLoad={(e) => s.tall && fit(e.currentTarget)}
             />

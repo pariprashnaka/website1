@@ -1,14 +1,14 @@
 // Screenshot slots per product. Drop images at public/screenshots/<slug>/<n>.png (or .webp/.jpg),
 // n = 1..4. A slot with no file shows a neutral placeholder frame.
-export type Screen = { n: number; title: string; caption: string; tall?: boolean };
+export type Screen = { n: number; title: string; caption: string; tall?: boolean; wide?: boolean };
 
 export const PRODUCT_SCREENS: Record<string, Screen[]> = {
   "sf-inventory-system": [
     { n: 1, title: "Dashboard", caption: "Revenue, profit, stock value and what needs attention, in one live view." },
-    { n: 2, title: "Record a sale", caption: "Add items to the cart, pick a warehouse and complete the sale in one go." },
+    { n: 2, title: "Record a sale", caption: "Add items to the cart, pick a warehouse and complete the sale in one go." , tall: true, wide: true },
     { n: 3, title: "Stock levels", caption: "Quantities by warehouse, low-stock and expiry alerts, and orders waiting for stock." },
-    { n: 4, title: "Bill", caption: "A clean bill with a PDF download, WhatsApp sharing and print." },
-    { n: 5, title: "Receivables & payables", caption: "Who owes you, who you owe, and how old each balance is." },
+    { n: 4, title: "Bill", caption: "A clean bill with a PDF download, WhatsApp sharing and print." , tall: true, wide: true },
+    { n: 5, title: "Receivables & payables", caption: "Who owes you, who you owe, and how old each balance is." , tall: true, wide: true },
     { n: 6, title: "Profit & loss", caption: "Revenue, cost of goods, waste and net profit for any period." },
   ],
   "sf-lims": [
