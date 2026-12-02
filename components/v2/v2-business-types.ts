@@ -90,33 +90,5 @@ export const BUSINESS_TYPES: Record<string, BType[]> = {
         { q: "How do we start?", a: "Book a call. We sit with you, set up your menu and recipes and go live together." },
       ],
     },
-    {
-      slug: "small-manufacturing", label: "Small manufacturing", short: "Raw material to finished goods",
-      h1: "Raw material to finished goods, tracked.",
-      sub: "Bills of materials, batches and warehouses in one system, already used by small manufacturers across Bihar and Jharkhand.",
-      lead: "Every purchase, production and sale is recorded the moment it happens, so you know what you hold and what it cost.",
-      changes: [
-        { t: "Materials that follow production", d: "A bill of materials links each product to the raw material it needs." },
-        { t: "Batches and serials", d: "Track batches and serial numbers, with expiry where it matters." },
-        { t: "Buying with a plan", d: "Purchase orders and suppliers in one place, with payables updated on receipt." },
-        { t: "Every movement on record", d: "A full audit trail across stock movements, by warehouse." },
-      ],
-      features: [
-        "Bill of materials for manufacturing and assembly",
-        "Batch and serial number tracking",
-        "Real-time stock across multiple warehouses",
-        "Purchase orders and supplier management",
-        "Quotations and sales orders with dispatch tracking",
-        "GST-compliant invoicing",
-        "Receivables and payables with payment recording",
-        "A full audit trail across every stock movement",
-      ],
-      faq: [
-        { q: "Can it handle raw material and finished goods?", a: "Yes. A bill of materials links finished goods to the raw material they use." },
-        { q: "Can I track batches?", a: "Yes. Batch and serial number tracking is included." },
-        { q: "Is there an example?", a: "Yes. Read how a plastic container manufacturer uses it in our case study." },
-        { q: "How do we start?", a: "Book a call. We sit with you, set up your items and go live together." },
-      ],
-    },
   ],
 };
