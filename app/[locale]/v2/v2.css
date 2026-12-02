@@ -1223,3 +1223,22 @@ html:has(.v2-root), body:has(.v2-root) { overflow-x: clip; }
 .v2-root .v2-cta-orange h2 { color: #fff; }
 .v2-cta-orange .v2-chapter-h2 em { color: #1a0c02; }
 .v2-cta-orange .v2-cta-link { color: #fff; }
+
+/* calmer accents: orange only for small highlights and buttons */
+.v2-cta-orange { background: #0b0b0f !important; }
+.v2-cta-orange .v2-chapter-kicker { color: var(--v2-orange); }
+.v2-cta-orange .v2-chapter-h2 em { color: var(--v2-peach); }
+.v2-band.light .v2-chapter-kicker, .v2-band.light .v2-who .v2-who-k, .v2-band.light .v2-more-card span { color: #6b645b; }
+.v2-band.light .v2-feat-n, .v2-band.light .v2-steps-list span { color: #8a8379; }
+.v2-band.light .v2-steps-list li { border-top-color: rgba(20,17,13,.25); }
+.v2-band.light .v2-solve-c { color: #4a4540; }
+.v2-band.light .v2-pr-card li::before, .v2-band.light .v2-pr-every li::before { color: #14110d; }
+.v2-bt-hero { background: radial-gradient(ellipse 70% 60% at 50% 38%, color-mix(in srgb, var(--bt-a) 16%, transparent), transparent 70%), #000; }
+.v2-bt-band.accent { background: #fff; }
+.v2-root .v2-bt-band.accent h2 { color: #14110d; }
+.v2-bt-band.accent .v2-chapter-kicker { color: #6b645b; }
+.v2-bt-band.accent .v2-feature-grid li { background: #f6f3ee; border-top: 3px solid var(--bt-a); border-radius: 10px; }
+.v2-bt-band.accent .v2-feat-n { color: #8a8379; }
+.v2-bt-band.light { background: #f6f3ee; }
+.v2-bt-band.light .v2-chapter-kicker { color: #6b645b; }
+.v2-bt-band.light .v2-solve { border-top-color: var(--bt-a); }
