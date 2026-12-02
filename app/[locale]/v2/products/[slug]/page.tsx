@@ -6,6 +6,7 @@ import { v2Href } from "@/components/v2/v2-nav-data";
 import { productVideo } from "@/components/v2/v2-product-media";
 import V2LazyVideo from "@/components/v2/V2LazyVideo";
 import V2ProductReel from "@/components/v2/V2ProductReel";
+import V2Pricing from "@/components/v2/V2Pricing";
 import { PRODUCT_SCREENS } from "@/components/v2/v2-product-screens";
 import { USE_CASES } from "@/components/v2/v2-use-cases";
 import fs from "node:fs";
@@ -154,6 +155,8 @@ export default async function V2ProductDetail({
           ))}
         </ul>
       </section>
+
+      <V2Pricing slug={p.slug} />
 
       {cases.length > 0 && (
         <section className="v2-solves">
