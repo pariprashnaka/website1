@@ -1,3 +1,4 @@
+import { TOOLS } from "@/components/v2/v2-tools";
 import type { MetadataRoute } from "next";
 import { getAllPostsMeta } from "@/lib/blog";
 import { caseStudies, products } from "@/lib/content";
@@ -12,6 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { route: "/products",    changeFrequency: "weekly",  priority: 0.9 },
     { route: "/case-studies",changeFrequency: "weekly",  priority: 0.8 },
     { route: "/blog",        changeFrequency: "daily",   priority: 0.8 },
+    { route: "/tools",       changeFrequency: "monthly", priority: 0.7 },
     { route: "/about",       changeFrequency: "monthly", priority: 0.7 },
     { route: "/contact",     changeFrequency: "monthly", priority: 0.7 },
     { route: "/privacy",     changeFrequency: "monthly", priority: 0.3 },
@@ -50,5 +52,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ts.map((t) => ({ url: `${base}/products/${slug}/${t.slug}`, lastModified: new Date(), changeFrequency: "monthly" as const, priority: 0.8 })),
   );
 
-  return [...staticEntries, ...productEntries, ...typeEntries, ...blogEntries, ...caseStudyEntries];
+  const toolEntries = TOOLS.map((t) => ({ url: `${base}/tools/${t.slug}`, lastModified: new Date(), changeFrequency: "monthly" as const, priority: 0.7 }));
+
+  return [...staticEntries, ...toolEntries, ...productEntries, ...typeEntries, ...blogEntries, ...caseStudyEntries];
 }

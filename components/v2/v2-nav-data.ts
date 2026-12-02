@@ -32,6 +32,7 @@ export const NAV: NavItem[] = [
     children: [
       { label: "Case Studies", href: "/case-studies", desc: "Real operations, real results" },
       { label: "Blog", href: "/blog", desc: "Articles and data on running operations" },
+      { label: "Free tools", href: "/tools", desc: "GST, reorder point and PF & ESI calculators" },
     ],
   },
   {

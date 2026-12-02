@@ -6,6 +6,7 @@ import { v2Href } from "@/components/v2/v2-nav-data";
 import { productVideo } from "@/components/v2/v2-product-media";
 import V2LazyVideo from "@/components/v2/V2LazyVideo";
 import V2ProductReel from "@/components/v2/V2ProductReel";
+import V2PriceStrip from "@/components/v2/V2PriceStrip";
 import V2Pricing from "@/components/v2/V2Pricing";
 import { PRODUCT_SCREENS } from "@/components/v2/v2-product-screens";
 import { PRICING } from "@/components/v2/v2-pricing";
@@ -73,6 +74,9 @@ export default async function V2ProductDetail({
 
   return (
     <main>
+      {PRICING[p.slug] && PRICING[p.slug].plans[0].price !== null && (
+        <V2PriceStrip name={p.name} price={PRICING[p.slug].plans[0].price as number} unit={PRICING[p.slug].plans[0].unit ?? "month"} href={v2Href("/contact")} />
+      )}
       <section className={`v2-page-hero v2-product-hero${video ? " v2-chapter--video" : ""}`}>
         {video && (
           <>

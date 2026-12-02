@@ -5,6 +5,92 @@ export type BType = {
 };
 
 export const BUSINESS_TYPES: Record<string, BType[]> = {
+  "sf-lims": [
+    {
+      slug: "pathology-lab", label: "Pathology lab", short: "Sample to report, in one place",
+      h1: "From sample to report, in one place.",
+      sub: "Register the patient, track the sample, enter the result and send the report on WhatsApp, with every step on record.",
+      lead: "SF LIMS carries each patient from registration to report, so nothing is retyped and nothing gets lost between the front desk and the bench.",
+      changes: [
+        { t: "One record per patient", d: "Every patient gets a unique ID at registration, with their full history in one place." },
+        { t: "Results without retyping", d: "Results are entered against ICMR reference ranges, with automatic flagging for age and gender." },
+        { t: "Reports on WhatsApp", d: "The finished report goes to the patient on WhatsApp. Partial reports can be released on their own." },
+        { t: "Reagents that follow tests", d: "Reagent and consumable stock goes down as tests are run, with the oldest stock used first." },
+      ],
+      features: [
+        "Patient registration with unique ID and full history",
+        "348-parameter test catalog with ICMR reference ranges",
+        "Age and gender banded ranges with auto-flagging",
+        "Lab queue with real-time sample status",
+        "Report generation with WhatsApp delivery",
+        "Reagent and consumable stock management (FEFO)",
+        "GST-compliant billing, payments and receipts",
+        "Role-based access for pathologist, lab staff and front desk",
+      ],
+      faq: [
+        { q: "Does it have our tests and ranges?", a: "Yes. It comes with a 348-parameter catalog across 25 panels, built on ICMR norms, with age and gender ranges." },
+        { q: "Can reports go on WhatsApp?", a: "Yes. Report generation includes WhatsApp delivery." },
+        { q: "Can staff see only what they need?", a: "Yes. Pathologist, lab staff and front desk each see their own part of the system." },
+        { q: "How do we start?", a: "Book a call. We sit with you, set up your tests, rates and team, and go live together." },
+      ],
+    },
+    {
+      slug: "diagnostic-centre", label: "Diagnostic centre", short: "Machines, branches and critical values",
+      h1: "Machines, branches and critical values, connected.",
+      sub: "Results flow from the analyzer to the report, and every branch works from the same system.",
+      lead: "For a centre with machines and more than one location, SF LIMS keeps results, alerts and records consistent everywhere.",
+      changes: [
+        { t: "Machine to report", d: "Analyzer integration over HL7 brings results straight from the machine, with no manual transcription." },
+        { t: "Critical values, handled", d: "Critical value alerts come with escalation, so urgent results reach the right person." },
+        { t: "Follow-up tests, automatic", d: "Reflex rules add the follow-up test when a result crosses a trigger value." },
+        { t: "Every branch, one system", d: "Multi-lab and branch support, with a full audit trail across the work." },
+      ],
+      features: [
+        "Analyzer integration with HL7 auto-ingestion",
+        "No manual transcription from machine to report",
+        "Reflex rules for automatic follow-up tests",
+        "Critical value alerts with escalation",
+        "Partial report release and a mandatory re-run audit trail",
+        "Multi-lab and branch support",
+        "Reagent and consumable stock (FEFO)",
+        "Role-based access for pathologist, lab staff and front desk",
+      ],
+      faq: [
+        { q: "Will it connect to our analyzer?", a: "Yes, through HL7 where the machine supports it. Tell us the model and we will confirm." },
+        { q: "Can we run several branches?", a: "Yes. Multi-lab and branch support is part of the system." },
+        { q: "What happens to a critical result?", a: "A critical value alert is raised and escalated, so it does not sit unseen." },
+        { q: "How do we start?", a: "Book a call. We sit with you, connect your machines and go live together." },
+      ],
+    },
+    {
+      slug: "collection-centre", label: "Collection centre", short: "Samples tracked from the first tube",
+      h1: "Every sample tracked from the first tube.",
+      sub: "Log each sample as it is collected, see its status, and record why one is rejected.",
+      lead: "SF LIMS follows each tube from collection to result, so the centre and the lab always know where a sample stands.",
+      changes: [
+        { t: "Collection on record", d: "Each patient is registered once, and every sample collected is logged against them." },
+        { t: "A live queue", d: "The lab queue shows the status of every sample in real time." },
+        { t: "Rejections with reasons", d: "A sample rejection workflow captures the reason, so re-collection is quick and clear." },
+        { t: "Reports to the patient", d: "Finished reports reach the patient on WhatsApp." },
+      ],
+      features: [
+        "Patient registration with unique ID",
+        "Sample collection with real-time status tracking",
+        "Sample rejection workflow with reason capture",
+        "Lab queue visible to the whole team",
+        "Report generation with WhatsApp delivery",
+        "GST-compliant billing, payments and receipts",
+        "Role-based access for your team",
+        "Multi-lab and branch support",
+      ],
+      faq: [
+        { q: "Can we see where a sample is?", a: "Yes. The lab queue shows each sample's status in real time." },
+        { q: "What if a sample is rejected?", a: "The rejection is recorded with its reason, so the team knows what to recollect." },
+        { q: "Can several centres share one system?", a: "Yes. Multi-lab and branch support is included." },
+        { q: "How do we start?", a: "Book a call. We sit with you, set up your tests and team, and go live together." },
+      ],
+    },
+  ],
   "sf-inventory-system": [
     {
       slug: "retail-shop", label: "Retail shop", short: "Billing, stock and the day's profit",

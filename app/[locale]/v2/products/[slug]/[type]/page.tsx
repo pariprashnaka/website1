@@ -39,6 +39,9 @@ const ACC: Record<string, { a: string; ink: string }> = {
   "retail-shop": { a: "#e8731a", ink: "#1a0c02" },
   "trading-business": { a: "#3fe0c5", ink: "#04201b" },
   "restaurant-cafe": { a: "#f5b94a", ink: "#241600" },
+  "pathology-lab": { a: "#e8731a", ink: "#1a0c02" },
+  "diagnostic-centre": { a: "#7aa2ff", ink: "#0a1230" },
+  "collection-centre": { a: "#3fe0c5", ink: "#04201b" },
   "small-manufacturing": { a: "#7aa2ff", ink: "#0a1230" },
 };
 
