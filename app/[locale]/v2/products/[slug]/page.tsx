@@ -113,9 +113,10 @@ export default async function V2ProductDetail({
       {BUSINESS_TYPES[p.slug] && (
         <section className="v2-more" style={{ paddingTop: 0 }}>
           <p className="v2-chapter-kicker">Built for your kind of business</p>
+          <h2 className="v2-chapter-h2 v2-left v2-more-h">Pick yours, see how it works for you.</h2>
           <div className="v2-more-grid">
             {BUSINESS_TYPES[p.slug].map((b) => (
-              <Link key={b.slug} href={v2Href(`/products/${p.slug}/${b.slug}`)} className="v2-more-card"><span>{b.short}</span><strong>{b.label}</strong></Link>
+              <Link key={b.slug} href={v2Href(`/products/${p.slug}/${b.slug}`)} className="v2-more-card v2-more-act"><span>{b.short}</span><strong>{b.label}</strong><em>See how it works <i>→</i></em></Link>
             ))}
           </div>
         </section>
