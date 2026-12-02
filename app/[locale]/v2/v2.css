@@ -1270,3 +1270,4 @@ html:has(.v2-root), body:has(.v2-root) { overflow-x: clip; }
 .v2-cx-more{margin-top:28px}
 @media(max-width:700px){.v2-cx{grid-template-columns:1fr}}
 .v2-cx-hero{min-height:0 !important;height:auto !important;padding:150px 20px 30px !important}
+.v2-band.light .v2-uc-body p{color:#3a3530 !important}

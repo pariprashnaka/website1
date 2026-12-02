@@ -31,6 +31,7 @@ export default function V2Pricing({ slug }: { slug: string }) {
         </div>
         <div>
           <p className="v2-chapter-kicker">About pricing</p>
+          <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: d.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }) }} />
           <dl className="v2-pr-faq">{d.faq.map((f) => <div key={f.q}><dt>{f.q}</dt><dd>{f.a}</dd></div>)}</dl>
         </div>
       </div>

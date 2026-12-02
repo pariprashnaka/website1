@@ -105,6 +105,7 @@ export default async function V2BusinessType({ params }: P) {
       <div className="v2-bt-band light">
       <section className="v2-pr">
         <p className="v2-chapter-kicker">Questions</p>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: t.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }) }} />
         <dl className="v2-pr-faq">{t.faq.map((f) => <div key={f.q}><dt>{f.q}</dt><dd>{f.a}</dd></div>)}</dl>
       </section>
       </div>
@@ -121,7 +122,7 @@ export default async function V2BusinessType({ params }: P) {
 
       <section className="v2-chapter v2-cta-chapter">
         <p className="v2-chapter-kicker">Next step</p>
-        <h2 className="v2-chapter-h2">See it<br /><em>on your own stock.</em></h2>
+        <h2 className="v2-chapter-h2">See it<br /><em>{slug === "sf-lims" ? "in your own lab." : "on your own stock."}</em></h2>
         <Link href={v2Href("/contact")} className="v2-cta-link v2-cta-static">Book a 30-minute demo<Arrow /></Link>
       </section>
     </main>

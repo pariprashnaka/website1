@@ -78,6 +78,8 @@ export const FOOTER_COLUMNS: { title: string; links: NavLeaf[] }[] = [
     links: [
       { label: "About", href: "/about" },
       { label: "Careers", href: "/careers" },
+      { label: "Partner with us", href: "/partner" },
+      { label: "Free tools", href: "/tools" },
       { label: "Blog", href: "/blog" },
       { label: "Case Studies", href: "/case-studies" },
       { label: "Contact", href: "/contact" },
