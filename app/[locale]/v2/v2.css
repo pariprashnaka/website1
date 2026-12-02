@@ -1271,3 +1271,7 @@ html:has(.v2-root), body:has(.v2-root) { overflow-x: clip; }
 @media(max-width:700px){.v2-cx{grid-template-columns:1fr}}
 .v2-cx-hero{min-height:0 !important;height:auto !important;padding:150px 20px 30px !important}
 .v2-band.light .v2-uc-body p{color:#3a3530 !important}
+
+.v2-official{max-width:860px;margin:0 auto;padding:28px 20px 48px;text-align:center;font-size:13px;line-height:1.6;color:rgba(255,255,255,.55)}
+.v2-official strong{color:rgba(255,255,255,.8)}
+.v2-official a{color:inherit;text-decoration:underline}

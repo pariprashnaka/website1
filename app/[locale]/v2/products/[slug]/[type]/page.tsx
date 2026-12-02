@@ -1,3 +1,4 @@
+import V2Official from "@/components/v2/V2Official";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import fs from "node:fs";
@@ -125,6 +126,7 @@ export default async function V2BusinessType({ params }: P) {
         <h2 className="v2-chapter-h2">See it<br /><em>{slug === "sf-lims" ? "in your own lab." : "on your own stock."}</em></h2>
         <Link href={v2Href("/contact")} className="v2-cta-link v2-cta-static">Book a 30-minute demo<Arrow /></Link>
       </section>
+      <V2Official />
     </main>
   );
 }

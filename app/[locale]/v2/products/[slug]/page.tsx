@@ -1,3 +1,4 @@
+import V2Official from "@/components/v2/V2Official";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Link } from "@/i18n/navigation";
@@ -262,6 +263,7 @@ export default async function V2ProductDetail({
           </svg>
         </Link>
       </section>
+      <V2Official />
     </main>
   );
 }
