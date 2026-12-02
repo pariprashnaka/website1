@@ -1170,3 +1170,25 @@ html:has(.v2-root), body:has(.v2-root) { overflow-x: clip; }
 .v2-pr-faq dt { color: var(--v2-hi); font-size: 17px; font-weight: 500; }
 .v2-pr-faq dd { margin: 6px 0 0; color: var(--v2-md); font-size: 15px; line-height: 1.55; }
 @media (max-width: 900px) { .v2-pr { padding-top: 60px; padding-bottom: 60px; } .v2-pr-grid { grid-template-columns: 1fr; } .v2-pr-lower { grid-template-columns: 1fr; gap: 40px; } .v2-pr-blurb { min-height: 0; } }
+
+/* business-type pages: each section has its own look so the eye knows the content changed */
+.v2-bt-hero { background: radial-gradient(ellipse 70% 60% at 50% 38%, color-mix(in srgb, var(--bt-a) 38%, transparent), transparent 70%), #000; }
+.v2-bt-hero .v2-chapter-kicker { color: var(--bt-a); }
+.v2-bt-hero .v2-cta-link { background: var(--bt-a); color: var(--bt-ink); border-color: var(--bt-a); }
+.v2-bt-band { width: 100%; }
+.v2-bt-band.light { background: #f4efe6; }
+.v2-root .v2-bt-band.light h2, .v2-root .v2-bt-band.light h3 { color: #14110d; }
+.v2-bt-band.light .v2-chapter-kicker { color: color-mix(in srgb, var(--bt-a) 70%, #000); }
+.v2-bt-band.light .v2-solve { background: #fff; border: 0; border-top: 4px solid var(--bt-a); box-shadow: 0 14px 40px rgba(60,40,10,.10); }
+.v2-bt-band.light .v2-solve h3 { color: #14110d; }
+.v2-bt-band.light .v2-solve-c { color: #4a4540; }
+.v2-bt-band.light .v2-pr-faq dt { color: #14110d; }
+.v2-bt-band.light .v2-pr-faq dd { color: #5a554e; }
+.v2-bt-band.accent { background: linear-gradient(135deg, var(--bt-a), color-mix(in srgb, var(--bt-a) 70%, #000)); }
+.v2-root .v2-bt-band.accent h2 { color: var(--bt-ink); }
+.v2-bt-band.accent .v2-chapter-kicker { color: color-mix(in srgb, var(--bt-ink) 75%, transparent); }
+.v2-bt-band.accent .v2-feature-grid { background: transparent; gap: 12px; border: 0; }
+.v2-bt-band.accent .v2-feature-grid li { background: rgba(255,255,255,.9); color: #1a1a1a; border-radius: 14px; font-weight: 500; }
+.v2-bt-band.accent .v2-feat-n { color: color-mix(in srgb, var(--bt-a) 80%, #000); font-weight: 700; }
+.v2-bt .v2-cta-chapter .v2-chapter-h2 em { color: var(--bt-a); }
+.v2-bt-band .v2-feature-wrap { border-top: 0; }

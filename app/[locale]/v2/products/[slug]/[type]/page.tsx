@@ -35,6 +35,13 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   };
 }
 
+const ACC: Record<string, { a: string; ink: string }> = {
+  "retail-shop": { a: "#e8731a", ink: "#1a0c02" },
+  "trading-business": { a: "#3fe0c5", ink: "#04201b" },
+  "restaurant-cafe": { a: "#f5b94a", ink: "#241600" },
+  "small-manufacturing": { a: "#7aa2ff", ink: "#0a1230" },
+};
+
 const Arrow = () => (<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>);
 
 export default async function V2BusinessType({ params }: P) {
@@ -45,9 +52,10 @@ export default async function V2BusinessType({ params }: P) {
   if (!p || !t) notFound();
   const screens = (PRODUCT_SCREENS[slug] ?? []).map((x) => ({ ...x, src: shotSrc(slug, x.n) }));
   const others = all.filter((x) => x.slug !== type);
+  const acc = ACC[type] ?? ACC["retail-shop"];
   return (
-    <main>
-      <section className="v2-page-hero v2-product-hero">
+    <main className="v2-bt" style={{ "--bt-a": acc.a, "--bt-ink": acc.ink } as React.CSSProperties}>
+      <section className="v2-page-hero v2-product-hero v2-bt-hero">
         <p className="v2-chapter-kicker">{p.name} · {t.label}</p>
         <h1 className="v2-page-h1">{t.h1}</h1>
         <p className="v2-page-sub">{t.sub}</p>
@@ -61,6 +69,7 @@ export default async function V2BusinessType({ params }: P) {
         </div>
       </section>
 
+      <div className="v2-bt-band light">
       <section className="v2-solves">
         <p className="v2-chapter-kicker">What changes</p>
         <h2 className="v2-chapter-h2 v2-left">A calmer day, start to finish.</h2>
@@ -70,6 +79,7 @@ export default async function V2BusinessType({ params }: P) {
           ))}
         </div>
       </section>
+      </div>
 
       {screens.some((x) => x.src) && (
         <section className="v2-shots" aria-label={`${p.name} screens`}>
@@ -79,6 +89,7 @@ export default async function V2BusinessType({ params }: P) {
         </section>
       )}
 
+      <div className="v2-bt-band accent">
       <section className="v2-feature-wrap">
         <p className="v2-chapter-kicker">What you get</p>
         <h2 className="v2-chapter-h2 v2-left">Everything you need, in one system.</h2>
@@ -86,11 +97,14 @@ export default async function V2BusinessType({ params }: P) {
           {t.features.map((f, i) => (<li key={f}><span className="v2-feat-n">{String(i + 1).padStart(2, "0")}</span>{f}</li>))}
         </ul>
       </section>
+      </div>
 
+      <div className="v2-bt-band light">
       <section className="v2-pr">
         <p className="v2-chapter-kicker">Questions</p>
         <dl className="v2-pr-faq">{t.faq.map((f) => <div key={f.q}><dt>{f.q}</dt><dd>{f.a}</dd></div>)}</dl>
       </section>
+      </div>
 
       <section className="v2-more">
         <p className="v2-chapter-kicker">Other businesses we build this for</p>
