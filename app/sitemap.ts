@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { getAllPostsMeta } from "@/lib/blog";
 import { caseStudies, products } from "@/lib/content";
+import { BUSINESS_TYPES } from "@/components/v2/v2-business-types";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = "https://systemfriendly.com";
@@ -45,5 +46,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.9,
   }));
 
-  return [...staticEntries, ...productEntries, ...blogEntries, ...caseStudyEntries];
+  const typeEntries = Object.entries(BUSINESS_TYPES).flatMap(([slug, ts]) =>
+    ts.map((t) => ({ url: `${base}/products/${slug}/${t.slug}`, lastModified: new Date(), changeFrequency: "monthly" as const, priority: 0.8 })),
+  );
+
+  return [...staticEntries, ...productEntries, ...typeEntries, ...blogEntries, ...caseStudyEntries];
 }

@@ -8,6 +8,7 @@ import V2LazyVideo from "@/components/v2/V2LazyVideo";
 import V2ProductReel from "@/components/v2/V2ProductReel";
 import V2Pricing from "@/components/v2/V2Pricing";
 import { PRODUCT_SCREENS } from "@/components/v2/v2-product-screens";
+import { BUSINESS_TYPES } from "@/components/v2/v2-business-types";
 import { USE_CASES } from "@/components/v2/v2-use-cases";
 import fs from "node:fs";
 import path from "node:path";
@@ -99,6 +100,17 @@ export default async function V2ProductDetail({
           )}
         </div>
       </section>
+
+      {BUSINESS_TYPES[p.slug] && (
+        <section className="v2-more" style={{ paddingTop: 0 }}>
+          <p className="v2-chapter-kicker">Built for your kind of business</p>
+          <div className="v2-more-grid">
+            {BUSINESS_TYPES[p.slug].map((b) => (
+              <Link key={b.slug} href={v2Href(`/products/${p.slug}/${b.slug}`)} className="v2-more-card"><span>{b.short}</span><strong>{b.label}</strong></Link>
+            ))}
+          </div>
+        </section>
+      )}
 
       {screens.length > 0 && (
         <section className="v2-shots" aria-label={`${p.name} screens`}>
