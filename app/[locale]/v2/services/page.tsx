@@ -35,7 +35,7 @@ export default function V2Services() {
 
       <V2ServiceStack items={items} />
 
-      <section className="v2-steps">
+      <div className="v2-band light"><section className="v2-steps">
         <p className="v2-chapter-kicker">How we work</p>
         <h2 className="v2-chapter-h2 v2-left">Five steps, no surprises.</h2>
         <ol className="v2-steps-list">
@@ -43,7 +43,7 @@ export default function V2Services() {
             <li key={p.idx}><span>{p.idx}</span><h3>{p.title}</h3><p>{p.desc}</p></li>
           ))}
         </ol>
-      </section>
+      </section></div>
 
       <section className="v2-steps">
         <p className="v2-chapter-kicker">Our toolbox</p>
