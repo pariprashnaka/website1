@@ -17,7 +17,7 @@ export default function V2Pricing({ slug }: { slug: string }) {
             <h3>{p.name}</h3>
             <p className="v2-pr-blurb">{p.blurb}</p>
             <p className="v2-pr-price">
-              {p.price === null ? <b>Custom</b> : <><b>₹{p.price.toLocaleString("en-IN")}</b><span> / month</span></>}
+              {p.price === null ? <b>Custom</b> : <><b>₹{p.price.toLocaleString("en-IN")}</b><span> / {p.unit ?? "month"}</span></>}
             </p>
             <Link href={v2Href("/contact")} className={`v2-pr-btn${p.popular ? " solid" : ""}`}>{p.cta}</Link>
             <ul>{p.features.map((f) => <li key={f} className={f.startsWith("Everything in") ? "lead" : undefined}>{f}</li>)}</ul>
