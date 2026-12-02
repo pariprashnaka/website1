@@ -8,6 +8,7 @@ import V2LazyVideo from "@/components/v2/V2LazyVideo";
 import V2ProductReel from "@/components/v2/V2ProductReel";
 import V2Pricing from "@/components/v2/V2Pricing";
 import { PRODUCT_SCREENS } from "@/components/v2/v2-product-screens";
+import { PRICING } from "@/components/v2/v2-pricing";
 import { BUSINESS_TYPES } from "@/components/v2/v2-business-types";
 import { USE_CASES } from "@/components/v2/v2-use-cases";
 import fs from "node:fs";
@@ -66,6 +67,8 @@ export default async function V2ProductDetail({
   const screens = (PRODUCT_SCREENS[p.slug] ?? []).map((x) => ({ ...x, src: shotSrc(p.slug, x.n) }));
   const cases = USE_CASES.filter((u) => u.productSlug === p.slug).slice(0, 6);
   const audiences = Array.from(new Set(USE_CASES.filter((u) => u.productSlug === p.slug).map((u) => WHO[u.who]).filter(Boolean)));
+  let bi = 0;
+  const band = () => (bi++ % 2 === 0 ? "v2-band light" : "v2-band dark");
   const others = products.filter((x) => x.slug !== p.slug).slice(0, 3);
 
   return (
@@ -88,6 +91,7 @@ export default async function V2ProductDetail({
         </Link>
       </section>
 
+      <div className={band()}>
       <section className="v2-prose-wrap">
         <div className="v2-prose">
           <p className="v2-chapter-kicker">Overview</p>
@@ -111,8 +115,10 @@ export default async function V2ProductDetail({
           </div>
         </section>
       )}
+      </div>
 
       {screens.length > 0 && (
+        <div className={band()}>
         <section className="v2-shots" aria-label={`${p.name} screens`}>
           <p className="v2-chapter-kicker">Inside the product</p>
           <h2 className="v2-chapter-h2 v2-left">See what you&rsquo;re getting.</h2>
@@ -145,8 +151,10 @@ export default async function V2ProductDetail({
           </div>
           )}
         </section>
+        </div>
       )}
 
+      <div className={band()}>
       <section className="v2-split">
         <div>
           <p className="v2-chapter-kicker">The problem</p>
@@ -157,7 +165,9 @@ export default async function V2ProductDetail({
           <p className="v2-prose-body">{p.solution}</p>
         </div>
       </section>
+      </div>
 
+      <div className={band()}>
       <section className="v2-feature-wrap">
         <p className="v2-chapter-kicker">What&rsquo;s inside</p>
         <h2 className="v2-chapter-h2 v2-left">Everything in one system.</h2>
@@ -167,10 +177,12 @@ export default async function V2ProductDetail({
           ))}
         </ul>
       </section>
+      </div>
 
-      <V2Pricing slug={p.slug} />
+      {PRICING[p.slug] && (<div className={band()}><V2Pricing slug={p.slug} /></div>)}
 
       {cases.length > 0 && (
+        <div className={band()}>
         <section className="v2-solves">
           <p className="v2-chapter-kicker">Problems it solves</p>
           <h2 className="v2-chapter-h2 v2-left">Real headaches, fixed.</h2>
@@ -188,8 +200,10 @@ export default async function V2ProductDetail({
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
           </Link>
         </section>
+        </div>
       )}
 
+      <div className={band()}>
       <section className="v2-steps">
         <p className="v2-chapter-kicker">Getting started</p>
         <h2 className="v2-chapter-h2 v2-left">From first call to daily use.</h2>
@@ -199,7 +213,9 @@ export default async function V2ProductDetail({
           ))}
         </ol>
       </section>
+      </div>
 
+      <div className={band()}>
       <section className="v2-prose-wrap">
         <div className="v2-prose">
           <p className="v2-chapter-kicker">In production</p>
@@ -214,7 +230,9 @@ export default async function V2ProductDetail({
           )}
         </div>
       </section>
+      </div>
 
+      <div className={band()}>
       <section className="v2-more">
         <p className="v2-chapter-kicker">More products</p>
         <div className="v2-more-grid">
@@ -226,8 +244,9 @@ export default async function V2ProductDetail({
           ))}
         </div>
       </section>
+      </div>
 
-      <section className="v2-chapter v2-cta-chapter">
+      <section className="v2-chapter v2-cta-chapter v2-cta-orange">
         <p className="v2-chapter-kicker">Next step</p>
         <h2 className="v2-chapter-h2">
           See {p.name}<br /><em>on your own data.</em>
