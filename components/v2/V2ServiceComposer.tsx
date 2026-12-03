@@ -76,7 +76,7 @@ export default function V2ServiceComposer({ items, ctaHref }: { items: CompItem[
               const on = sel.includes(it.slug);
               return (
                 <g key={it.slug} className={`v2-cmp-node${on ? " on" : ""}`} transform={`translate(${p.x} ${p.y})`} onClick={() => toggle(it.slug)}>
-                  <circle r="40" />
+                  <circle r="47" />
                   <text textAnchor="middle" dy="5">{it.label}</text>
                 </g>
               );
