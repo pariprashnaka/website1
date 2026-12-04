@@ -1,19 +1,23 @@
 /** Sutra: an original illustrated assistant avatar. Sits inside the existing .v2-orb ring so the
  *  idle / think / talk animation states keep working. */
+import { useId } from "react";
+
 export default function SutraAvatar({ cls }: { cls: string }) {
+  const uid = useId().replace(/:/g, "");
+  const bg = `sa-bg-${uid}`, clip = `sa-clip-${uid}`;
   return (
     <span className={`v2-orb av ${cls}`} aria-hidden="true">
       <svg viewBox="0 0 100 100" focusable="false">
         <defs>
-          <radialGradient id="sa-bg" cx="35%" cy="25%" r="85%">
+          <radialGradient id={bg} cx="35%" cy="25%" r="85%">
             <stop offset="0" stopColor="#ffd9ae" />
             <stop offset="0.55" stopColor="#f08a2e" />
             <stop offset="1" stopColor="#b9490a" />
           </radialGradient>
-          <clipPath id="sa-clip"><circle cx="50" cy="50" r="50" /></clipPath>
+          <clipPath id={clip}><circle cx="50" cy="50" r="50" /></clipPath>
         </defs>
-        <g clipPath="url(#sa-clip)">
-          <rect width="100" height="100" fill="url(#sa-bg)" />
+        <g clipPath={`url(#${clip})`}>
+          <rect width="100" height="100" fill={`url(#${bg})`} />
           <path d="M24 52 Q18 16 50 14 Q82 16 76 52 Q77 74 66 82 L34 82 Q23 74 24 52Z" fill="#1c1210" />
           <path d="M8 104 Q10 76 50 72 Q90 76 92 104Z" fill="#232a4a" />
           <rect x="43" y="60" width="14" height="16" rx="5" fill="#d9a077" />
