@@ -34,7 +34,7 @@ export default function V2ProductsPage() {
             <article key={p.slug} className={`v2-prod-row${i % 2 ? " flip" : ""}`}>
               <div className="v2-prod-copy">
                 <p className="v2-chapter-kicker">{p.tag}</p>
-                {PRODUCT_CODE[p.slug] && <p className="v2-code">{PRODUCT_CODE[p.slug]}</p>}
+                {PRODUCT_CODE[p.slug] && PRODUCT_CODE[p.slug] !== p.name && <p className="v2-code">{PRODUCT_CODE[p.slug]}</p>}
                 <h2 className="v2-prod-name">{p.name}</h2>
                 <p className="v2-prod-pitch">{p.pitch}</p>
                 <ul className="v2-prod-feats">

@@ -61,7 +61,7 @@ export default function V2Page() {
         <p className="v2-chapter-kicker">Manufacturing &amp; Distribution</p>
         <h2 className="v2-chapter-h2">Every shelf,<br /><em>accounted for.</em></h2>
         <p className="v2-lead v2-lead--flush">
-          SF Inventory System tracks stock as it moves — not as it&rsquo;s remembered.
+          SF-Inventory System tracks stock as it moves — not as it&rsquo;s remembered.
           Reorder points, batch traceability, and ERP sync, in real time.
         </p>
       </section>
@@ -73,7 +73,7 @@ export default function V2Page() {
         <p className="v2-chapter-kicker">Pharma &amp; Life Sciences</p>
         <h2 className="v2-chapter-h2">Every sample,<br /><em>traceable.</em></h2>
         <p className="v2-lead v2-lead--flush">
-          SF LIMS carries every sample from intake to certificate —
+          SF-LIMS carries every sample from intake to certificate —
           audit-ready, 21 CFR Part 11 compliant, by default.
         </p>
       </section>
@@ -85,7 +85,7 @@ export default function V2Page() {
         <p className="v2-chapter-kicker">Healthcare &amp; Hospitals</p>
         <h2 className="v2-chapter-h2">Every bed,<br /><em>visible.</em></h2>
         <p className="v2-lead v2-lead--flush">
-          SF HMS gives wards, supply rooms, and compliance teams one shared
+          SF-HMS gives wards, supply rooms, and compliance teams one shared
           picture — updated the moment anything changes.
         </p>
       </section>

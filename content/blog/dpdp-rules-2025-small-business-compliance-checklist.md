@@ -52,7 +52,7 @@ In each case the weak point is the same: data scattered across spreadsheets, pho
 
 ## Why proper software makes this easier
 
-Compliance becomes far cheaper when the data sits in one system with role-based access and an audit log, instead of twelve spreadsheets. That is a design principle in everything we build, including [SF LIMS](/products/sf-lims) for pathology labs and the [SF Inventory System](/products/sf-inventory-system) for businesses that keep customer and supplier records.
+Compliance becomes far cheaper when the data sits in one system with role-based access and an audit log, instead of twelve spreadsheets. That is a design principle in everything we build, including [SF-LIMS](/products/sf-lims) for pathology labs and the [SF-Inventory System](/products/sf-inventory-system) for businesses that keep customer and supplier records.
 
 ## Frequently asked questions
 

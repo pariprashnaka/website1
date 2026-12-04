@@ -5,7 +5,7 @@ import { v2Href } from "./v2-nav-data";
 type Seg = { t: string; href?: string };
 type Msg = { role: "user" | "bot"; text: string; cta?: boolean };
 
-const CHIPS = ["What do you build?", "Tell me about SF HMS", "I run a shop. What fits me?", "How do we start?"];
+const CHIPS = ["What do you build?", "Tell me about SF-HMS", "I run a shop. What fits me?", "How do we start?"];
 const FALLBACK = "I don't have a good answer to that one. A real person from the team will, though.";
 
 function parse(text: string): Seg[] {

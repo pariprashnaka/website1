@@ -49,7 +49,7 @@ Two developments are worth knowing:
 4. **Review payables before 31 March.** This is the cut-off for the deduction in that year.
 5. **Plan cash flow.** Faster payments to small suppliers have to be funded somewhere, so forecast them.
 
-This is a purchase-to-pay problem. When purchase orders, goods received and supplier bills live in one system, every payable has a due date and an alert. That is what the [SF Inventory System](/products/sf-inventory-system) does: purchases update payables as goods are received, so the numbers are ready when the deadline matters.
+This is a purchase-to-pay problem. When purchase orders, goods received and supplier bills live in one system, every payable has a due date and an alert. That is what the [SF-Inventory System](/products/sf-inventory-system) does: purchases update payables as goods are received, so the numbers are ready when the deadline matters.
 
 ## Frequently asked questions
 

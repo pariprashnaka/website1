@@ -12,10 +12,10 @@ const BEFORE = [
 ];
 
 const AFTER = [
-  { step: "01", text: "Patient arrives", sub: "Registered digitally in SF LIMS" },
+  { step: "01", text: "Patient arrives", sub: "Registered digitally in SF-LIMS" },
   { step: "02", text: "Test order created", sub: "System generates unique sample ID" },
   { step: "03", text: "Sample goes to machine", sub: "Machine runs in 1–2 minutes" },
-  { step: "04", text: "Sample ID fed into SF LIMS", sub: "Result pulled in automatically" },
+  { step: "04", text: "Sample ID fed into SF-LIMS", sub: "Result pulled in automatically" },
   { step: "05", text: "Reference ranges checked", sub: "System flags values outside normal" },
   { step: "06", text: "Pathologist verifies + releases", sub: "Clinical judgment — not data entry" },
   { step: "07", text: "Report sent via WhatsApp", sub: "Auto-generated. Audit trail logged." },
@@ -65,7 +65,7 @@ export default function LIMSWorkflowDiagram() {
           textAlign: "center",
         }}>
           <span style={{ fontSize: 11, fontWeight: 700, color: "#EF4444", fontFamily: "var(--font-mono, monospace)", textTransform: "uppercase", letterSpacing: "0.08em" }}>
-            Before SF LIMS
+            Before SF-LIMS
           </span>
         </div>
         <div style={{
@@ -75,7 +75,7 @@ export default function LIMSWorkflowDiagram() {
           textAlign: "center",
         }}>
           <span style={{ fontSize: 11, fontWeight: 700, color: "var(--color-accent-blue)", fontFamily: "var(--font-mono, monospace)", textTransform: "uppercase", letterSpacing: "0.08em" }}>
-            After SF LIMS
+            After SF-LIMS
           </span>
         </div>
       </div>
@@ -214,7 +214,7 @@ export default function LIMSWorkflowDiagram() {
             Machine Integration — The Core USP
           </div>
           <div style={{ fontSize: 13, color: "var(--color-text-soft)", lineHeight: 1.6 }}>
-            Steps 4–7 are where SF LIMS changes everything. The machine result enters the system via sample ID — no human retyping, no Word document, no quality gap. The pathologist verifies. The system does everything else.
+            Steps 4–7 are where SF-LIMS changes everything. The machine result enters the system via sample ID — no human retyping, no Word document, no quality gap. The pathologist verifies. The system does everything else.
           </div>
         </div>
       </div>

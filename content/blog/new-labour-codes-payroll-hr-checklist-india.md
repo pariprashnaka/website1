@@ -47,7 +47,7 @@ The codes took effect on 21 November 2025, but the supporting central and state 
 5. **Update HR policies.** Working hours, leave and exit procedures need to match the new text.
 6. **Fix the data.** Attendance, leave balances and salary history should live in one system, not three, so recalculations are quick and defensible.
 
-That last point is where most small employers struggle. Statutory deductions and policy changes are easy to apply in a payroll system built for them and painful in spreadsheets. Our [SF HRMS Platform](/products/smart-hrms-platform) keeps biometric attendance, leave and payroll in sync, with statutory deductions handled for you.
+That last point is where most small employers struggle. Statutory deductions and policy changes are easy to apply in a payroll system built for them and painful in spreadsheets. Our [SF-HRMS Platform](/products/smart-hrms-platform) keeps biometric attendance, leave and payroll in sync, with statutory deductions handled for you.
 
 ## Frequently asked questions
 

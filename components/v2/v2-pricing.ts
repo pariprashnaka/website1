@@ -1,4 +1,4 @@
-// Edit prices and features here. Prices are in rupees, per month unless a plan sets another unit. Prices other than SF LIMS are drafts.
+// Edit prices and features here. Prices are in rupees, per month unless a plan sets another unit. Prices other than SF-LIMS are drafts.
 export type Plan = { name: string; price: number | null; unit?: string; blurb: string; popular?: boolean; cta: string; features: string[] };
 export type Pricing = { title: string; sub: string; plans: Plan[]; every: string[]; faq: { q: string; a: string }[] };
 

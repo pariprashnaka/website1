@@ -56,7 +56,7 @@ You do not need to quit the apps. Use them to be discovered, and move repeat cus
 2. Offer regulars a small reason to order direct, such as a free add-on.
 3. Track what share of orders comes from each channel, so the savings are measured, not assumed.
 
-We built the [SF Café Platform](/products/smart-cafe-platform) around this model, and it already runs a seven-café chain across multiple states. Read how it replaced paper menus and manual registers in [the case study](/case-studies/seven-cafe-chain).
+We built the [SF-Café Platform](/products/smart-cafe-platform) around this model, and it already runs a seven-café chain across multiple states. Read how it replaced paper menus and manual registers in [the case study](/case-studies/seven-cafe-chain).
 
 ## Frequently asked questions
 

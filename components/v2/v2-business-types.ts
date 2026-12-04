@@ -10,7 +10,7 @@ export const BUSINESS_TYPES: Record<string, BType[]> = {
       slug: "pathology-lab", label: "Pathology lab", short: "Sample to report, in one place",
       h1: "From sample to report, in one place.",
       sub: "Register the patient, track the sample, enter the result and send the report on WhatsApp, with every step on record.",
-      lead: "SF LIMS carries each patient from registration to report, so nothing is retyped and nothing gets lost between the front desk and the bench.",
+      lead: "SF-LIMS carries each patient from registration to report, so nothing is retyped and nothing gets lost between the front desk and the bench.",
       changes: [
         { t: "One record per patient", d: "Every patient gets a unique ID at registration, with their full history in one place." },
         { t: "Results without retyping", d: "Results are entered against ICMR reference ranges, with automatic flagging for age and gender." },
@@ -38,7 +38,7 @@ export const BUSINESS_TYPES: Record<string, BType[]> = {
       slug: "diagnostic-centre", label: "Diagnostic centre", short: "Machines, branches and critical values",
       h1: "Machines, branches and critical values, connected.",
       sub: "Results flow from the analyzer to the report, and every branch works from the same system.",
-      lead: "For a centre with machines and more than one location, SF LIMS keeps results, alerts and records consistent everywhere.",
+      lead: "For a centre with machines and more than one location, SF-LIMS keeps results, alerts and records consistent everywhere.",
       changes: [
         { t: "Machine to report", d: "Analyzer integration over HL7 brings results straight from the machine, with no manual transcription." },
         { t: "Critical values, handled", d: "Critical value alerts come with escalation, so urgent results reach the right person." },
@@ -66,7 +66,7 @@ export const BUSINESS_TYPES: Record<string, BType[]> = {
       slug: "collection-centre", label: "Collection centre", short: "Samples tracked from the first tube",
       h1: "Every sample tracked from the first tube.",
       sub: "Log each sample as it is collected, see its status, and record why one is rejected.",
-      lead: "SF LIMS follows each tube from collection to result, so the centre and the lab always know where a sample stands.",
+      lead: "SF-LIMS follows each tube from collection to result, so the centre and the lab always know where a sample stands.",
       changes: [
         { t: "Collection on record", d: "Each patient is registered once, and every sample collected is logged against them." },
         { t: "A live queue", d: "The lab queue shows the status of every sample in real time." },
@@ -96,7 +96,7 @@ export const BUSINESS_TYPES: Record<string, BType[]> = {
       slug: "retail-shop", label: "Retail shop", short: "Billing, stock and the day's profit",
       h1: "Inventory and billing for your shop.",
       sub: "Know what is on the shelf, bill in a few taps, and see the day's profit before you close.",
-      lead: "SF Inventory System keeps your catalogue, stock and billing in one place, so the shelf, the counter and the register always agree.",
+      lead: "SF-Inventory System keeps your catalogue, stock and billing in one place, so the shelf, the counter and the register always agree.",
       changes: [
         { t: "Billing at the counter", d: "Record a sale in a few taps on your phone or computer. GST is worked out for you and stock goes down at once." },
         { t: "Shelves that never surprise you", d: "Low-stock alerts tell you what to reorder before it runs out, and stock aging shows what is not moving." },
@@ -171,7 +171,7 @@ export const BUSINESS_TYPES: Record<string, BType[]> = {
       ],
       faq: [
         { q: "Does it work out ingredient use?", a: "Yes. With a bill of materials per dish, each sale reduces the ingredients it uses." },
-        { q: "Is this the guest ordering app?", a: "SF Inventory System is the stock and billing side. Guest ordering and the owner's café view are in our SF Café Platform." },
+        { q: "Is this the guest ordering app?", a: "SF-Inventory System is the stock and billing side. Guest ordering and the owner's café view are in our SF-Café Platform." },
         { q: "Can it track expiry?", a: "Yes. Batch tracking comes with expiry management." },
         { q: "How do we start?", a: "Book a call. We sit with you, set up your menu and recipes and go live together." },
       ],

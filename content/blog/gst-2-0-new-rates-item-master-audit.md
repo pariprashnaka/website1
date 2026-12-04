@@ -44,7 +44,7 @@ Rates go wrong in three places:
 
 ## Where software helps
 
-Rate updates are exactly the kind of change that spreadsheets and manual billing miss. A GST-aware system computes CGST, SGST and IGST on every invoice and updates payables as goods are received, so a rate is maintained in one place instead of on every bill. That is the approach of the [SF Inventory System](/products/sf-inventory-system).
+Rate updates are exactly the kind of change that spreadsheets and manual billing miss. A GST-aware system computes CGST, SGST and IGST on every invoice and updates payables as goods are received, so a rate is maintained in one place instead of on every bill. That is the approach of the [SF-Inventory System](/products/sf-inventory-system).
 
 ## Frequently asked questions
 

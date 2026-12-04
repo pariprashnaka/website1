@@ -22,7 +22,7 @@ const screenComponents: Record<string, ReturnType<typeof dynamic>> = {
   SFInventoryKPICard: dynamic(() => import("@/components/sf-inventory-screens/SFInventoryKPICard")),
   SFInventoryStockCard: dynamic(() => import("@/components/sf-inventory-screens/SFInventoryStockCard")),
   SFInventorySalesCard: dynamic(() => import("@/components/sf-inventory-screens/SFInventorySalesCard")),
-  // SF LIMS
+  // SF-LIMS
   SFLIMSPatientCard: dynamic(() => import("@/components/sf-lims-screens/SFLIMSPatientCard")),
   SFLIMSQueueCard: dynamic(() => import("@/components/sf-lims-screens/SFLIMSQueueCard")),
   SFLIMSReportCard: dynamic(() => import("@/components/sf-lims-screens/SFLIMSReportCard")),
