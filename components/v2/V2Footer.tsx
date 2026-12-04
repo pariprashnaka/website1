@@ -40,9 +40,10 @@ export default function V2Footer() {
           <a href="https://linkedin.com/in/systemfriendly-labs-1199a9423" target="_blank" rel="noopener noreferrer">LinkedIn</a>
           <a href="https://twitter.com/SystemFriendly" target="_blank" rel="noopener noreferrer">X</a>
           <a href="https://instagram.com/systemfriendlylabs" target="_blank" rel="noopener noreferrer">Instagram</a>
-          <Link href="/privacy">Privacy</Link>
-          <Link href="/terms">Terms</Link>
-          <Link href="/privacy#cookies">Cookies</Link>
+          <Link href={v2Href("/privacy")}>Privacy</Link>
+          <Link href={v2Href("/terms")}>Terms</Link>
+          <Link href={v2Href("/cookies")}>Cookies</Link>
+          <button type="button" data-cookie-settings>Cookie settings</button>
         </div>
       </div>
     </footer>

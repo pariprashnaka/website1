@@ -58,7 +58,6 @@ export default async function LocaleLayout({
       <head>
         <InsertedHeadScripts />
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
-        <link rel="preconnect" href="https://www.googletagmanager.com" />
       </head>
       <body className={`${spaceGrotesk.variable} ${inter.variable} ${jetbrainsMono.variable} antialiased`}>
         <NextIntlClientProvider>
