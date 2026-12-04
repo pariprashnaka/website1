@@ -67,8 +67,8 @@ export default function V2Nav() {
               <div className={`v2-dropdown${open === item.label ? " show" : ""}`}>
                 {item.children.map((c) => (
                   <Link key={c.href + c.label} href={v2Href(c.href)} className="v2-dropdown-item">
-                    <span>{c.label}{PRODUCT_CODE[c.href.replace("/products/", "")] && c.href.startsWith("/products/") && <b className="v2-dd-code">{PRODUCT_CODE[c.href.replace("/products/", "")]}</b>}</span>
-                    {c.desc && <small>{c.desc}</small>}
+                    <span>{c.label}</span>
+                    {c.desc && <small>{c.href.startsWith("/products/") && PRODUCT_CODE[c.href.replace("/products/", "")] && <b className="v2-dd-code">{PRODUCT_CODE[c.href.replace("/products/", "")]}</b>}{c.desc}</small>}
                   </Link>
                 ))}
               </div>
