@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import { Link, usePathname } from "@/i18n/navigation";
+import { PRODUCT_CODE } from "./v2-product-codes";
 import { NAV, NAV_CTA, V2_BASE, v2Href } from "./v2-nav-data";
 
 export default function V2Nav() {
@@ -66,7 +67,7 @@ export default function V2Nav() {
               <div className={`v2-dropdown${open === item.label ? " show" : ""}`}>
                 {item.children.map((c) => (
                   <Link key={c.href + c.label} href={v2Href(c.href)} className="v2-dropdown-item">
-                    <span>{c.label}</span>
+                    <span>{c.label}{PRODUCT_CODE[c.href.replace("/products/", "")] && c.href.startsWith("/products/") && <b className="v2-dd-code">{PRODUCT_CODE[c.href.replace("/products/", "")]}</b>}</span>
                     {c.desc && <small>{c.desc}</small>}
                   </Link>
                 ))}

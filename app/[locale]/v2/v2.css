@@ -1283,3 +1283,4 @@ html:has(.v2-root), body:has(.v2-root) { overflow-x: clip; }
 .v2-more-act:hover{transform:translateY(-3px);box-shadow:0 10px 28px rgba(0,0,0,.12);border-color:#e8650a}
 .v2-more-act:hover em i{transform:translateX(5px)}
 .v2-code{display:inline-block;font-family:var(--font-body),system-ui,sans-serif;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:#ff9a4d;border:1px solid rgba(255,154,77,.45);border-radius:999px;padding:5px 12px;margin:0 0 14px}
+.v2-dd-code{white-space:nowrap;display:table;margin:5px 0 3px 0;font-size:10px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:#ff9a4d;border:1px solid rgba(255,154,77,.4);border-radius:999px;padding:2px 7px;vertical-align:middle}
