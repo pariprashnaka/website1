@@ -1,3 +1,4 @@
+import { PRODUCT_CODE } from "@/components/v2/v2-product-codes";
 import V2Official from "@/components/v2/V2Official";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -86,6 +87,7 @@ export default async function V2ProductDetail({
           </>
         )}
         <p className="v2-chapter-kicker">{p.tag}</p>
+        {PRODUCT_CODE[p.slug] && <p className="v2-code">{PRODUCT_CODE[p.slug]}</p>}
         <h1 className="v2-page-h1">{p.name}</h1>
         <p className="v2-page-sub">{p.pitch}</p>
         <Link href={v2Href("/contact")} className="v2-cta-link v2-cta-static">

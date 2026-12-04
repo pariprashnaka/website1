@@ -318,7 +318,7 @@ export const products: Product[] = [
   {
     slug: 'sf-inventory-system',
     tag: 'Retail & Trading',
-    name: 'SF-Inventory',
+    name: 'SF Inventory System',
     pitch: 'A cloud-based inventory and billing platform for retail shops, trading businesses, and food & beverage operations. Track stock in real time, record sales, manage suppliers, generate GST-compliant invoices, and understand your business — from any device, anywhere.',
     overview: 'SF-Inventory connects your catalog, stock, sales, procurement, and financials into one platform. Every sale deducts stock. Every purchase updates payables. Every invoice is GST-ready. Built for Indian businesses that need accurate numbers without a dedicated accounting team — accessible on mobile and desktop, with offline support for core operations.',
     problem: 'Most retail and trading businesses run on paper registers, spreadsheets, or disconnected billing software. Stock levels are unknown until someone physically counts. GST filing happens at the end of the month from manually reconciled records. Supplier payments are tracked in a notebook. There is no single place to see what the business is actually doing.',
@@ -345,7 +345,7 @@ export const products: Product[] = [
   {
     slug: 'sf-lims',
     tag: 'Diagnostics & Pathology',
-    name: 'SF-LIMS',
+    name: 'SF LIMS',
     pitch: 'A cloud-based Laboratory Information Management System for pathology labs and diagnostic centres. From patient registration to WhatsApp report delivery — every step connected, traceable, and GST-compliant.',
     overview: 'SF-LIMS covers the complete patient journey across 16 connected modules — registration, test ordering, sample collection, lab queue, result entry, report generation, reagent stock, and billing. Built for independent pathology labs and diagnostic chains that need accuracy, full traceability, and zero lost results.',
     problem: 'Most pathology labs run across disconnected systems — a billing software, a manual report register, and a paper sample log that nobody reconciles. Samples get mislabelled. Results get delayed or lost. Reagents run out mid-shift. Billing misses tests that were actually run. And when a patient disputes a result, there is no audit trail to go back to.',
@@ -375,7 +375,7 @@ export const products: Product[] = [
   {
     slug: "sfhms",
     tag: "Hospitals & Clinics",
-    name: "SF-HMS",
+    name: "SFHMS",
     pitch: "A cloud hospital and clinic management system. From WhatsApp appointment booking to consultation, prescription, lab, pharmacy and billing, doctors and staff work in one simple screen instead of juggling three systems.",
     overview: "SF-HMS brings the whole patient journey into one platform: online booking, registration, OPD queue, prescriptions, lab orders, pharmacy, billing and follow-ups. Each hospital or clinic is configured for its own speciality, modules, slot rules and fee schedule, but runs on the same proven system, so a new clinic can start without a custom build.",
     problem: "Most clinics and small hospitals run on paper registers, a billing tool, a separate pharmacy counter and phone calls for appointments. Patients wait without knowing their turn, prescriptions are handwritten, reports are chased by phone, and nobody has a clear daily picture of visits, collections and stock.",
@@ -386,7 +386,7 @@ export const products: Product[] = [
   {
     slug: "smart-cafe-platform",
     tag: "FoodTech",
-    name: "SF-Café",
+    name: "Smart Café Platform",
     pitch: "A complete digital ordering and operations platform for cafés, cloud kitchens, and restaurant chains — customer app, web ordering, and a business dashboard, without depending on commission-based food aggregators.",
     overview: "A unified platform combining a customer-facing app, web ordering, and a business administration portal, letting cafés manage their entire digital presence — menu, pricing, orders, and operations — from one place.",
     problem: "Cafés and restaurant chains relying on third-party food aggregators lose direct customer relationships and pay ongoing commission on every order, while building an independent digital presence has traditionally meant stitching together multiple disconnected tools for ordering, menu management, and operations.",
@@ -400,7 +400,7 @@ export const products: Product[] = [
   {
     slug: "smart-hrms-platform",
     tag: "HR Tech",
-    name: "SF-HRMS",
+    name: "Smart HRMS Platform",
     pitch: "A complete HR management system covering the full employee lifecycle — recruitment, attendance, payroll, compliance, and performance — in one integrated platform.",
     overview: "A unified HR platform that digitises and automates recruitment, onboarding, attendance, leave, payroll, performance management, and statutory compliance, giving HR teams centralised visibility and employees self-service access, all from one system.",
     problem: "HR functions are often spread across disconnected tools and manual processes — attendance tracked separately from payroll, leave approvals handled over email, compliance filings prepared by hand — creating administrative overhead, delays, and real compliance risk as a business grows.",
@@ -413,7 +413,7 @@ export const products: Product[] = [
   {
     slug: "smart-agriculture-platform",
     tag: "AgriTech",
-    name: "SF-Agri",
+    name: "Smart Agriculture Platform",
     pitch: "A cloud-based digital agriculture platform combining IoT sensors, satellite imagery, weather intelligence, and AI into one system — built to scale from a single farm to a national agricultural programme.",
     overview: "A unified platform for monitoring agricultural assets, collecting real-time field data, and generating actionable insights, built for governments, agribusinesses, plantation operators, and large-scale agricultural enterprises.",
     problem: "Large agricultural operations and programmes typically pull data from disconnected sources — soil sensors, weather stations, satellite imagery, field observations — with no unified way to turn that raw data into consistent, actionable decisions across many locations at once.",
@@ -426,7 +426,7 @@ export const products: Product[] = [
   {
     slug: "drone-tea-estate",
     tag: "AgriTech",
-    name: "SF-Drone",
+    name: "Drone-as-a-Service for Tea Estates",
     pitch: "Precision agriculture for tea estates, delivered as a managed service — aerial crop monitoring and precision spraying without buying drone hardware or building an in-house team.",
     overview: "A complete precision agriculture service purpose-built for tea estates, combining drone surveying, AI-powered crop analytics, and precision spraying into one subscription. A trained field team handles every stage, from aerial mapping to spray execution to digital reporting.",
     problem: "Manual spraying across large, often difficult tea estate terrain is slow, inconsistent, and applies chemicals uniformly rather than where the crop actually needs them — while investing in drone hardware, pilot training, and analytics software independently is a significant capital and expertise barrier for most estates.",
