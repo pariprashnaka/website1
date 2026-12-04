@@ -7,15 +7,15 @@ import Magnetic from "@/components/Magnetic";
 
 export const metadata: Metadata = {
   title: "Products",
-  description: "SF Inventory System, SF LIMS, Smart Café Platform, Smart HRMS — software products built and maintained by SystemFriendly Labs across retail, diagnostics, food & beverage, and HR.",
+  description: "SF Inventory System, SF LIMS, SF Café Platform, SF HRMS Platform — software products built and maintained by SystemFriendly Labs across retail, diagnostics, food & beverage, and HR.",
   robots: { index: true, follow: true },
   alternates: {
     canonical: "/products",
   },
-  keywords: ["inventory management software", "LIMS software", "laboratory information management system", "pathology lab software", "billing software retail", "cloud inventory system", "Smart Café Platform", "HRMS software", "custom software products", "SaaS products"],
+  keywords: ["inventory management software", "LIMS software", "laboratory information management system", "pathology lab software", "billing software retail", "cloud inventory system", "SF Café Platform", "HRMS software", "custom software products", "SaaS products"],
   openGraph: {
     title: "Products — SystemFriendly Labs",
-    description: "SF Inventory System, SF LIMS, Smart Café Platform, Smart HRMS — software products built and maintained by SystemFriendly Labs.",
+    description: "SF Inventory System, SF LIMS, SF Café Platform, SF HRMS Platform — software products built and maintained by SystemFriendly Labs.",
     url: "https://systemfriendly.com/products",
     siteName: "SystemFriendly Labs",
     type: "website",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Products — SystemFriendly Labs",
-    description: "SF Inventory System, SF LIMS, Smart Café Platform, Smart HRMS and more — built by SystemFriendly Labs.",
+    description: "SF Inventory System, SF LIMS, SF Café Platform, SF HRMS Platform and more — built by SystemFriendly Labs.",
   },
 };
 
