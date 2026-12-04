@@ -45,13 +45,20 @@ export default function V2Concierge() {
   const [busy, setBusy] = useState(false);
   const [reveal, setReveal] = useState(0);
   const [nudge, setNudge] = useState(false);
+  const [wave, setWave] = useState(false);
+  const [speakOn, setSpeakOn] = useState(false);
+  const [speaking, setSpeaking] = useState(false);
+  const [canSpeak, setCanSpeak] = useState(false);
+  useEffect(() => { setCanSpeak("speechSynthesis" in window); }, []);
   const scroller = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
+    const w1 = setTimeout(() => setWave(true), 3500);
+    const w2 = setTimeout(() => setWave(false), 7500);
     const t = setTimeout(() => setNudge(true), 9000);
     const h = setTimeout(() => setNudge(false), 16000);
-    return () => { clearTimeout(t); clearTimeout(h); };
+    return () => { clearTimeout(t); clearTimeout(h); clearTimeout(w1); clearTimeout(w2); };
   }, []);
   useEffect(() => { if (open) { setNudge(false); setTimeout(() => inputRef.current?.focus(), 250); } }, [open]);
   useEffect(() => {
@@ -69,6 +76,27 @@ export default function V2Concierge() {
     return () => clearInterval(id);
   }, [typing, msgs.length]);
 
+  const stopSpeech = useCallback(() => { try { window.speechSynthesis?.cancel(); } catch {} setSpeaking(false); }, []);
+  useEffect(() => { if (!open) stopSpeech(); }, [open, stopSpeech]);
+  useEffect(() => () => stopSpeech(), [stopSpeech]);
+  useEffect(() => {
+    if (!speakOn || !last || last.role !== "bot" || typeof window === "undefined" || !("speechSynthesis" in window)) return;
+    const plain = last.text.replace(/\[([^\]]+)\]\([^)\s]+\)/g, "$1");
+    const u = new SpeechSynthesisUtterance(plain);
+    const hi = /[\u0900-\u097F]/.test(plain);
+    u.lang = hi ? "hi-IN" : "en-IN";
+    const voices = window.speechSynthesis.getVoices();
+    const female = /female|heera|neerja|kalpana|swara|veena|zira|samantha|google/i;
+    u.voice = voices.find((v) => v.lang === u.lang && female.test(v.name)) || voices.find((v) => v.lang === u.lang) || null;
+    u.rate = 1; u.pitch = 1.05;
+    u.onstart = () => setSpeaking(true);
+    u.onend = () => setSpeaking(false);
+    u.onerror = () => setSpeaking(false);
+    window.speechSynthesis.cancel();
+    window.speechSynthesis.speak(u);
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [msgs.length, speakOn]);
+
   const send = useCallback(async (raw: string) => {
     const message = raw.trim().slice(0, 500);
     if (!message || busy) return;
@@ -84,21 +112,25 @@ export default function V2Concierge() {
     setReveal(0); setBusy(false); setMsgs((m) => [...m, bot]);
   }, [busy, msgs]);
 
-  const state = busy ? "think" : typing ? "talk" : "idle";
+  const state = busy ? "think" : typing || speaking ? "talk" : "idle";
+  const listening = open && !busy && input.length > 0;
 
   return (
     <div className={`v2-cc${open ? " open" : ""}`}>
       <div className="v2-cc-panel" role="dialog" aria-label="Chat with Sutra" aria-hidden={!open}>
         <header className="v2-cc-head">
-          <SutraAvatar cls={`sm ${state}`} />
+          <SutraAvatar cls={`sm ${state}`} listen={listening} />
           <div><b>Sutra</b><small><i /> SystemFriendly Labs assistant</small></div>
+          {canSpeak && (
+            <button type="button" className="v2-cc-sound" aria-pressed={speakOn} aria-label={speakOn ? "Turn voice off" : "Read replies aloud"} title={speakOn ? "Voice on" : "Read replies aloud"} onClick={() => { if (speakOn) stopSpeech(); setSpeakOn((v) => !v); }}>{speakOn ? "🔊" : "🔈"}</button>
+          )}
           <button type="button" onClick={() => setOpen(false)} aria-label="Close chat">×</button>
         </header>
 
         <div className="v2-cc-body" ref={scroller} aria-live="polite">
           {msgs.length === 0 && (
             <div className="v2-cc-hello">
-              <SutraAvatar cls={`lg ${state}`} />
+              <SutraAvatar cls={`lg ${state}`} listen={listening} />
               <h3>Hello. I&rsquo;m <em>Sutra.</em></h3>
               <p>Ask me about our products, services or how a project with us works.</p>
               <div className="v2-cc-chips">
@@ -129,7 +161,7 @@ export default function V2Concierge() {
       </div>
 
       <button type="button" className="v2-cc-launch" onClick={() => setOpen((o) => !o)} aria-label={open ? "Close chat" : "Chat with Sutra"} aria-expanded={open}>
-        <SutraAvatar cls={`${state}`} />
+        <SutraAvatar cls={`${state}`} wave={wave && !open} />
         {nudge && !open && <span className="v2-cc-nudge">Ask Sutra</span>}
       </button>
     </div>

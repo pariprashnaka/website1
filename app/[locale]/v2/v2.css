@@ -1338,3 +1338,26 @@ html:has(.v2-root), body:has(.v2-root) { overflow-x: clip; }
 .v2-cc-launch{width:72px;height:86px}
 @media (max-width:700px){.v2-cc-launch{width:60px;height:72px}.v2-cc-launch .v2-orb.av{width:54px;height:65px}}
 @media (prefers-reduced-motion: reduce){.v2-orb.av,.v2-orb.av .av-eye,.v2-orb.av .av-mouth{animation:none !important}}
+
+/* Sutra interactions */
+.v2-orb.av{--gx:0;--gy:0}
+.v2-orb.av .av-bob,.v2-orb.av .av-head,.v2-orb.av .av-gaze,.v2-orb.av .av-arm,.v2-orb.av .av-hand,.v2-orb.av .av-brows{transform-box:view-box}
+.v2-orb.av .av-head{transform-origin:50px 90px;transform:translate(0,6px) rotate(calc(var(--gx) * 5deg));transition:transform .25s ease-out}
+.v2-orb.av .av-gaze{transform:translate(calc(var(--gx) * 1.7px),calc(var(--gy) * 1.2px));transition:transform .15s ease-out}
+.v2-orb.av .av-arm{opacity:0;transform-origin:14px 100px;transition:opacity .25s}
+.v2-orb.av.wave .av-arm{opacity:1;animation:v2arm-up 3.2s ease-in-out 1}
+.v2-orb.av.wave .av-hand{transform-origin:14px 66px;animation:v2hand-wave .5s ease-in-out 5}
+.v2-orb.av.listen .av-head{transform:translate(0,9px) rotate(-5deg)}
+.v2-orb.av.listen .av-gaze{transform:translate(0,1.6px)}
+.v2-orb.av.listen .av-brows{transform:translateY(-1.6px)}
+.v2-orb.av.talk .av-bob{animation:v2nod .8s ease-in-out infinite alternate}
+.v2-cc-launch:hover .v2-orb.av .av-head{transform:translate(0,6px) rotate(8deg)}
+.v2-cc-launch:hover .v2-orb.av{animation-duration:1.8s}
+.v2-cc-launch:hover .v2-orb.av .av-mouth{transform:scale(1.25,1.4)}
+.v2-cc-launch:active .v2-orb.av{transform:scale(.94)}
+@keyframes v2arm-up{0%{opacity:0;transform:rotate(14deg)}12%,85%{opacity:1;transform:rotate(0)}100%{opacity:0;transform:rotate(14deg)}}
+@keyframes v2hand-wave{0%,100%{transform:rotate(-14deg)}50%{transform:rotate(16deg)}}
+@keyframes v2nod{from{transform:translateY(0)}to{transform:translateY(1.6px)}}
+.v2-cc-head .v2-cc-sound{margin-left:auto;margin-right:6px;width:34px;height:34px;border-radius:50%;border:1px solid rgba(255,255,255,.18);background:transparent;color:#fff;cursor:pointer;display:grid;place-items:center;font-size:15px}
+.v2-cc-head .v2-cc-sound[aria-pressed="true"]{background:#e8731a;border-color:#e8731a;color:#0b0b0f}
+@media (prefers-reduced-motion: reduce){.v2-orb.av .av-head,.v2-orb.av .av-gaze,.v2-orb.av .av-arm,.v2-orb.av .av-bob,.v2-orb.av .av-hand{animation:none !important;transition:none !important}}
