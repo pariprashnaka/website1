@@ -57,7 +57,7 @@ export default function V2UseCasesPage() {
       <details className="v2-lib-seo v2-lib-fold">
         <summary>Prefer a list? Read every use case as text</summary>
         <p>
-          SystemFriendly <span className="v2-labs">Labs</span> builds cloud software for Indian businesses: the SF-Inventory for retail, trading and
+          SystemFriendly <span className="v2-labs">Labs</span> builds cloud software for Indian businesses: SF-Inventory for retail, trading and
           GST billing, SF-LIMS for pathology labs, SF-Caf&eacute;, SF-HRMS, and agriculture
           platforms and services. Each use case below names the problem, what changes, and the product that does it.
         </p>
