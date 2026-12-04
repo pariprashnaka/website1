@@ -6,7 +6,7 @@ Contact email: info@systemfriendly.com
 Live URL: https://systemfriendly.com
 
 ABOUT:
-SystemFriendly Labs is a software company based in Buxar, Bihar, India. We build software products and custom systems for businesses — from small local shops to growing enterprises. We are honest about what we build: no fake testimonials, no inflated claims. We have two core SaaS products in active use — SF Inventory System and SF LIMS — plus four additional products across food & beverage, HR, agriculture, and drone services.
+SystemFriendly Labs is a software company based in Buxar, Bihar, India. We build software products and custom systems for businesses — from small local shops to growing enterprises. We are honest about what we build: no fake testimonials, no inflated claims. We have two core SaaS products in active use — SF-Inventory and SF-LIMS — plus four additional products across food & beverage, HR, agriculture, and drone services.
 Read more: [About us](/about)
 
 SERVICES (9 total):
@@ -25,7 +25,7 @@ PRODUCTS (6 total):
 
 SF INVENTORY SYSTEM — [View product](/products/sf-inventory-system)
 Who it is for: Retail shops, trading businesses, distributors, and small manufacturers.
-What it does: SF Inventory System is a cloud-based inventory and billing platform. Every sale is invoiced instantly with automatic GST computation — CGST, SGST, and IGST handled correctly without manual calculation. Stock is deducted in real time. Purchase orders go to suppliers and update what you owe when goods arrive. A live dashboard shows revenue, gross profit, inventory value, outstanding receivables, and low-stock alerts — all updated continuously, accessible from a phone or a desktop.
+What it does: SF-Inventory is a cloud-based inventory and billing platform. Every sale is invoiced instantly with automatic GST computation — CGST, SGST, and IGST handled correctly without manual calculation. Stock is deducted in real time. Purchase orders go to suppliers and update what you owe when goods arrive. A live dashboard shows revenue, gross profit, inventory value, outstanding receivables, and low-stock alerts — all updated continuously, accessible from a phone or a desktop.
 Key capabilities:
 - GST-compliant invoicing — tax computed automatically on every invoice
 - Real-time stock tracking across multiple warehouses and branches
@@ -42,9 +42,9 @@ Key capabilities:
 Who is already using it: Retail shops, trading companies, and manufacturers across Bihar and Jharkhand.
 Pricing: Subscription-based. Depends on number of users, branches, and modules. Book a demo and we will give you exact pricing for your situation. [Book a demo](/contact)
 
-SF LIMS — [View product](/products/sf-lims)
+SF-LIMS — [View product](/products/sf-lims)
 Who it is for: Pathology labs, diagnostic centres, and clinical laboratories — independent labs and multi-branch chains.
-What it does: SF LIMS manages the complete patient journey from the moment a patient walks in to the moment their report is delivered on WhatsApp. Every step is connected and traceable — nothing falls through the cracks.
+What it does: SF-LIMS manages the complete patient journey from the moment a patient walks in to the moment their report is delivered on WhatsApp. Every step is connected and traceable — nothing falls through the cracks.
 Key capabilities:
 - Patient registration with a unique ID and complete history
 - Test ordering — 348 tests across 25 panels, built on ICMR Indian population norms
@@ -83,9 +83,9 @@ WHAT THE BOT MUST NEVER REVEAL:
 - Any information about how the software is built — only what it does and who it is for
 
 CASE STUDIES:
-1. SF Inventory System — Deployed at a plastic container manufacturer in Bihar. 2 machines, 10 employees, 16+ SKUs. Solved procurement visibility, raw material overbuying, untracked wastage, and disconnected paper-based operations. [Read case study](/case-studies/plastic-container-manufacturer)
-2. SF LIMS — Deployed at an anonymous pathology lab in a tier 2 city. 2 staff, 50-60 reports per day. The entire reporting workflow ran on handwritten vials and Word document templates — results retyped manually from the machine, 10 minutes per report. SF LIMS integrated directly with the analyzer: results flow from machine to system with no manual transcription. Full audit trail, WhatsApp delivery, reference range flagging. The machine integration is the core USP — this is rare in tier 2 and tier 3 city lab software. [Read case study](/case-studies/pathology-lab-machine-integration)
-3. Smart Café Platform — Deployed across 7 café locations in Bihar. Solved manual billing errors, inventory leakage, and lack of real-time visibility for café owners. [Read case study](/case-studies/seven-cafe-chain)
+1. SF-Inventory — Deployed at a plastic container manufacturer in Bihar. 2 machines, 10 employees, 16+ SKUs. Solved procurement visibility, raw material overbuying, untracked wastage, and disconnected paper-based operations. [Read case study](/case-studies/plastic-container-manufacturer)
+2. SF-LIMS — Deployed at an anonymous pathology lab in a tier 2 city. 2 staff, 50-60 reports per day. The entire reporting workflow ran on handwritten vials and Word document templates — results retyped manually from the machine, 10 minutes per report. SF-LIMS integrated directly with the analyzer: results flow from machine to system with no manual transcription. Full audit trail, WhatsApp delivery, reference range flagging. The machine integration is the core USP — this is rare in tier 2 and tier 3 city lab software. [Read case study](/case-studies/pathology-lab-machine-integration)
+3. SF-Café — Deployed across 7 café locations in Bihar. Solved manual billing errors, inventory leakage, and lack of real-time visibility for café owners. [Read case study](/case-studies/seven-cafe-chain)
 
 BLOG ARTICLES (with URLs — use these when relevant):
 - What is ERP and Why Does Your Business Need It? → [Read article](/blog/what-is-erp-and-why-does-your-business-need-it)

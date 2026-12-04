@@ -181,7 +181,7 @@ export const caseStudies: CaseStudy[] = [
         icon: "FileText"
       },
     ],
-    solution: "We set up SF Inventory System across the manufacturing unit with six users — the owner, the sales person, and the machine operators. The first thing we did was build out the Bill of Materials for each of the sixteen-plus SKUs: exactly how much plastic granule goes into one unit of each container type, with waste percentage built in. From that point, every time a finished product was recorded, the system automatically deducted the correct quantity of raw material from stock — no manual entry, no guesswork. Procurement orders are now logged in the system the moment they happen, giving the owner a live view of what has been spent and what stock has arrived. The billing module handles invoicing directly, connecting sales to inventory in real time. And because SF Inventory System runs on mobile, the owner can check stock levels, review today's sales, and see outstanding receivables from anywhere — the factory floor, home, or travelling — without needing to call anyone.",
+    solution: "We set up SF-Inventory across the manufacturing unit with six users — the owner, the sales person, and the machine operators. The first thing we did was build out the Bill of Materials for each of the sixteen-plus SKUs: exactly how much plastic granule goes into one unit of each container type, with waste percentage built in. From that point, every time a finished product was recorded, the system automatically deducted the correct quantity of raw material from stock — no manual entry, no guesswork. Procurement orders are now logged in the system the moment they happen, giving the owner a live view of what has been spent and what stock has arrived. The billing module handles invoicing directly, connecting sales to inventory in real time. And because SF-Inventory runs on mobile, the owner can check stock levels, review today's sales, and see outstanding receivables from anywhere — the factory floor, home, or travelling — without needing to call anyone.",
     results: [
       {
         title: "Complete procurement visibility",
@@ -227,7 +227,7 @@ export const caseStudies: CaseStudy[] = [
     industry: "Healthcare",
     scale: "2 staff, 50–60 reports/day, 7 test types",
     title: "The Machine Was Never the Problem",
-    summary: "A pathology lab in a tier 2 city was running 50–60 reports a day on handwritten vials and Word document templates. The testing machine worked perfectly. Everything that happened after the machine was the problem. SF LIMS closed the gap.",
+    summary: "A pathology lab in a tier 2 city was running 50–60 reports a day on handwritten vials and Word document templates. The testing machine worked perfectly. Everything that happened after the machine was the problem. SF-LIMS closed the gap.",
     situation: "Walk into a busy two-person pathology lab on a weekday morning and you will see the same thing everywhere in tier 2 and tier 3 cities: a queue of patients at the front, two staff members moving between sample collection and the testing machine, a printer warming up in the corner, and a PC with a folder full of Word documents that nobody outside this room has ever seen. This lab was doing between 50 and 60 reports a day. By any measure, that is a serious operation. The machine — a modern analyser capable of processing samples in one to two minutes — was doing exactly what it was supposed to do. The science was working. The problem was everything that happened after the machine finished.",
 
     problems: [
@@ -257,11 +257,11 @@ export const caseStudies: CaseStudy[] = [
         icon: "Zap"
       },
     ],
-    solution: "The machine was never the bottleneck. The seven steps between the machine result and the printed report were. SF LIMS replaces every one of them — except the step that actually requires a pathologist. The workflow comparison below shows exactly what changed and where.",
+    solution: "The machine was never the bottleneck. The seven steps between the machine result and the printed report were. SF-LIMS replaces every one of them — except the step that actually requires a pathologist. The workflow comparison below shows exactly what changed and where.",
     results: [
       {
         title: "Machine output goes directly into the report",
-        description: "The result the machine produces is entered into SF LIMS via sample ID — no retyping, no copy-paste, no Word document. The transfer from machine to report is now a system function, not a human task. The gap that caused every transcription error is closed.",
+        description: "The result the machine produces is entered into SF-LIMS via sample ID — no retyping, no copy-paste, no Word document. The transfer from machine to report is now a system function, not a human task. The gap that caused every transcription error is closed.",
         icon: "Zap"
       },
       {
@@ -271,7 +271,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         title: "A quality layer that did not exist before",
-        description: "Every result now passes through SF LIMS reference range checks before release. Values outside normal range are flagged automatically against age and gender banded norms. The pathologist reviews on screen and explicitly releases — nothing goes to print silently.",
+        description: "Every result now passes through SF-LIMS reference range checks before release. Values outside normal range are flagged automatically against age and gender banded norms. The pathologist reviews on screen and explicitly releases — nothing goes to print silently.",
         icon: "ShieldAlert"
       },
       {
@@ -318,9 +318,9 @@ export const products: Product[] = [
   {
     slug: 'sf-inventory-system',
     tag: 'Retail & Trading',
-    name: 'SF Inventory System',
+    name: 'SF-Inventory',
     pitch: 'A cloud-based inventory and billing platform for retail shops, trading businesses, and food & beverage operations. Track stock in real time, record sales, manage suppliers, generate GST-compliant invoices, and understand your business — from any device, anywhere.',
-    overview: 'SF Inventory System connects your catalog, stock, sales, procurement, and financials into one platform. Every sale deducts stock. Every purchase updates payables. Every invoice is GST-ready. Built for Indian businesses that need accurate numbers without a dedicated accounting team — accessible on mobile and desktop, with offline support for core operations.',
+    overview: 'SF-Inventory connects your catalog, stock, sales, procurement, and financials into one platform. Every sale deducts stock. Every purchase updates payables. Every invoice is GST-ready. Built for Indian businesses that need accurate numbers without a dedicated accounting team — accessible on mobile and desktop, with offline support for core operations.',
     problem: 'Most retail and trading businesses run on paper registers, spreadsheets, or disconnected billing software. Stock levels are unknown until someone physically counts. GST filing happens at the end of the month from manually reconciled records. Supplier payments are tracked in a notebook. There is no single place to see what the business is actually doing.',
     solution: 'Every transaction creates a digital record the moment it happens. Sales are invoiced with automatic GST computation — CGST, SGST, IGST — and stock is deducted in real time. Purchase orders go to suppliers, update payables on receipt, and feed into procurement history. A live dashboard shows revenue, gross profit, inventory value, outstanding receivables, and low-stock alerts — updated continuously, accessible from a phone or a desktop.',
     results: 'Used by retail shops, trading companies, and small manufacturers across Bihar and Jharkhand. Supports multiple warehouses, branches, and business verticals from one deployment. Role-based access — Owner, Manager, Staff — ensures every user sees exactly what they need. Full audit trail across every stock movement, sale, purchase, and payment.',
@@ -345,9 +345,9 @@ export const products: Product[] = [
   {
     slug: 'sf-lims',
     tag: 'Diagnostics & Pathology',
-    name: 'SF LIMS',
+    name: 'SF-LIMS',
     pitch: 'A cloud-based Laboratory Information Management System for pathology labs and diagnostic centres. From patient registration to WhatsApp report delivery — every step connected, traceable, and GST-compliant.',
-    overview: 'SF LIMS covers the complete patient journey across 16 connected modules — registration, test ordering, sample collection, lab queue, result entry, report generation, reagent stock, and billing. Built for independent pathology labs and diagnostic chains that need accuracy, full traceability, and zero lost results.',
+    overview: 'SF-LIMS covers the complete patient journey across 16 connected modules — registration, test ordering, sample collection, lab queue, result entry, report generation, reagent stock, and billing. Built for independent pathology labs and diagnostic chains that need accuracy, full traceability, and zero lost results.',
     problem: 'Most pathology labs run across disconnected systems — a billing software, a manual report register, and a paper sample log that nobody reconciles. Samples get mislabelled. Results get delayed or lost. Reagents run out mid-shift. Billing misses tests that were actually run. And when a patient disputes a result, there is no audit trail to go back to.',
     solution: 'Every patient gets a unique ID at registration. Test orders flow straight into the lab queue. Sample collection automatically deducts reagents via Bill of Materials. Results are entered against ICMR reference ranges with age and gender banded normals — flagged automatically if critical. Reports are generated and delivered to the patient via WhatsApp the moment they are approved. Every correction, re-run, and approval is logged with a mandatory reason. Nothing is overwritten silently.',
     results: 'A 348-parameter test catalog covering 25 panels, built on ICMR Indian population norms. Analyzer integration via HL7 pulls results directly from the machine — no manual transcription. Supports partial report release, multi-branch labs, reflex rules for automatic follow-up tests, and a complete audit trail from registration to billing.',
@@ -375,18 +375,18 @@ export const products: Product[] = [
   {
     slug: "sfhms",
     tag: "Hospitals & Clinics",
-    name: "SFHMS",
+    name: "SF-HMS",
     pitch: "A cloud hospital and clinic management system. From WhatsApp appointment booking to consultation, prescription, lab, pharmacy and billing, doctors and staff work in one simple screen instead of juggling three systems.",
-    overview: "SFHMS brings the whole patient journey into one platform: online booking, registration, OPD queue, prescriptions, lab orders, pharmacy, billing and follow-ups. Each hospital or clinic is configured for its own speciality, modules, slot rules and fee schedule, but runs on the same proven system, so a new clinic can start without a custom build.",
+    overview: "SF-HMS brings the whole patient journey into one platform: online booking, registration, OPD queue, prescriptions, lab orders, pharmacy, billing and follow-ups. Each hospital or clinic is configured for its own speciality, modules, slot rules and fee schedule, but runs on the same proven system, so a new clinic can start without a custom build.",
     problem: "Most clinics and small hospitals run on paper registers, a billing tool, a separate pharmacy counter and phone calls for appointments. Patients wait without knowing their turn, prescriptions are handwritten, reports are chased by phone, and nobody has a clear daily picture of visits, collections and stock.",
     solution: "Patients book through WhatsApp or the web, with no app to download. Reception confirms or adjusts slots, registers the patient and moves them through the OPD queue. The doctor writes the prescription with medicine suggestions, orders lab tests and sets the next-visit date. Consultation and pharmacy bills are raised separately, reports and reminders go out on WhatsApp, and the owner sees the day's numbers in one view.",
-    results: "SFHMS is being rolled out to its first pilot hospitals in Bihar, in three phases over three months. It is built as one multi-tenant platform, so each new hospital is configured, not rebuilt. If you run a clinic or hospital and want to be among the early users, we would like to hear from you.",
-    features: ["WhatsApp-first appointment booking with web fallback", "Fixed-slot scheduling with walk-in buffer and waitlist", "Patient registration with unique ID and full history", "OPD queue and consultation workflow", "Digital prescriptions with medicine autocomplete", "Prescription slip printing", "Lab orders linked to SF LIMS", "Pharmacy POS and stock, linked to SF Inventory System", "Separate consultation and pharmacy billing", "Follow-up reminders on WhatsApp with a direct booking link", "Role-based access for doctors, reception and pharmacy", "One screen for every role: doctors never switch systems"],
+    results: "SF-HMS is being rolled out to its first pilot hospitals in Bihar, in three phases over three months. It is built as one multi-tenant platform, so each new hospital is configured, not rebuilt. If you run a clinic or hospital and want to be among the early users, we would like to hear from you.",
+    features: ["WhatsApp-first appointment booking with web fallback", "Fixed-slot scheduling with walk-in buffer and waitlist", "Patient registration with unique ID and full history", "OPD queue and consultation workflow", "Digital prescriptions with medicine autocomplete", "Prescription slip printing", "Lab orders linked to SF-LIMS", "Pharmacy POS and stock, linked to SF-Inventory", "Separate consultation and pharmacy billing", "Follow-up reminders on WhatsApp with a direct booking link", "Role-based access for doctors, reception and pharmacy", "One screen for every role: doctors never switch systems"],
   },
   {
     slug: "smart-cafe-platform",
     tag: "FoodTech",
-    name: "Smart Café Platform",
+    name: "SF-Café",
     pitch: "A complete digital ordering and operations platform for cafés, cloud kitchens, and restaurant chains — customer app, web ordering, and a business dashboard, without depending on commission-based food aggregators.",
     overview: "A unified platform combining a customer-facing app, web ordering, and a business administration portal, letting cafés manage their entire digital presence — menu, pricing, orders, and operations — from one place.",
     problem: "Cafés and restaurant chains relying on third-party food aggregators lose direct customer relationships and pay ongoing commission on every order, while building an independent digital presence has traditionally meant stitching together multiple disconnected tools for ordering, menu management, and operations.",
@@ -400,7 +400,7 @@ export const products: Product[] = [
   {
     slug: "smart-hrms-platform",
     tag: "HR Tech",
-    name: "Smart HRMS Platform",
+    name: "SF-HRMS",
     pitch: "A complete HR management system covering the full employee lifecycle — recruitment, attendance, payroll, compliance, and performance — in one integrated platform.",
     overview: "A unified HR platform that digitises and automates recruitment, onboarding, attendance, leave, payroll, performance management, and statutory compliance, giving HR teams centralised visibility and employees self-service access, all from one system.",
     problem: "HR functions are often spread across disconnected tools and manual processes — attendance tracked separately from payroll, leave approvals handled over email, compliance filings prepared by hand — creating administrative overhead, delays, and real compliance risk as a business grows.",
@@ -413,7 +413,7 @@ export const products: Product[] = [
   {
     slug: "smart-agriculture-platform",
     tag: "AgriTech",
-    name: "Smart Agriculture Platform",
+    name: "SF-Agri",
     pitch: "A cloud-based digital agriculture platform combining IoT sensors, satellite imagery, weather intelligence, and AI into one system — built to scale from a single farm to a national agricultural programme.",
     overview: "A unified platform for monitoring agricultural assets, collecting real-time field data, and generating actionable insights, built for governments, agribusinesses, plantation operators, and large-scale agricultural enterprises.",
     problem: "Large agricultural operations and programmes typically pull data from disconnected sources — soil sensors, weather stations, satellite imagery, field observations — with no unified way to turn that raw data into consistent, actionable decisions across many locations at once.",
@@ -426,7 +426,7 @@ export const products: Product[] = [
   {
     slug: "drone-tea-estate",
     tag: "AgriTech",
-    name: "Drone-as-a-Service for Tea Estates",
+    name: "SF-Drone",
     pitch: "Precision agriculture for tea estates, delivered as a managed service — aerial crop monitoring and precision spraying without buying drone hardware or building an in-house team.",
     overview: "A complete precision agriculture service purpose-built for tea estates, combining drone surveying, AI-powered crop analytics, and precision spraying into one subscription. A trained field team handles every stage, from aerial mapping to spray execution to digital reporting.",
     problem: "Manual spraying across large, often difficult tea estate terrain is slow, inconsistent, and applies chemicals uniformly rather than where the crop actually needs them — while investing in drone hardware, pilot training, and analytics software independently is a significant capital and expertise barrier for most estates.",
