@@ -1,4 +1,5 @@
 "use client";
+import SutraAvatar from "./SutraAvatar";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { v2Href } from "./v2-nav-data";
 
@@ -89,7 +90,7 @@ export default function V2Concierge() {
     <div className={`v2-cc${open ? " open" : ""}`}>
       <div className="v2-cc-panel" role="dialog" aria-label="Chat with Sutra" aria-hidden={!open}>
         <header className="v2-cc-head">
-          <span className={`v2-orb sm ${state}`} aria-hidden="true" />
+          <SutraAvatar cls={`sm ${state}`} />
           <div><b>Sutra</b><small><i /> SystemFriendly Labs assistant</small></div>
           <button type="button" onClick={() => setOpen(false)} aria-label="Close chat">×</button>
         </header>
@@ -97,7 +98,7 @@ export default function V2Concierge() {
         <div className="v2-cc-body" ref={scroller} aria-live="polite">
           {msgs.length === 0 && (
             <div className="v2-cc-hello">
-              <span className={`v2-orb lg ${state}`} aria-hidden="true" />
+              <SutraAvatar cls={`lg ${state}`} />
               <h3>Hello. I&rsquo;m <em>Sutra.</em></h3>
               <p>Ask me about our products, services or how a project with us works.</p>
               <div className="v2-cc-chips">
@@ -128,7 +129,7 @@ export default function V2Concierge() {
       </div>
 
       <button type="button" className="v2-cc-launch" onClick={() => setOpen((o) => !o)} aria-label={open ? "Close chat" : "Chat with Sutra"} aria-expanded={open}>
-        <span className={`v2-orb ${state}`} aria-hidden="true" />
+        <SutraAvatar cls={`${state}`} />
         {nudge && !open && <span className="v2-cc-nudge">Ask Sutra</span>}
       </button>
     </div>
