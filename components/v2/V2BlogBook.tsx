@@ -1,11 +1,13 @@
 "use client";
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { Suspense, lazy, useCallback, useEffect, useMemo, useRef, useState, type ComponentType } from "react";
 import { Link } from "@/i18n/navigation";
 import { v2Href } from "./v2-nav-data";
 import { CHAPTERS, chapterOf } from "./v2-blog-topics";
 import type { V2BlogItem } from "./V2BlogList";
 
-type Doc = { title: string; description: string; date: string; author: string; readingTime: string; html: string };
+type Doc = { title: string; description: string; date: string; author: string; readingTime: string; html: string; image?: string; imageAlt?: string; tags?: string[]; charts?: string };
+const chartCache: Record<string, ComponentType> = {};
+const chartFor = (name: string) => (chartCache[name] ??= lazy(() => import(`@/components/blog/charts/${name}`).catch(() => ({ default: () => null }))) as ComponentType);
 const ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII"];
 const fmt = (iso: string) => new Date(iso).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
 
@@ -105,8 +107,22 @@ export default function V2BlogBook({ posts }: { posts: V2BlogItem[] }) {
               {doc ? (
                 <>
                   <p className="bk-meta">{doc.author} · {fmt(doc.date)} · {doc.readingTime}</p>
+                  {doc.image && (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img className="bk-cover-img" src={doc.image} alt={doc.imageAlt ?? doc.title} width={1200} height={630} />
+                  )}
                   <div className="bk-body" dangerouslySetInnerHTML={{ __html: doc.html }} />
-                  <p className="bk-full"><Link href={v2Href(`/blog/${cur.slug}`)}>Open this article on its own page →</Link></p>
+                  {doc.charts && (() => { const C = chartFor(doc.charts); return (
+                    <section className="bk-charts">
+                      <p className="bk-k">Data &amp; charts</p>
+                      <Suspense fallback={<p className="bk-none">Loading charts…</p>}><C /></Suspense>
+                    </section>
+                  ); })()}
+                  <div className="bk-cta">
+                    <span>Working on something similar?</span>
+                    <Link href={v2Href("/contact")}>Tell us what you are trying to build →</Link>
+                  </div>
+                  <p className="bk-full"><Link href={v2Href(`/blog/${cur.slug}`)}>Open this article on its own page</Link></p>
                 </>
               ) : err ? (
                 <p className="bk-none">Could not load this page. <Link href={v2Href(`/blog/${cur.slug}`)}>Open it directly →</Link></p>

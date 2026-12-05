@@ -10,5 +10,5 @@ export async function GET(_: Request, { params }: { params: Promise<{ slug: stri
   const { slug } = await params;
   const p = await getPostBySlug(slug);
   if (!p) return NextResponse.json({ error: "not found" }, { status: 404 });
-  return NextResponse.json({ title: p.title, description: p.description, date: p.date, author: p.author, readingTime: p.readingTime, html: p.contentHtml });
+  return NextResponse.json({ title: p.title, description: p.description, date: p.date, author: p.author, readingTime: p.readingTime, html: p.contentHtml, image: p.image, imageAlt: p.imageAlt, tags: p.tags, charts: p.charts });
 }

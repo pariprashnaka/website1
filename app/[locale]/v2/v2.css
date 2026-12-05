@@ -1555,3 +1555,8 @@ html:has(.v2-root), body:has(.v2-root) { overflow-x: clip; }
 @media (max-width:860px){.bk-book{grid-template-columns:minmax(0,1fr)}.bk-page{min-width:0;overflow-x:hidden}.bk-body{max-width:100%;overflow-wrap:anywhere}}
 .bk .bk-title,.bk .bk-cover h1,.bk .bk-toc h2,.bk .bk-body h2,.bk .bk-body h3{color:#2b241c !important}.bk .bk-cover h1 em{color:#c2570c !important}
 .bk .bk-title,.bk .bk-cover h1,.bk .bk-toc h2,.bk .bk-body h2,.bk .bk-body h3{font-family:var(--font-display),Georgia,serif !important}
+.bk-cover-img{display:block;width:100%;max-width:680px;height:auto;aspect-ratio:1200/630;object-fit:cover;border-radius:10px;margin:0 0 34px;box-shadow:0 8px 24px rgba(60,40,20,.18)}
+.bk-charts{max-width:680px;margin:48px 0 0;padding:28px 24px;background:#16130f;color:#eee;border-radius:14px;color-scheme:dark}
+.bk-charts .bk-k{color:#ff9a4d}
+.bk-cta{max-width:680px;margin-top:44px;padding:22px 0;border-top:1px solid rgba(60,40,20,.22);display:flex;flex-direction:column;gap:6px;font-family:var(--font-body),system-ui}
+.bk-cta span{font-size:13px;color:#85796a}.bk-cta a{font-family:var(--font-display),Georgia,serif;font-size:21px;color:#b2500c;text-decoration:none}.bk-cta a:hover{text-decoration:underline}
