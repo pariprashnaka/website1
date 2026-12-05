@@ -10,8 +10,9 @@ export default function V2Footer() {
     <footer className="v2-footer">
       <div className="v2-footer-grid">
         <div className="v2-footer-brand">
-          <Link href={V2_BASE || "/"} className="v2-footer-logo">
-            SystemFriendly <span>Labs</span>
+          <Link href={V2_BASE || "/"} className="v2-footer-logo" aria-label="SystemFriendly Labs">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/brand/logo-dark.png" alt="SystemFriendly Labs" width={200} height={62} />
           </Link>
           <p>Software for the operations that keep industries running. Built in Buxar, Bihar.</p>
           <div className="v2-footer-contact">

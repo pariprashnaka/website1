@@ -1570,3 +1570,8 @@ html:has(.v2-root), body:has(.v2-root) { overflow-x: clip; }
 .bk{padding-top:0}.bk-book{height:calc(100dvh - 62px)}
 .bk .bk-cover-h{font-family:var(--font-display),Georgia,serif !important;font-weight:400;font-size:clamp(40px,5vw,68px);line-height:1.05;color:#2b241c !important;margin:6px 0 24px}
 .bk .bk-cover-h em{color:#c2570c}
+
+/* brand logo images */
+.v2-nav-logo img{display:block;height:54px;margin:-6px 0;width:auto;max-width:none}
+.v2-footer-logo img{display:block;height:84px;width:auto;max-width:none}
+@media(max-width:640px){.v2-nav-logo img{height:46px}}

@@ -40,8 +40,9 @@ export default function V2Nav() {
 
   return (
     <header className={`v2-nav${scrolled || menu ? " scrolled" : ""}${menu ? " menu-open" : ""}`}>
-      <Link href={V2_BASE || "/"} className="v2-nav-logo">
-        SystemFriendly <span>Labs</span>
+      <Link href={V2_BASE || "/"} className="v2-nav-logo" aria-label="SystemFriendly Labs">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/brand/logo-dark.png" alt="SystemFriendly Labs" width={160} height={50} />
       </Link>
 
       <nav className="v2-nav-links" aria-label="Main">
