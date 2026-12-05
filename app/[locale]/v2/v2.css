@@ -1372,3 +1372,30 @@ html:has(.v2-root), body:has(.v2-root) { overflow-x: clip; }
 .v2-orb.av.talk .av-mouth,.v2-orb.av.think .av-mouth{animation:v2talk .42s ease-in-out infinite alternate}
 .v2-orb.av .av-mouth{transform-box:fill-box;transform-origin:50% 30%}
 @media (prefers-reduced-motion: reduce){.v2-orb.av .av-lid,.v2-orb.av .av-lid-line,.v2-orb.av .av-feat{animation:none !important;transition:none !important}}
+
+/* Sutra photo avatar (cut-out character with 2.5D motion) */
+.v2-orb.av{width:92px;height:92px;filter:drop-shadow(0 10px 16px rgba(232,115,26,.38)) drop-shadow(0 2px 4px rgba(0,0,0,.5))}
+.v2-orb.av.lg{width:150px;height:150px;margin:0 auto}
+.v2-orb.av.sm{width:46px;height:46px;border-radius:50%;overflow:hidden;background:radial-gradient(circle at 40% 30%,#ff9a4d,#c2520a);box-shadow:0 0 0 2px rgba(255,154,77,.55);filter:none;animation:none}
+.v2-orb.av.sm .sa-stage{transform:scale(1.85) translate(-4%,2%);transform-origin:50% 40%}
+.sa-stage{position:absolute;inset:0;display:block;container-type:size;transform-origin:50% 88%;transform:perspective(500px) rotateY(calc(var(--gx) * 7deg)) rotateX(calc(var(--gy) * -5deg));transition:transform .25s ease-out;animation:sa-breathe 4.6s ease-in-out infinite}
+.sa-stage img{position:absolute;display:block;max-width:none;user-select:none;-webkit-user-drag:none;pointer-events:none}
+.sa-base{inset:0;width:100%;height:100%}
+.sa-eye,.sa-mouth{position:absolute;overflow:hidden;border-radius:50%;-webkit-mask-image:radial-gradient(ellipse at center,#000 55%,transparent 100%);mask-image:radial-gradient(ellipse at center,#000 55%,transparent 100%)}
+.sa-eye{translate:calc(var(--gx) * .5cqw) calc(var(--gy) * .35cqw);transition:translate .15s ease-out}
+.sa-lid{position:absolute;border-radius:50%;background:radial-gradient(circle at 50% 30%,#f6cdb9,#e9a58f);transform:scaleY(0);transform-origin:top center;animation:sa-blink 5.8s infinite;-webkit-mask-image:radial-gradient(ellipse at center,#000 60%,transparent 100%);mask-image:radial-gradient(ellipse at center,#000 60%,transparent 100%)}
+.sa-mouth{transform-origin:50% 20%}
+.v2-orb.av.talk .sa-mouth,.v2-orb.av.think .sa-mouth{animation:sa-talk .4s ease-in-out infinite alternate}
+.v2-orb.av.talk .sa-stage{animation:sa-nod .8s ease-in-out infinite alternate}
+.v2-orb.av.listen .sa-stage{transform:perspective(500px) rotateZ(-2.5deg) rotateX(5deg) scale(1.04)}
+.sa-wave{position:absolute;right:-4%;top:6%;font-size:22cqw;line-height:1;opacity:0;transform-origin:70% 80%;pointer-events:none}
+.v2-orb.av.wave .sa-wave{animation:sa-wave 3.2s ease-in-out 1}
+.v2-cc-launch:hover .v2-orb.av .sa-stage{transform:perspective(500px) rotateZ(3deg) scale(1.05)}
+@keyframes sa-breathe{0%,100%{scale:1}50%{scale:1.015}}
+@keyframes sa-blink{0%,93%,100%{transform:scaleY(0)}96%{transform:scaleY(1)}}
+@keyframes sa-talk{from{transform:scaleY(1) translateY(0)}to{transform:scaleY(1.45) translateY(6%)}}
+@keyframes sa-nod{from{translate:0 0}to{translate:0 1.2%}}
+@keyframes sa-wave{0%{opacity:0;transform:scale(.4) rotate(0)}12%{opacity:1;transform:scale(1) rotate(0)}20%,40%,60%,80%{transform:rotate(-18deg)}30%,50%,70%{transform:rotate(18deg)}90%{opacity:1}100%{opacity:0;transform:scale(.8)}}
+.v2-cc-launch{width:96px;height:96px}
+@media (max-width:700px){.v2-cc-launch{width:74px;height:74px}.v2-cc-launch .v2-orb.av{width:72px;height:72px}}
+@media (prefers-reduced-motion: reduce){.sa-stage,.sa-lid,.sa-mouth,.sa-wave{animation:none !important;transition:none !important}.sa-stage{transform:none !important}.sa-eye{translate:none}}
