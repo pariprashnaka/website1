@@ -1361,3 +1361,14 @@ html:has(.v2-root), body:has(.v2-root) { overflow-x: clip; }
 .v2-cc-head .v2-cc-sound{margin-left:auto;margin-right:6px;width:34px;height:34px;border-radius:50%;border:1px solid rgba(255,255,255,.18);background:transparent;color:#fff;cursor:pointer;display:grid;place-items:center;font-size:15px}
 .v2-cc-head .v2-cc-sound[aria-pressed="true"]{background:#e8731a;border-color:#e8731a;color:#0b0b0f}
 @media (prefers-reduced-motion: reduce){.v2-orb.av .av-head,.v2-orb.av .av-gaze,.v2-orb.av .av-arm,.v2-orb.av .av-bob,.v2-orb.av .av-hand{animation:none !important;transition:none !important}}
+
+/* 3D-style depth: facial features shift slightly more than the head outline (parallax) */
+.v2-orb.av .av-feat{transform-box:view-box;transform:translate(calc(var(--gx) * 1.6px),calc(var(--gy) * 1px));transition:transform .2s ease-out}
+.v2-orb.av .av-lid{transform-box:fill-box;transform-origin:top center;transform:scaleY(0);animation:v2lid 5.5s infinite}
+.v2-orb.av .av-lid-line{opacity:0;animation:v2lidline 5.5s infinite}
+@keyframes v2lid{0%,93%,100%{transform:scaleY(0)}96%{transform:scaleY(1)}}
+@keyframes v2lidline{0%,93%,100%{opacity:0}96%{opacity:1}}
+.v2-orb.av{filter:drop-shadow(0 8px 14px rgba(232,115,26,.4)) drop-shadow(0 2px 3px rgba(0,0,0,.5))}
+.v2-orb.av.talk .av-mouth,.v2-orb.av.think .av-mouth{animation:v2talk .42s ease-in-out infinite alternate}
+.v2-orb.av .av-mouth{transform-box:fill-box;transform-origin:50% 30%}
+@media (prefers-reduced-motion: reduce){.v2-orb.av .av-lid,.v2-orb.av .av-lid-line,.v2-orb.av .av-feat{animation:none !important;transition:none !important}}
