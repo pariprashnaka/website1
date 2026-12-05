@@ -1572,6 +1572,6 @@ html:has(.v2-root), body:has(.v2-root) { overflow-x: clip; }
 .bk .bk-cover-h em{color:#c2570c}
 
 /* brand logo images */
-.v2-nav-logo img{display:block;height:54px;margin:-6px 0;width:auto;max-width:none}
-.v2-footer-logo img{display:block;height:84px;width:auto;max-width:none}
-@media(max-width:640px){.v2-nav-logo img{height:46px}}
+.v2-nav-logo img{display:block;height:80px;margin:-16px 0;width:auto;max-width:none}
+.v2-footer-logo img{display:block;height:116px;width:auto;max-width:none}
+@media(max-width:640px){.v2-nav-logo img{height:62px;margin:-10px 0}}
