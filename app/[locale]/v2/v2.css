@@ -1406,3 +1406,10 @@ html:has(.v2-root), body:has(.v2-root) { overflow-x: clip; }
 .v2-orb.av.vid .sa-base,.v2-orb.av.vid .sa-eye,.v2-orb.av.vid .sa-lid,.v2-orb.av.vid .sa-mouth{visibility:hidden}
 .v2-orb.av.vid.wave .sa-wave{display:none}
 .v2-orb.av.vid.talk .sa-stage{animation:sa-breathe 4.6s ease-in-out infinite}
+
+/* Launcher hover: lift, glow, greeting bubble */
+.v2-cc-launch{transition:transform .25s cubic-bezier(.2,.8,.2,1)}
+.v2-cc-launch:hover{transform:translateY(-4px) scale(1.07)}
+.v2-cc-launch::after{content:"Hi! Ask me anything";position:absolute;right:calc(100% - 8px);bottom:58%;white-space:nowrap;padding:8px 14px;border-radius:14px 14px 4px 14px;background:#fff;color:#1d1d1f;font:600 13px/1 var(--font-sans,system-ui);box-shadow:0 6px 20px rgba(0,0,0,.35);opacity:0;transform:translateX(8px) scale(.9);transform-origin:right bottom;transition:opacity .2s,transform .25s;pointer-events:none}
+.v2-cc-launch:hover::after{opacity:1;transform:none}
+@media (hover:none){.v2-cc-launch::after{display:none}}

@@ -48,7 +48,7 @@ export default function SutraAvatar({ cls, listen, wave }: { cls: string; listen
       v.play().catch(() => {});
       if (!raf) raf = requestAnimationFrame(tick);
     };
-    playRef.current = (n) => { if (n === "wink" && name !== "idle") return; go(n); };
+    playRef.current = (n) => { if (n !== "idle" && modeRef.current === "talk" && n !== "talk") return; go(n); };
     const io = new IntersectionObserver(([e]) => {
       visible = e.isIntersecting;
       if (visible) { v.preload = "auto"; if (!v.src) v.src = "/sutra/sutra.webm"; go(modeRef.current === "idle" && el.classList.contains("lg") ? "wave" : modeRef.current); }
@@ -87,7 +87,7 @@ export default function SutraAvatar({ cls, listen, wave }: { cls: string; listen
   }, []);
 
   return (
-    <span ref={ref} className={`v2-orb av ${cls}${listen ? " listen" : ""}${wave ? " wave" : ""}${ready ? " vid" : ""}`} aria-hidden="true" onPointerEnter={() => playRef.current("wink")} onPointerDown={() => playRef.current("wave")}>
+    <span ref={ref} className={`v2-orb av ${cls}${listen ? " listen" : ""}${wave ? " wave" : ""}${ready ? " vid" : ""}`} aria-hidden="true" onPointerEnter={() => playRef.current("wave")} onPointerDown={() => playRef.current("wink")}>
       <span className="sa-stage">
         <img className="sa-base" src="/sutra/sutra.webp" alt="" draggable={false} />
         <span className="sa-eye" style={{ left: "37.5%", top: "36.0%", width: "9.0%", height: "6.0%" }}>
