@@ -1,7 +1,7 @@
 import V2LazyVideo from "@/components/v2/V2LazyVideo";
 import type { Metadata } from "next";
-import V2BlogList from "@/components/v2/V2BlogList";
-import { getAllPostsMeta, getAllTags } from "@/lib/blog";
+import V2BlogBook from "@/components/v2/V2BlogBook";
+import { getAllPostsMeta } from "@/lib/blog";
 
 export const metadata: Metadata = {
   title: "Blog — SystemFriendly Labs",
@@ -38,7 +38,7 @@ export default function V2BlogPage() {
           Plain-language writing on AI, automation, ERP and the software behind running a business.
         </p>
       </section>
-      <V2BlogList posts={posts} tags={getAllTags()} />
+      <V2BlogBook posts={posts} />
     </main>
   );
 }
