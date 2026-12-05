@@ -1,7 +1,8 @@
 "use client";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { Link } from "@/i18n/navigation";
 import { v2Href } from "./v2-nav-data";
+import { TRAILS } from "./v2-blog-trails";
 
 export type V2BlogItem = {
   slug: string;
@@ -14,44 +15,45 @@ export type V2BlogItem = {
   imageAlt?: string;
 };
 
-const ALL = "All";
-
-/** Six reader-facing topics, derived from the post tags (first match wins). */
-const TOPICS: { name: string; blurb: string; tags: string[] }[] = [
-  { name: "Compliance & money", blurb: "GST, payroll, payments and the rules that touch your books.", tags: ["GST & Tax", "Compliance", "Finance", "UPI", "Payments", "HR & Payroll", "India"] },
-  { name: "Security & trust", blurb: "Keeping business data, and your customers, safe.", tags: ["Security"] },
-  { name: "AI, explained", blurb: "What AI can and cannot do for a small business.", tags: ["AI Solutions"] },
-  { name: "Buying software", blurb: "Cost, build-versus-buy and how to choose well.", tags: ["SaaS Development", "Web Development", "Cloud Engineering", "Business"] },
-  { name: "Running operations", blurb: "Inventory, automation and the daily work of a business.", tags: [] },
-];
-const topicOf = (p: V2BlogItem) => TOPICS.find((t) => t.tags.some((x) => p.tags.includes(x)))?.name ?? "Running operations";
-
 const PAGE = 12;
-const LATEST = 6;
-const ARCHIVE = "__all";
+
+type View = { k: "home" } | { k: "trail"; id: string } | { k: "all" };
 
 export default function V2BlogList({ posts }: { posts: V2BlogItem[]; tags?: string[] }) {
-  const [topic, setTopic] = useState(ALL); // ALL = home, ARCHIVE = every article, else a topic name
+  const [view, setView] = useState<View>({ k: "home" });
   const [query, setQuery] = useState("");
   const [shown, setShown] = useState(PAGE);
+  const [seen, setSeen] = useState<string[]>([]);
+  const top = useRef<HTMLDivElement>(null);
 
+  useEffect(() => {
+    try { setSeen(JSON.parse(localStorage.getItem("sfl-blog-seen") || "[]")); } catch {}
+  }, []);
+  const mark = (slug: string) => {
+    try {
+      const n = Array.from(new Set([...seen, slug]));
+      localStorage.setItem("sfl-blog-seen", JSON.stringify(n));
+    } catch {}
+  };
+
+  const bySlug = useMemo(() => Object.fromEntries(posts.map((p) => [p.slug, p])), [posts]);
   const q = query.trim().toLowerCase();
-  const home = topic === ALL && !q;
-  const list = useMemo(
-    () => posts.filter((p) => (topic === ALL || topic === ARCHIVE || topicOf(p) === topic) && (!q || p.title.toLowerCase().includes(q) || p.description.toLowerCase().includes(q))),
-    [posts, topic, q]
+  const found = useMemo(
+    () => (q ? posts.filter((p) => p.title.toLowerCase().includes(q) || p.description.toLowerCase().includes(q)) : []),
+    [posts, q]
   );
-  const counts = useMemo(() => Object.fromEntries(TOPICS.map((t) => [t.name, posts.filter((p) => topicOf(p) === t.name).length])), [posts]);
-  const go = (t: string) => { setTopic(t); setShown(PAGE); setQuery(""); };
-  const featured = home ? posts[0] : undefined;
-  const rows = home ? posts.slice(1, 1 + LATEST) : list.slice(0, shown);
-  const title = q ? `Results for “${query.trim()}”` : topic === ARCHIVE ? "All articles" : topic !== ALL ? topic : "Latest";
-  const blurb = TOPICS.find((t) => t.name === topic)?.blurb;
+  const go = (v: View) => {
+    setView(v); setQuery(""); setShown(PAGE);
+    requestAnimationFrame(() => top.current?.scrollIntoView({ block: "start", behavior: "smooth" }));
+  };
+  const trail = view.k === "trail" ? TRAILS.find((t) => t.id === view.id) : undefined;
+  const steps = trail ? trail.slugs.map((s) => bySlug[s]).filter(Boolean) : [];
+  const doneCount = steps.filter((p) => seen.includes(p.slug)).length;
 
-  const Row = ({ p, i }: { p: V2BlogItem; i: number }) => (
+  const Row = ({ p, i, onOpen }: { p: V2BlogItem; i?: number; onOpen?: () => void }) => (
     <li>
-      <Link href={v2Href(`/blog/${p.slug}`)} className="v2-jr-row">
-        <span className="v2-jr-no">{String(i + 1).padStart(2, "0")}</span>
+      <Link href={v2Href(`/blog/${p.slug}`)} className={`v2-jr-row${seen.includes(p.slug) ? " seen" : ""}`} onClick={() => { mark(p.slug); onOpen?.(); }}>
+        <span className="v2-jr-no">{i === undefined ? "" : String(i + 1).padStart(2, "0")}</span>
         <span className="v2-jr-body">
           <h3>{p.title}</h3>
           <p>{p.description}</p>
@@ -62,55 +64,57 @@ export default function V2BlogList({ posts }: { posts: V2BlogItem[]; tags?: stri
   );
 
   return (
-    <div className="v2-jr">
-      <div className="v2-jr-tools">
-        <nav className="v2-jr-crumb" aria-label="Breadcrumb">
-          <button className={home ? "on" : ""} onClick={() => go(ALL)}>Journal</button>
-          {!home && <span> / {q ? "Search" : topic === ARCHIVE ? "All articles" : topic}</span>}
-        </nav>
-        <label className="v2-jr-search">
+    <div className="v2-jr" ref={top}>
+      <div className="v2-jr-ask">
+        <p className="v2-jr-kick">{trail ? "A reading trail" : "Ask first"}</p>
+        <h2>{trail ? trail.q : view.k === "all" ? "Every article." : "What are you trying to figure out?"}</h2>
+        {trail && <p className="v2-jr-intro">{trail.intro}</p>}
+        <label className="v2-jr-big">
           <span className="v2-sr">Search articles</span>
-          <input type="search" placeholder={`Search ${posts.length} articles`} value={query} onChange={(e) => { setQuery(e.target.value); setShown(PAGE); }} />
+          <input type="search" placeholder={`Or search all ${posts.length} articles`} value={query} onChange={(e) => { setQuery(e.target.value); }} />
         </label>
+        {(view.k !== "home" || q) && <button className="v2-jr-back" onClick={() => go({ k: "home" })}>← All questions</button>}
       </div>
 
-      {featured && (
-        <Link href={v2Href(`/blog/${featured.slug}`)} className="v2-jr-lead">
-          <span className="v2-jr-kick">Latest · {topicOf(featured)}</span>
-          <h2>{featured.title}</h2>
-          <p>{featured.description}</p>
-          <span className="v2-jr-meta">{featured.dateLabel} · {featured.readingTime} · <b>Read the article →</b></span>
-        </Link>
-      )}
-
-      <section className="v2-jr-sec">
-        <header>
-          <h2>{home ? "Newest" : title}</h2>
-          <p>{home ? "The last few things we wrote." : blurb ?? `${list.length} article${list.length === 1 ? "" : "s"}`}</p>
-        </header>
-        <div>
-          {rows.length ? <ol>{rows.map((p, i) => <Row key={p.slug} p={p} i={i} />)}</ol> : <p className="v2-blog-empty">No articles match that. Try another word or topic.</p>}
-          {!home && list.length > shown && (
-            <button className="v2-jr-more" onClick={() => setShown(shown + PAGE)}>Show more · {list.length - shown} left</button>
-          )}
-        </div>
-      </section>
-
-      {home && (
-        <section className="v2-jr-doors" aria-label="Browse by topic">
-          <h2>Browse by topic</h2>
-          <div>
-            {TOPICS.map((t) => (
-              <button key={t.name} onClick={() => go(t.name)}>
-                <span>{t.name}<sup>{counts[t.name]}</sup></span>
-                <small>{t.blurb}</small>
-              </button>
+      {q ? (
+        <section className="v2-jr-sec one">
+          {found.length ? <ol>{found.slice(0, 20).map((p) => <Row key={p.slug} p={p} />)}</ol> : <p className="v2-blog-empty">Nothing matches “{query.trim()}”. Try a different word, or pick a question below.</p>}
+        </section>
+      ) : view.k === "home" ? (
+        <>
+          <ul className="v2-jr-qs">
+            {TRAILS.map((t, i) => (
+              <li key={t.id}>
+                <button onClick={() => go({ k: "trail", id: t.id })}>
+                  <span className="n">{String(i + 1).padStart(2, "0")}</span>
+                  <span className="t">{t.q}</span>
+                  <span className="c">{t.slugs.length} reads <i>→</i></span>
+                </button>
+              </li>
             ))}
-            <button onClick={() => go(ARCHIVE)} className="all">
-              <span>All {posts.length} articles →</span>
-              <small>The full archive, newest first.</small>
-            </button>
+          </ul>
+          <section className="v2-jr-sec one">
+            <header className="v2-jr-hd"><h2>Newest</h2><button onClick={() => go({ k: "all" })}>All {posts.length} articles →</button></header>
+            <ol>{posts.slice(0, 3).map((p) => <Row key={p.slug} p={p} />)}</ol>
+          </section>
+        </>
+      ) : trail ? (
+        <section className="v2-jr-sec one">
+          <div className="v2-jr-prog" aria-label={`${doneCount} of ${steps.length} read`}>
+            <i style={{ width: `${(doneCount / Math.max(1, steps.length)) * 100}%` }} />
+            <span>{doneCount} of {steps.length} read</span>
           </div>
+          <ol>{steps.map((p, i) => <Row key={p.slug} p={p} i={i} />)}</ol>
+          <div className="v2-jr-next">
+            {TRAILS.filter((t) => t.id !== trail.id).slice(0, 3).map((t) => (
+              <button key={t.id} onClick={() => go({ k: "trail", id: t.id })}>Next question: <b>{t.q}</b></button>
+            ))}
+          </div>
+        </section>
+      ) : (
+        <section className="v2-jr-sec one">
+          <ol>{posts.slice(0, shown).map((p) => <Row key={p.slug} p={p} />)}</ol>
+          {posts.length > shown && <button className="v2-jr-more" onClick={() => setShown(shown + PAGE)}>Show more · {posts.length - shown} left</button>}
         </section>
       )}
     </div>
