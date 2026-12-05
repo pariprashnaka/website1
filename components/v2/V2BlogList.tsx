@@ -26,35 +26,51 @@ const TOPICS: { name: string; blurb: string; tags: string[] }[] = [
 ];
 const topicOf = (p: V2BlogItem) => TOPICS.find((t) => t.tags.some((x) => p.tags.includes(x)))?.name ?? "Running operations";
 
+const PAGE = 12;
+const LATEST = 6;
+const ARCHIVE = "__all";
+
 export default function V2BlogList({ posts }: { posts: V2BlogItem[]; tags?: string[] }) {
-  const [topic, setTopic] = useState(ALL);
+  const [topic, setTopic] = useState(ALL); // ALL = home, ARCHIVE = every article, else a topic name
   const [query, setQuery] = useState("");
+  const [shown, setShown] = useState(PAGE);
 
   const q = query.trim().toLowerCase();
-  const filtered = useMemo(
-    () => posts.filter((p) => (topic === ALL || topicOf(p) === topic) && (!q || p.title.toLowerCase().includes(q) || p.description.toLowerCase().includes(q))),
+  const home = topic === ALL && !q;
+  const list = useMemo(
+    () => posts.filter((p) => (topic === ALL || topic === ARCHIVE || topicOf(p) === topic) && (!q || p.title.toLowerCase().includes(q) || p.description.toLowerCase().includes(q))),
     [posts, topic, q]
   );
-  const featured = topic === ALL && !q ? filtered[0] : undefined;
-  const rest = featured ? filtered.slice(1) : filtered;
   const counts = useMemo(() => Object.fromEntries(TOPICS.map((t) => [t.name, posts.filter((p) => topicOf(p) === t.name).length])), [posts]);
-  const groups = TOPICS.map((t) => ({ ...t, items: rest.filter((p) => topicOf(p) === t.name) })).filter((g) => g.items.length);
-  let n = 0;
+  const go = (t: string) => { setTopic(t); setShown(PAGE); setQuery(""); };
+  const featured = home ? posts[0] : undefined;
+  const rows = home ? posts.slice(1, 1 + LATEST) : list.slice(0, shown);
+  const title = q ? `Results for “${query.trim()}”` : topic === ARCHIVE ? "All articles" : topic !== ALL ? topic : "Latest";
+  const blurb = TOPICS.find((t) => t.name === topic)?.blurb;
+
+  const Row = ({ p, i }: { p: V2BlogItem; i: number }) => (
+    <li>
+      <Link href={v2Href(`/blog/${p.slug}`)} className="v2-jr-row">
+        <span className="v2-jr-no">{String(i + 1).padStart(2, "0")}</span>
+        <span className="v2-jr-body">
+          <h3>{p.title}</h3>
+          <p>{p.description}</p>
+        </span>
+        <span className="v2-jr-side">{p.dateLabel}<br />{p.readingTime}</span>
+      </Link>
+    </li>
+  );
 
   return (
     <div className="v2-jr">
       <div className="v2-jr-tools">
-        <nav className="v2-jr-nav" aria-label="Topics">
-          {[ALL, ...TOPICS.map((t) => t.name)].map((t) => (
-            <button key={t} className={t === topic ? "on" : ""} aria-pressed={t === topic} onClick={() => setTopic(t)}>
-              {t}
-              <sup>{t === ALL ? posts.length : counts[t]}</sup>
-            </button>
-          ))}
+        <nav className="v2-jr-crumb" aria-label="Breadcrumb">
+          <button className={home ? "on" : ""} onClick={() => go(ALL)}>Journal</button>
+          {!home && <span> / {q ? "Search" : topic === ARCHIVE ? "All articles" : topic}</span>}
         </nav>
         <label className="v2-jr-search">
           <span className="v2-sr">Search articles</span>
-          <input type="search" placeholder="Search" value={query} onChange={(e) => setQuery(e.target.value)} />
+          <input type="search" placeholder={`Search ${posts.length} articles`} value={query} onChange={(e) => { setQuery(e.target.value); setShown(PAGE); }} />
         </label>
       </div>
 
@@ -67,33 +83,36 @@ export default function V2BlogList({ posts }: { posts: V2BlogItem[]; tags?: stri
         </Link>
       )}
 
-      {groups.map((g) => (
-        <section key={g.name} className="v2-jr-sec">
-          <header>
-            <h2>{g.name}</h2>
-            <p>{g.blurb}</p>
-          </header>
-          <ol>
-            {g.items.map((p) => {
-              n += 1;
-              return (
-                <li key={p.slug}>
-                  <Link href={v2Href(`/blog/${p.slug}`)} className="v2-jr-row">
-                    <span className="v2-jr-no">{String(n).padStart(2, "0")}</span>
-                    <span className="v2-jr-body">
-                      <h3>{p.title}</h3>
-                      <p>{p.description}</p>
-                    </span>
-                    <span className="v2-jr-side">{p.dateLabel}<br />{p.readingTime}</span>
-                  </Link>
-                </li>
-              );
-            })}
-          </ol>
-        </section>
-      ))}
+      <section className="v2-jr-sec">
+        <header>
+          <h2>{home ? "Newest" : title}</h2>
+          <p>{home ? "The last few things we wrote." : blurb ?? `${list.length} article${list.length === 1 ? "" : "s"}`}</p>
+        </header>
+        <div>
+          {rows.length ? <ol>{rows.map((p, i) => <Row key={p.slug} p={p} i={i} />)}</ol> : <p className="v2-blog-empty">No articles match that. Try another word or topic.</p>}
+          {!home && list.length > shown && (
+            <button className="v2-jr-more" onClick={() => setShown(shown + PAGE)}>Show more · {list.length - shown} left</button>
+          )}
+        </div>
+      </section>
 
-      {!groups.length && !featured && <p className="v2-blog-empty">No articles match that. Try another topic or clear the search.</p>}
+      {home && (
+        <section className="v2-jr-doors" aria-label="Browse by topic">
+          <h2>Browse by topic</h2>
+          <div>
+            {TOPICS.map((t) => (
+              <button key={t.name} onClick={() => go(t.name)}>
+                <span>{t.name}<sup>{counts[t.name]}</sup></span>
+                <small>{t.blurb}</small>
+              </button>
+            ))}
+            <button onClick={() => go(ARCHIVE)} className="all">
+              <span>All {posts.length} articles →</span>
+              <small>The full archive, newest first.</small>
+            </button>
+          </div>
+        </section>
+      )}
     </div>
   );
 }
