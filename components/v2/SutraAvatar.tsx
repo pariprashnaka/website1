@@ -31,16 +31,16 @@ export default function SutraAvatar({ cls, listen, wave }: { cls: string; listen
     <span ref={ref} className={`v2-orb av ${cls}${listen ? " listen" : ""}${wave ? " wave" : ""}`} aria-hidden="true">
       <span className="sa-stage">
         <img className="sa-base" src="/sutra/sutra.webp" alt="" draggable={false} />
-        <span className="sa-eye" style={{ left: "35.4%", top: "40.9%", width: "16.2%", height: "8.9%" }}>
-          <img src="/sutra/sutra.webp" alt="" draggable={false} style={{ width: "617.28%", left: "-218.52%", top: "-459.55%" }} />
+        <span className="sa-eye" style={{ left: "37.5%", top: "36.0%", width: "9.0%", height: "6.0%" }}>
+          <img src="/sutra/sutra.webp" alt="" draggable={false} style={{ width: "1111.11%", left: "-416.67%", top: "-600.00%" }} />
         </span>
-        <span className="sa-eye" style={{ left: "54.3%", top: "39.6%", width: "16.2%", height: "8.9%" }}>
-          <img src="/sutra/sutra.webp" alt="" draggable={false} style={{ width: "617.28%", left: "-335.19%", top: "-444.94%" }} />
+        <span className="sa-eye" style={{ left: "53.8%", top: "36.0%", width: "8.6%", height: "6.0%" }}>
+          <img src="/sutra/sutra.webp" alt="" draggable={false} style={{ width: "1162.79%", left: "-625.58%", top: "-600.00%" }} />
         </span>
-        <span className="sa-lid" style={{ left: "39.7%", top: "43.1%", width: "7.6%", height: "4.6%" }} />
-        <span className="sa-lid" style={{ left: "58.6%", top: "41.8%", width: "7.6%", height: "4.6%" }} />
-        <span className="sa-mouth" style={{ left: "47.7%", top: "57.3%", width: "14.9%", height: "6.2%" }}>
-          <img src="/sutra/sutra.webp" alt="" draggable={false} style={{ width: "671.14%", left: "-320.13%", top: "-924.19%" }} />
+        <span className="sa-lid" style={{ left: "38.0%", top: "36.8%", width: "7.9%", height: "4.6%" }} />
+        <span className="sa-lid" style={{ left: "54.3%", top: "36.8%", width: "7.7%", height: "4.6%" }} />
+        <span className="sa-mouth" style={{ left: "42.7%", top: "49.9%", width: "14.8%", height: "4.7%" }}>
+          <img src="/sutra/sutra.webp" alt="" draggable={false} style={{ width: "675.68%", left: "-288.51%", top: "-1061.70%" }} />
         </span>
         <span className="sa-wave">👋</span>
       </span>

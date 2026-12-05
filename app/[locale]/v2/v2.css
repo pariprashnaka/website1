@@ -1377,13 +1377,13 @@ html:has(.v2-root), body:has(.v2-root) { overflow-x: clip; }
 .v2-orb.av{width:92px;height:92px;filter:drop-shadow(0 10px 16px rgba(232,115,26,.38)) drop-shadow(0 2px 4px rgba(0,0,0,.5))}
 .v2-orb.av.lg{width:150px;height:150px;margin:0 auto}
 .v2-orb.av.sm{width:46px;height:46px;border-radius:50%;overflow:hidden;background:radial-gradient(circle at 40% 30%,#ff9a4d,#c2520a);box-shadow:0 0 0 2px rgba(255,154,77,.55);filter:none;animation:none}
-.v2-orb.av.sm .sa-stage{transform:scale(1.85) translate(-4%,2%);transform-origin:50% 40%}
+.v2-orb.av.sm .sa-stage{transform:scale(1.5) translate(0,2%);transform-origin:50% 42%}
 .sa-stage{position:absolute;inset:0;display:block;container-type:size;transform-origin:50% 88%;transform:perspective(500px) rotateY(calc(var(--gx) * 7deg)) rotateX(calc(var(--gy) * -5deg));transition:transform .25s ease-out;animation:sa-breathe 4.6s ease-in-out infinite}
 .sa-stage img{position:absolute;display:block;max-width:none;user-select:none;-webkit-user-drag:none;pointer-events:none}
 .sa-base{inset:0;width:100%;height:100%}
 .sa-eye,.sa-mouth{position:absolute;overflow:hidden;border-radius:50%;-webkit-mask-image:radial-gradient(ellipse at center,#000 55%,transparent 100%);mask-image:radial-gradient(ellipse at center,#000 55%,transparent 100%)}
 .sa-eye{translate:calc(var(--gx) * .5cqw) calc(var(--gy) * .35cqw);transition:translate .15s ease-out}
-.sa-lid{position:absolute;border-radius:50%;background:radial-gradient(circle at 50% 30%,#f6cdb9,#e9a58f);transform:scaleY(0);transform-origin:top center;animation:sa-blink 5.8s infinite;-webkit-mask-image:radial-gradient(ellipse at center,#000 60%,transparent 100%);mask-image:radial-gradient(ellipse at center,#000 60%,transparent 100%)}
+.sa-lid{position:absolute;border-radius:50%;background:radial-gradient(circle at 50% 30%,#d68a62,#bb7048);transform:scaleY(0);transform-origin:top center;animation:sa-blink 5.8s infinite;-webkit-mask-image:radial-gradient(ellipse at center,#000 60%,transparent 100%);mask-image:radial-gradient(ellipse at center,#000 60%,transparent 100%)}
 .sa-mouth{transform-origin:50% 20%}
 .v2-orb.av.talk .sa-mouth,.v2-orb.av.think .sa-mouth{animation:sa-talk .4s ease-in-out infinite alternate}
 .v2-orb.av.talk .sa-stage{animation:sa-nod .8s ease-in-out infinite alternate}
