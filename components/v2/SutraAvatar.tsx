@@ -1,8 +1,8 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 
-/** Clip segments (seconds) inside sutra.webm. Idle = frozen first frame. */
-const SEG = { wave: [0.8, 2.1], wink: [2.3, 3.0], talk: [6.0, 8.2] } as const;
+/** Clip segments (seconds) inside sutra.webm. Idle loops the calm part. */
+const SEG = { idle: [0, 4.7], wink: [4.8, 5.75], wave: [5.8, 8.6], talk: [8.7, 10.8] } as const;
 
 /** Sutra: an original illustrated assistant figure. Interactive: eyes and head follow the pointer,
  *  she waves (wave), leans in while the visitor types (listen), and her mouth moves while replying. */
@@ -41,9 +41,8 @@ export default function SutraAvatar({ cls, listen, wave }: { cls: string; listen
     const go = (n: string) => {
       if (!visible) return;
       name = n;
-      if (n === "idle") { seg = null; v.pause(); try { v.currentTime = 0; } catch {} return; }
-      const sg = SEG[n as keyof typeof SEG];
-      seg = sg; loop = n === "talk";
+            const sg = SEG[n as keyof typeof SEG];
+      seg = sg; loop = n === "talk" || n === "idle";
       try { v.currentTime = sg[0]; } catch {}
       v.play().catch(() => {});
       if (!raf) raf = requestAnimationFrame(tick);

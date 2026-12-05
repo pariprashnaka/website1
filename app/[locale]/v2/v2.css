@@ -1401,7 +1401,7 @@ html:has(.v2-root), body:has(.v2-root) { overflow-x: clip; }
 @media (prefers-reduced-motion: reduce){.sa-stage,.sa-lid,.sa-mouth,.sa-wave{animation:none !important;transition:none !important}.sa-stage{transform:none !important}.sa-eye{translate:none}}
 
 /* Sutra animated clip (transparent WebM) replaces the still layers once it is ready */
-.sa-vid{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;pointer-events:none}
+.sa-vid{position:absolute;left:-15%;top:0;width:145%;max-width:none;height:100%;object-fit:contain;opacity:0;pointer-events:none}
 .v2-orb.av.vid .sa-vid{opacity:1}
 .v2-orb.av.vid .sa-base,.v2-orb.av.vid .sa-eye,.v2-orb.av.vid .sa-lid,.v2-orb.av.vid .sa-mouth{visibility:hidden}
 .v2-orb.av.vid.wave .sa-wave{display:none}
