@@ -95,9 +95,9 @@ export default function V2BlogBook({ posts }: { posts: V2BlogItem[] }) {
           <button className="bk-back" onClick={() => setMobilePage(false)}>← Contents</button>
           {!cur ? (
             <div className="bk-cover">
-              <p className="bk-k">SystemFriendly Labs</p>
-              <h1>Notes from<br /><em>the build.</em></h1>
-              <p>{posts.length} plain-language articles on AI, automation, ERP and the software behind running a business. Choose a chapter on the left and the page opens here.</p>
+              <p className="bk-k">{posts.length} articles</p>
+              <h2 className="bk-cover-h">Pick a chapter,<br /><em>start reading.</em></h2>
+              <p>Choose a chapter on the left and the article opens on this page. Search finds any of them by title.</p>
               {flat[0] && <button className="bk-go" onClick={() => load(flat[0].slug)}>Start with the latest →</button>}
             </div>
           ) : (
