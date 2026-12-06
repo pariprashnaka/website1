@@ -1578,8 +1578,8 @@ html:has(.v2-root), body:has(.v2-root) { overflow-x: clip; }
 .v2-nav-logo,.v2-footer-logo{display:inline-flex;align-items:center;gap:4px}
 .v2-nav-logo b,.v2-footer-logo b{font-weight:600;letter-spacing:-.01em;color:#fff;white-space:nowrap}
 .v2-nav-logo b span,.v2-footer-logo b span{color:var(--v2-orange);font-weight:400}
-.v2-nav-logo img{height:36px;transform:translate(4px,-6px);width:auto;max-width:none;margin:0;filter:drop-shadow(0 0 5px rgba(255,255,255,.12))}
+.v2-nav-logo img{height:30px;transform:translate(4px,-6px);width:auto;max-width:none;margin:0;filter:drop-shadow(0 0 5px rgba(255,255,255,.12))}
 .v2-nav-logo b{font-size:19px}
-.v2-footer-logo img{height:46px;transform:translate(5px,-7px);width:auto;max-width:none}
+.v2-footer-logo img{height:38px;transform:translate(5px,-7px);width:auto;max-width:none}
 .v2-footer-logo b{font-size:22px}
-@media(max-width:640px){.v2-nav-logo img{height:30px;transform:translate(3px,-5px)}.v2-nav-logo b{font-size:16px}}
+@media(max-width:640px){.v2-nav-logo img{height:26px;transform:translate(3px,-4px)}.v2-nav-logo b{font-size:16px}}
