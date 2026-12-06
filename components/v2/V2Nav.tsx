@@ -42,7 +42,8 @@ export default function V2Nav() {
     <header className={`v2-nav${scrolled || menu ? " scrolled" : ""}${menu ? " menu-open" : ""}`}>
       <Link href={V2_BASE || "/"} className="v2-nav-logo" aria-label="SystemFriendly Labs">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/brand/logo-dark.png" alt="SystemFriendly Labs" width={160} height={50} />
+        <img src="/brand/mark.png" alt="" width={56} height={33} />
+        <b>SystemFriendly <span>Labs</span></b>
       </Link>
 
       <nav className="v2-nav-links" aria-label="Main">

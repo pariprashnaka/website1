@@ -1575,7 +1575,11 @@ html:has(.v2-root), body:has(.v2-root) { overflow-x: clip; }
 .v2-nav-logo img{display:block;height:80px;margin:-16px 0;width:auto;max-width:none}
 .v2-footer-logo img{display:block;height:116px;width:auto;max-width:none}
 @media(max-width:640px){.v2-nav-logo img{height:62px;margin:-10px 0}}
-.v2-nav-logo img,.v2-footer-logo img{filter:drop-shadow(0 0 6px rgba(255,255,255,.18))}
-.v2-nav-logo img{height:80px;margin:-16px 0}
-.v2-footer-logo img{height:116px}
-@media(max-width:640px){.v2-nav-logo img{height:62px;margin:-10px 0}}
+.v2-nav-logo,.v2-footer-logo{display:inline-flex;align-items:center;gap:10px}
+.v2-nav-logo b,.v2-footer-logo b{font-weight:600;letter-spacing:-.01em;color:#fff;white-space:nowrap}
+.v2-nav-logo b span,.v2-footer-logo b span{color:var(--v2-orange);font-weight:400}
+.v2-nav-logo img{height:42px;width:auto;max-width:none;margin:0;filter:drop-shadow(0 0 5px rgba(255,255,255,.12))}
+.v2-nav-logo b{font-size:19px}
+.v2-footer-logo img{height:44px;width:auto;max-width:none}
+.v2-footer-logo b{font-size:22px}
+@media(max-width:640px){.v2-nav-logo img{height:34px}.v2-nav-logo b{font-size:16px}}
