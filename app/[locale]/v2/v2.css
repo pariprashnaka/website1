@@ -1617,3 +1617,8 @@ html:has(.v2-root), body:has(.v2-root) { overflow-x: clip; }
 @keyframes v2lpin{from{opacity:0;transform:translateY(26px) scale(.97)}to{opacity:1;transform:none}}
 @media(max-width:560px){.v2-lp{align-items:flex-end;padding:0}.v2-lp-card{width:100%;border-radius:24px 24px 0 0;padding:34px 20px calc(22px + env(safe-area-inset-bottom,0px));max-height:92dvh}.v2-lp-row{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.v2-lp,.v2-lp-card{animation:none}}
+.v2-lp-brand{display:flex;align-items:center;gap:6px;padding-bottom:16px;margin-bottom:2px;border-bottom:1px solid var(--v2-line)}
+.v2-lp-brand img{height:28px;width:auto;max-width:none;transform:translateY(-3px)}
+.v2-lp-brand b{font-size:17px;font-weight:600;letter-spacing:-.01em;color:#fff}
+.v2-lp-brand b span{color:var(--v2-orange);font-weight:400}
+.v2-lp-done .v2-lp-brand{justify-self:stretch;justify-content:center;margin-bottom:10px}

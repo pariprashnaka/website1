@@ -83,12 +83,22 @@ export default function V2LeadPop() {
 
         {state === "done" ? (
           <div className="v2-lp-done">
+            <div className="v2-lp-brand" aria-label="SystemFriendly Labs">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/brand/mark.png" alt="" width={44} height={26} />
+              <b>SystemFriendly <span>Labs</span></b>
+            </div>
             <svg viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24" /><path d="M15 27l8 8 14-16" /></svg>
             <h3>Thank you{f.name ? `, ${f.name.trim().split(" ")[0]}` : ""}.</h3>
             <p>We&rsquo;ll reply within two business days with real next steps.</p>
           </div>
         ) : (
           <form onSubmit={submit} noValidate>
+            <div className="v2-lp-brand" aria-label="SystemFriendly Labs">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/brand/mark.png" alt="" width={44} height={26} />
+              <b>SystemFriendly <span>Labs</span></b>
+            </div>
             <p className="v2-lp-kick">Let&rsquo;s talk</p>
             <h3 id="v2-lp-t">Tell us what you&rsquo;re <em>building.</em></h3>
             <p className="v2-lp-sub">A few details and a real person from our team will reply within two business days.</p>
