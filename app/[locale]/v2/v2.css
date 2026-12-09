@@ -1583,3 +1583,37 @@ html:has(.v2-root), body:has(.v2-root) { overflow-x: clip; }
 .v2-footer-logo img{height:38px;transform:translate(5px,-7px);width:auto;max-width:none}
 .v2-footer-logo b{font-size:22px}
 @media(max-width:640px){.v2-nav-logo img{height:26px;transform:translate(3px,-4px)}.v2-nav-logo b{font-size:16px}}
+
+/* lead pop-up */
+.v2-lp{position:fixed;inset:0;z-index:400;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(0,0,0,.62);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);animation:v2lpfade .5s ease both}
+.v2-lp-card{position:relative;width:min(480px,100%);max-height:calc(100dvh - 40px);overflow:auto;padding:38px 34px 28px;border-radius:24px;border:1px solid rgba(232,115,26,.45);background:linear-gradient(180deg,#17120d 0%,#0b0a09 100%);box-shadow:0 30px 120px rgba(0,0,0,.7),0 0 90px rgba(232,115,26,.16);color:#fff;animation:v2lpin .6s cubic-bezier(.2,.8,.2,1) both}
+.v2-lp-glow{position:absolute;top:-90px;right:-70px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(232,115,26,.32),transparent 70%);pointer-events:none}
+.v2-lp-x{position:absolute;top:14px;right:14px;width:34px;height:34px;border-radius:50%;border:1px solid var(--v2-line);background:rgba(255,255,255,.04);display:grid;place-items:center;cursor:pointer;transition:background .2s,border-color .2s;z-index:2}
+.v2-lp-x:hover{background:rgba(255,255,255,.1);border-color:rgba(245,196,154,.5)}
+.v2-lp-x svg{width:14px;height:14px;fill:none;stroke:#e6e6ea;stroke-width:1.6;stroke-linecap:round}
+.v2-lp-card form{position:relative;display:grid;gap:14px}
+.v2-lp-kick{margin:0;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--v2-orange)}
+.v2-lp-card h3{margin:0;font-family:var(--font-display),Georgia,serif;font-weight:400;font-size:clamp(30px,5vw,38px);line-height:1.08;color:#fff!important}
+.v2-lp-card h3 em{color:var(--v2-peach);font-style:italic}
+.v2-lp-sub{margin:0 0 4px;font-size:15px;line-height:1.55;color:#b4b4b9;font-weight:300}
+.v2-lp-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.v2-lp-card label{display:grid;gap:6px;min-width:0}
+.v2-lp-card label span{font-size:12px;letter-spacing:.06em;color:#c9c9ce}
+.v2-lp-card label i{font-style:normal;color:var(--v2-md)}
+.v2-lp-card input,.v2-lp-card textarea{width:100%;box-sizing:border-box;padding:12px 14px;border-radius:12px;border:1px solid var(--v2-line);background:rgba(255,255,255,.05);color:#fff;font:inherit;font-size:15px;outline:none;transition:border-color .2s,box-shadow .2s,background .2s;resize:none}
+.v2-lp-card input::placeholder,.v2-lp-card textarea::placeholder{color:#6f6f77}
+.v2-lp-card input:focus,.v2-lp-card textarea:focus{border-color:var(--v2-orange);background:rgba(232,115,26,.06);box-shadow:0 0 0 3px rgba(232,115,26,.18)}
+.v2-lp-hp{position:absolute!important;left:-9999px;width:1px!important;height:1px!important;opacity:0}
+.v2-lp-err{margin:0;font-size:13px;color:#ff9d7a}
+.v2-lp-go{margin-top:4px;padding:14px 22px;border-radius:999px;border:0;background:var(--v2-orange);color:#fff;font:inherit;font-size:16px;font-weight:600;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px;box-shadow:0 8px 30px rgba(232,115,26,.4);transition:transform .2s,box-shadow .2s,opacity .2s}
+.v2-lp-go:hover:not(:disabled){transform:translateY(-1px);box-shadow:0 12px 38px rgba(232,115,26,.55)}
+.v2-lp-go:disabled{opacity:.65;cursor:wait}
+.v2-lp-fine{margin:0;text-align:center;font-size:12px;color:var(--v2-md)}
+.v2-lp-fine button{background:none;border:0;padding:0;margin-left:6px;color:var(--v2-peach);font:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.v2-lp-done{position:relative;text-align:center;padding:26px 0 14px;display:grid;gap:10px;justify-items:center}
+.v2-lp-done svg{width:62px;height:62px;fill:none;stroke:var(--v2-orange);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.v2-lp-done p{margin:0;color:#b4b4b9;font-size:15px}
+@keyframes v2lpfade{from{opacity:0}to{opacity:1}}
+@keyframes v2lpin{from{opacity:0;transform:translateY(26px) scale(.97)}to{opacity:1;transform:none}}
+@media(max-width:560px){.v2-lp{align-items:flex-end;padding:0}.v2-lp-card{width:100%;border-radius:24px 24px 0 0;padding:34px 20px calc(22px + env(safe-area-inset-bottom,0px));max-height:92dvh}.v2-lp-row{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.v2-lp,.v2-lp-card{animation:none}}
