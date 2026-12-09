@@ -1622,3 +1622,32 @@ html:has(.v2-root), body:has(.v2-root) { overflow-x: clip; }
 .v2-lp-brand b{font-size:17px;font-weight:600;letter-spacing:-.01em;color:#fff}
 .v2-lp-brand b span{color:var(--v2-orange);font-weight:400}
 .v2-lp-done .v2-lp-brand{justify-self:stretch;justify-content:center;margin-bottom:10px}
+
+/* whatsapp + quick lead + checklist */
+.v2-wa{position:fixed;right:18px;bottom:calc(124px + env(safe-area-inset-bottom,0px));z-index:90;display:flex;align-items:center;gap:10px;padding:12px 18px 12px 14px;border-radius:999px;background:#25d366;color:#fff!important;text-decoration:none;font-size:14px;font-weight:600;box-shadow:0 10px 30px rgba(37,211,102,.35),0 2px 10px rgba(0,0,0,.4);transition:transform .2s,box-shadow .2s}
+.v2-wa:hover{transform:translateY(-2px);box-shadow:0 14px 36px rgba(37,211,102,.5),0 2px 10px rgba(0,0,0,.4)}
+.v2-wa svg{width:24px;height:24px;flex:none}
+@media(max-width:640px){.v2-wa span{display:none}.v2-wa{padding:14px;right:14px;bottom:calc(112px + env(safe-area-inset-bottom,0px))}}
+.v2-ql{display:grid;gap:12px;width:min(440px,100%);margin:26px auto 0;text-align:left}
+.v2-ql input{width:100%;box-sizing:border-box;padding:14px 16px;border-radius:12px;border:1px solid rgba(255,255,255,.35);background:rgba(0,0,0,.28);color:#fff;font:inherit;font-size:15px;outline:none}
+.v2-ql input::placeholder{color:rgba(255,255,255,.7)}
+.v2-ql input:focus{border-color:#fff;background:rgba(0,0,0,.4)}
+.v2-ql button{padding:14px 22px;border-radius:999px;border:0;background:#fff;color:#1a1a1a;font:inherit;font-size:16px;font-weight:600;cursor:pointer}
+.v2-ql button:disabled{opacity:.65;cursor:wait}
+.v2-ql-wa{text-align:center;color:#fff;font-size:14px;text-decoration:underline;text-underline-offset:3px}
+.v2-ql-done{margin:26px auto 0;font-size:18px;color:#fff}
+.v2-cl{max-width:760px;margin:0 auto;padding:130px 24px 90px;color:#fff}
+.v2-cl h1{font-family:var(--font-display),Georgia,serif;font-weight:400;font-size:clamp(34px,6vw,56px);line-height:1.08;margin:8px 0 18px;color:#fff!important}
+.v2-cl h1 em{color:var(--v2-peach)}
+.v2-cl-lead{font-size:18px;line-height:1.6;color:#b4b4b9;font-weight:300;margin:0 0 34px}
+.v2-cl-gate{display:grid;gap:12px;padding:28px;border-radius:20px;border:1px solid rgba(232,115,26,.45);background:linear-gradient(180deg,#17120d,#0b0a09)}
+.v2-cl-gate h2{margin:0;font-size:24px;color:#fff!important}.v2-cl-gate p{margin:0 0 6px;color:#b4b4b9}
+.v2-cl-gate input{padding:13px 14px;border-radius:12px;border:1px solid var(--v2-line);background:rgba(255,255,255,.05);color:#fff;font:inherit;outline:none}
+.v2-cl-gate input:focus{border-color:var(--v2-orange)}
+.v2-cl-gate button{padding:14px;border-radius:999px;border:0;background:var(--v2-orange);color:#fff;font:inherit;font-weight:600;cursor:pointer}
+.v2-cl-list ol{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.v2-cl-list li label{display:flex;gap:14px;align-items:flex-start;padding:18px;border-radius:16px;border:1px solid var(--v2-line);background:rgba(255,255,255,.03);cursor:pointer}
+.v2-cl-list input{width:20px;height:20px;margin-top:3px;accent-color:var(--v2-orange);flex:none}
+.v2-cl-list b{display:block;font-size:17px;margin-bottom:4px}.v2-cl-list em{font-style:normal;color:#b4b4b9;font-size:15px;line-height:1.55}
+.v2-cl-note{margin:22px 0;font-size:13px;color:var(--v2-md)}
+.v2-cl-cta{display:inline-block;padding:14px 24px;border-radius:999px;background:var(--v2-orange);color:#fff!important;text-decoration:none;font-weight:600}

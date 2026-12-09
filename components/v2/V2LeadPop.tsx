@@ -73,7 +73,7 @@ export default function V2LeadPop() {
       const res = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...f, countryCode: "+91", service: "Not specified", source: "v2-popup" }),
+        body: JSON.stringify({ name: f.name, email: f.email, website: f.website, service: "Not specified", source: "v2-popup", message: f.message + (f.phone ? `\n\nPhone: ${f.phone}` : "") }),
       });
       if (!res.ok) throw new Error();
       mark(); setState("done");

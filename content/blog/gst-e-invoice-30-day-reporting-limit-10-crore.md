@@ -47,6 +47,8 @@ The IRP rejects the document. One tax-law commentary notes that, under Rule 48(5
 
 When billing and inventory are in one system, the IRN is generated as the invoice is raised and the unreported list is always current. That is how we set up the [SF-Inventory System](/products/sf-inventory-system) with the businesses we work with. For more on features to look for, read our guide to [GST-compliant inventory software](/blog/gst-compliant-inventory-software-features).
 
+**Free download:** [GST e-invoice 30-day readiness checklist](/resources/e-invoice-checklist), an 8-step version of the list above you can tick off.
+
 ## Frequently asked questions
 
 **What is the e-invoice time limit in GST?**

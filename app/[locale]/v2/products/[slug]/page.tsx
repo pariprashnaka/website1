@@ -1,3 +1,4 @@
+import V2QuickLead from "@/components/v2/V2QuickLead";
 import { PRODUCT_CODE } from "@/components/v2/v2-product-codes";
 import V2Official from "@/components/v2/V2Official";
 import type { Metadata } from "next";
@@ -259,12 +260,7 @@ export default async function V2ProductDetail({
         <h2 className="v2-chapter-h2">
           See {p.name}<br /><em>on your own data.</em>
         </h2>
-        <Link href={v2Href("/contact")} className="v2-cta-link v2-cta-static">
-          Book a 30-minute demo
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true">
-            <path d="M5 12h14M13 6l6 6-6 6" />
-          </svg>
-        </Link>
+        <V2QuickLead topic={p.name} source={`v2-product-${p.slug}`} />
       </section>
       <V2Official />
     </main>
