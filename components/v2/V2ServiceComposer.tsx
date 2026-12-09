@@ -27,7 +27,24 @@ const PRESETS: { name: string; pick: string[] }[] = [
   { name: "Add AI to what we have", pick: ["data", "ai", "automation", "cloud"] },
 ];
 
-const C = 300, R = 215;
+const C = 300, R = 215, NR = 50, HR = 55;
+type Pt = { x: number; y: number };
+const trim = (a: Pt, b: Pt, d: number): Pt => {
+  const dx = b.x - a.x, dy = b.y - a.y, l = Math.hypot(dx, dy) || 1;
+  return { x: a.x + (dx / l) * d, y: a.y + (dy / l) * d };
+};
+// curved, edge-to-edge path that stays clear of the hub and of other nodes
+const flowPath = (a: Pt, b: Pt, steps: number) => {
+  const mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2;
+  let ux = mx - C, uy = my - C;
+  const ul = Math.hypot(ux, uy);
+  if (ul < 1) { ux = -(b.y - a.y); uy = b.x - a.x; } else { ux /= ul; uy /= ul; }
+  const rho = steps <= 1 ? 196 : steps === 2 ? 128 : 108;
+  const cx = 2 * (C + ux * rho) - mx, cy = 2 * (C + uy * rho) - my;
+  const c = { x: cx, y: cy };
+  const s = trim(a, c, NR), e = trim(b, c, NR);
+  return `M${s.x} ${s.y} Q${cx} ${cy} ${e.x} ${e.y}`;
+};
 
 export default function V2ServiceComposer({ items, ctaHref }: { items: CompItem[]; ctaHref?: string }) {
   const [sel, setSel] = useState<string[]>(["erp", "automation", "mobile"]);
@@ -60,11 +77,12 @@ export default function V2ServiceComposer({ items, ctaHref }: { items: CompItem[
         <div className="v2-cmp-viz">
           <svg viewBox="0 0 600 600" role="img" aria-label="Diagram of the selected layers and how they connect">
             <circle cx={C} cy={C} r={R} className="v2-cmp-ring" />
-            {sel.map((s) => (
-              <line key={`c${s}`} x1={C} y1={C} x2={pos[s].x} y2={pos[s].y} className="v2-cmp-spoke" />
-            ))}
+            {sel.map((s) => {
+              const a = trim({ x: C, y: C }, pos[s], HR), b = trim(pos[s], { x: C, y: C }, NR);
+              return <line key={`c${s}`} x1={a.x} y1={a.y} x2={b.x} y2={b.y} className="v2-cmp-spoke" />;
+            })}
             {active.map(([a, b]) => (
-              <line key={a + b} x1={pos[a].x} y1={pos[a].y} x2={pos[b].x} y2={pos[b].y} className="v2-cmp-flow" />
+              <path key={a + b} d={flowPath(pos[a], pos[b], Math.min(Math.abs(items.findIndex((i) => i.slug === a) - items.findIndex((i) => i.slug === b)), items.length - Math.abs(items.findIndex((i) => i.slug === a) - items.findIndex((i) => i.slug === b))))} fill="none" className="v2-cmp-flow" />
             ))}
             <g className="v2-cmp-core">
               <circle cx={C} cy={C} r="52" />
