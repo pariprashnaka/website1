@@ -2,7 +2,7 @@
 import { useEffect, useRef, useState } from "react";
 import { usePathname } from "@/i18n/navigation";
 
-const DELAY = 30_000;
+const DELAY = 30_000; // ms on site before it shows
 const KEY = "sfl-leadpop";
 const QUIET_DAYS = 14;
 
@@ -23,16 +23,28 @@ export default function V2LeadPop() {
   const [err, setErr] = useState("");
   const first = useRef<HTMLInputElement>(null);
   const prev = useRef<HTMLElement | null>(null);
-  const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   useEffect(() => {
-    if (blocked || seen()) return;
-    timer.current = setTimeout(() => {
-      if (seen()) return;
+    if (blocked) return;
+    const force = new URLSearchParams(window.location.search).get("lead") === "1";
+    if (!force && seen()) return;
+    let t0 = Date.now();
+    try {
+      const v = Number(sessionStorage.getItem("sfl-t0") || 0);
+      if (v) t0 = v; else sessionStorage.setItem("sfl-t0", String(t0));
+    } catch { /* ignore */ }
+    const fire = () => {
       prev.current = document.activeElement as HTMLElement;
       setOpen(true);
-    }, DELAY);
-    return () => { if (timer.current) clearTimeout(timer.current); };
+    };
+    if (force) { fire(); return; }
+    const iv = setInterval(() => {
+      if (Date.now() - t0 >= DELAY && document.visibilityState === "visible") {
+        clearInterval(iv);
+        if (!seen()) fire();
+      }
+    }, 1000);
+    return () => clearInterval(iv);
   }, [blocked]);
 
   useEffect(() => {
@@ -43,7 +55,6 @@ export default function V2LeadPop() {
     const o = document.body.style.overflow;
     document.body.style.overflow = "hidden";
     return () => { clearTimeout(t); document.removeEventListener("keydown", key); document.body.style.overflow = o; };
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [open]);
 
   function close() {
