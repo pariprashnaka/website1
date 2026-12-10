@@ -1,4 +1,6 @@
 import V2QuickLead from "@/components/v2/V2QuickLead";
+import V2BrochureCta from "@/components/v2/V2BrochureCta";
+import { BROCHURES } from "@/components/v2/v2-brochures";
 import { PRODUCT_CODE } from "@/components/v2/v2-product-codes";
 import V2Official from "@/components/v2/V2Official";
 import type { Metadata } from "next";
@@ -254,6 +256,8 @@ export default async function V2ProductDetail({
         </div>
       </section>
       </div>
+
+      {BROCHURES[p.slug] && <V2BrochureCta slug={p.slug} name={p.name} />}
 
       <section className="v2-chapter v2-cta-chapter v2-cta-orange">
         <p className="v2-chapter-kicker">Next step</p>

@@ -1,0 +1,127 @@
+<!doctype html><html><head><meta charset="utf-8"><title>SF-LIMS Brochure</title>
+<style>
+@page{size:210mm 297mm;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--o:#e8731a;--peach:#f5c49a;--ink:#14110d;--cream:#f7f2ea;--mute:#6f675c}
+body{font-family:Inter,Helvetica,Arial,sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.pg{width:210mm;height:297mm;position:relative;overflow:hidden;page-break-after:always;padding:16mm 16mm 14mm}
+.pg:last-child{page-break-after:auto}
+.serif{font-family:Lora,Georgia,serif}
+.brand{display:flex;align-items:center;gap:3mm;font-weight:600;font-size:11pt;letter-spacing:-.01em}
+.brand img{height:9mm}.brand b{font-weight:600}.brand span{color:var(--o);font-weight:400}
+/* cover */
+.cover{background:radial-gradient(120% 70% at 85% 0%,#3a1f0c 0%,#120d09 55%,#0a0807 100%);color:#fff}
+.cover .brand{color:#fff}
+.kick{font-size:9pt;letter-spacing:.22em;text-transform:uppercase;color:var(--o);margin-top:30mm}
+.cover h1{font-family:Lora,Georgia,serif;font-weight:400;font-size:62pt;line-height:1;margin-top:5mm}
+.cover h2{font-family:Lora,Georgia,serif;font-weight:400;font-style:italic;font-size:23pt;line-height:1.2;color:var(--peach);margin-top:6mm;max-width:150mm}
+.cover .shot{position:absolute;left:16mm;right:16mm;bottom:24mm;height:112mm;border-radius:5mm 5mm 0 0;overflow:hidden;box-shadow:0 10mm 30mm rgba(232,115,26,.28),0 0 0 .3mm rgba(255,255,255,.2);background:#fff}
+.cover .shot img{width:100%;display:block}
+.cover .foot{position:absolute;left:16mm;right:16mm;bottom:9mm;display:flex;justify-content:space-between;font-size:8.5pt;color:#b9b0a4}
+/* inner */
+.in{background:var(--cream)}
+.top{display:flex;justify-content:space-between;align-items:center;border-bottom:.3mm solid #d9cfc0;padding-bottom:4mm;margin-bottom:9mm}
+.top .brand{font-size:10pt}.top .brand img{height:7mm}.top small{font-size:8pt;color:var(--mute);letter-spacing:.14em;text-transform:uppercase}
+h3{font-family:Lora,Georgia,serif;font-weight:400;font-size:27pt;line-height:1.1;margin-bottom:4mm}
+h3 em{color:var(--o)}
+p{font-size:10.5pt;line-height:1.6;color:#3b352c}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:4mm;margin:8mm 0}
+.stat{background:#fff;border:.3mm solid #e4dacb;border-radius:3mm;padding:5mm 4mm}
+.stat b{display:block;font-family:Lora,Georgia,serif;font-weight:400;font-size:24pt;color:var(--o);line-height:1}
+.stat span{font-size:8.5pt;color:var(--mute);line-height:1.3;display:block;margin-top:2mm}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:6mm}
+.card{background:#fff;border:.3mm solid #e4dacb;border-radius:3mm;padding:6mm}
+.card h4{font-size:8.5pt;letter-spacing:.16em;text-transform:uppercase;color:var(--o);margin-bottom:3mm}
+.card.dark{background:#14110d;border-color:#14110d}.card.dark p{color:#ddd3c6}.card.dark h4{color:var(--peach)}
+.mods{display:flex;flex-wrap:wrap;gap:2mm;margin-top:6mm}
+.mods i{font-style:normal;font-size:8.5pt;padding:1.6mm 3.2mm;border-radius:99mm;background:#fff;border:.3mm solid #e0d5c4}
+.steps{display:grid;gap:7mm;margin-top:7mm}
+.step{display:grid;grid-template-columns:92mm 1fr;gap:7mm;align-items:center;background:#fff;border:.3mm solid #e4dacb;border-radius:3mm;padding:5mm}
+.step .im{height:62mm;overflow:hidden;border-radius:2mm;border:.3mm solid #e4dacb;background:#fff}
+.step .im img{width:100%;height:100%;object-fit:cover;object-position:top left;display:block}
+.step .n{font-size:8.5pt;letter-spacing:.16em;color:var(--o);text-transform:uppercase}
+.step h5{font-family:Lora,Georgia,serif;font-weight:400;font-size:17pt;margin:1.5mm 0 2mm}
+.feat{columns:2;column-gap:8mm;margin-top:5mm}
+.feat li{list-style:none;font-size:10.4pt;line-height:1.5;padding:2.4mm 0 2.4mm 6mm;position:relative;break-inside:avoid;color:#3b352c}
+.feat li:before{content:"";position:absolute;left:0;top:4.6mm;width:2.2mm;height:2.2mm;border-radius:50%;background:var(--o)}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:4mm;margin-top:5mm}
+.plan{background:#fff;border:.3mm solid #e4dacb;border-radius:3mm;padding:5mm}
+.plan.pop{border:.5mm solid var(--o);box-shadow:0 2mm 8mm rgba(232,115,26,.18)}
+.plan h5{font-size:9pt;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.plan b{display:block;font-family:Lora,Georgia,serif;font-weight:400;font-size:21pt;margin:2mm 0 1mm}
+.plan b small{font-size:9pt;color:var(--mute);font-family:Inter,sans-serif}
+.plan p{font-size:8.8pt;line-height:1.45}
+.cta{position:absolute;left:16mm;right:16mm;bottom:14mm;background:linear-gradient(120deg,#e8731a,#c85a0b);color:#fff;border-radius:4mm;padding:8mm 9mm;display:flex;justify-content:space-between;align-items:center;gap:8mm}
+.cta h6{font-family:Lora,Georgia,serif;font-weight:400;font-size:19pt;line-height:1.15}
+.cta div:last-child{font-size:10pt;line-height:1.7;text-align:right}
+.note{font-size:7.8pt;color:var(--mute);margin-top:4mm}
+</style></head><body>
+
+<section class="pg cover">
+  <div class="brand"><img src="../../public/brand/mark.png"><b>SystemFriendly <span>Labs</span></b></div>
+  <div class="kick">Diagnostics &amp; Pathology</div>
+  <h1>SF-LIMS</h1>
+  <h2>Your whole pathology lab, on one connected system.</h2>
+  <div class="shot"><img src="assets/sf-lims-report-top.png"></div>
+  <div class="foot"><span>Cloud-based laboratory information management</span><span>systemfriendly.com</span></div>
+</section>
+
+<section class="pg in">
+  <div class="top"><div class="brand"><img src="../../public/brand/mark.png"><b>SystemFriendly <span>Labs</span></b></div><small>SF-LIMS · Overview</small></div>
+  <h3>One system from <em>registration to report.</em></h3>
+  <p>SF-LIMS is a cloud-based Laboratory Information Management System for pathology labs and diagnostic centres. From patient registration to WhatsApp report delivery, every step is connected, traceable and GST-compliant.</p>
+  <div class="stats">
+    <div class="stat"><b>16</b><span>connected modules</span></div>
+    <div class="stat"><b>348</b><span>parameters in the test catalogue</span></div>
+    <div class="stat"><b>25</b><span>test panels</span></div>
+    <div class="stat"><b>ICMR</b><span>Indian population reference ranges</span></div>
+  </div>
+  <div class="two">
+    <div class="card"><h4>Where labs lose time</h4><p>Billing in one tool, a manual report register, and a paper sample log nobody reconciles. Samples get mislabelled, results are delayed or lost, reagents run out mid-shift, and billing misses tests.</p></div>
+    <div class="card dark"><h4>How SF-LIMS fixes it</h4><p>Every patient gets a unique ID at registration. Test orders flow straight into the lab queue. Collecting a sample deducts reagents automatically. Results are checked against age and gender banded ICMR ranges as they are typed.</p></div>
+  </div>
+  <div class="card" style="margin-top:7mm;padding:4mm"><div style="height:62mm;overflow:hidden;border-radius:2mm;border:.3mm solid #e4dacb"><img src="../../public/screenshots/sf-lims/3.png" style="width:100%;display:block"></div></div>
+  <div class="mods"><i>Registration</i><i>Test ordering</i><i>Sample collection</i><i>Lab queue</i><i>Result entry</i><i>Report generation</i><i>Reagent stock</i><i>GST billing</i><i>Analyzer integration</i><i>WhatsApp delivery</i><i>Multi-branch</i><i>Critical alerts</i></div>
+</section>
+
+<section class="pg in">
+  <div class="top"><div class="brand"><img src="../../public/brand/mark.png"><b>SystemFriendly <span>Labs</span></b></div><small>SF-LIMS · The patient journey</small></div>
+  <h3>Three screens, <em>one smooth day.</em></h3>
+  <p>From the front desk to the pathologist&rsquo;s sign-off, everyone works in the same place.</p>
+  <div class="steps">
+    <div class="step"><div class="im"><img src="../../public/screenshots/sf-lims/1.png"></div><div><div class="n">Step 1</div><h5>Register</h5><p>Patient, tests, sample IDs and payment on one screen. Every tube gets its own sample ID and is marked received.</p></div></div>
+    <div class="step"><div class="im"><img src="../../public/screenshots/sf-lims/3.png"></div><div><div class="n">Step 2</div><h5>Today&rsquo;s work</h5><p>See what needs attention, what is running and what is waiting to print. Reference ranges and abnormal flags appear as values are typed.</p></div></div>
+    <div class="step"><div class="im"><img src="../../public/screenshots/sf-lims/5.png"></div><div><div class="n">Step 3</div><h5>Approve &amp; share</h5><p>View, download, print or share the approved report on WhatsApp, branded for your lab, with QR verification and the pathologist&rsquo;s sign-off.</p></div></div>
+  </div>
+</section>
+
+<section class="pg in">
+  <div class="top"><div class="brand"><img src="../../public/brand/mark.png"><b>SystemFriendly <span>Labs</span></b></div><small>SF-LIMS · What&rsquo;s inside</small></div>
+  <h3>Everything the lab needs, <em>nothing it doesn&rsquo;t.</em></h3>
+  <ul class="feat">
+    <li>Patient registration with unique ID and full history</li>
+    <li>348-parameter test catalogue with ICMR reference ranges</li>
+    <li>Age and gender banded ranges with auto-flagging</li>
+    <li>Lab queue with real-time sample status</li>
+    <li>Analyzer integration over HL7, machine to report</li>
+    <li>No manual transcription of results</li>
+    <li>Reflex rules for automatic follow-up tests</li>
+    <li>Reports with WhatsApp delivery</li>
+    <li>Partial release and a re-run audit trail</li>
+    <li>Reagent and consumable stock (FEFO)</li>
+    <li>GST-compliant billing, payments and receipts</li>
+    <li>Role-based access for pathologist, lab staff, front desk</li>
+    <li>Multi-lab and branch support</li>
+    <li>Critical value alerts with escalation</li>
+    <li>Sample rejection workflow with reasons</li>
+  </ul>
+  <h3 style="margin-top:9mm;font-size:21pt">Priced for the lab <em>you run today.</em></h3>
+  <div class="plans">
+    <div class="plan"><h5>Starter</h5><b>₹650<small> / month</small></b><p>For a lab that is just getting started. Registration, test catalogue, results, WhatsApp reports and GST billing.</p></div>
+    <div class="plan pop"><h5>Growth · most labs</h5><b>₹2,350<small> / month</small></b><p>Every step connected: lab queue, analyzer integration, reagent stock, reflex rules and audit trail.</p></div>
+    <div class="plan"><h5>Enterprise</h5><b>Custom</b><p>For labs with several branches. Multi-branch, custom integrations and dedicated onboarding.</p></div>
+  </div>
+  <p class="note">Prices are per month and may change. Our team sets up your tests and rates and goes live with you.</p>
+  <div class="cta"><div><h6>See SF-LIMS<br>on your own data.</h6></div><div>WhatsApp&nbsp; +91 95088 76846<br>info@systemfriendly.com<br>systemfriendly.com</div></div>
+</section>
+</body></html>
