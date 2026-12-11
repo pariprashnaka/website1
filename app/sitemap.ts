@@ -18,6 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { route: "/cookies",     changeFrequency: "monthly", priority: 0.3 },
     { route: "/partner",     changeFrequency: "monthly", priority: 0.6 },
     { route: "/tools",       changeFrequency: "monthly", priority: 0.7 },
+    { route: "/resources/e-invoice-checklist", changeFrequency: "monthly", priority: 0.6 },
     { route: "/about",       changeFrequency: "monthly", priority: 0.7 },
     { route: "/contact",     changeFrequency: "monthly", priority: 0.7 },
     { route: "/privacy",     changeFrequency: "monthly", priority: 0.3 },
