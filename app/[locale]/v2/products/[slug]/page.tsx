@@ -79,7 +79,7 @@ export default async function V2ProductDetail({
 
   return (
     <main>
-      {PRICING[p.slug] && PRICING[p.slug].plans[0].price !== null && (
+      {PRICING[p.slug]?.confirmed && PRICING[p.slug].plans[0].price !== null && (
         <V2PriceStrip name={p.name} price={PRICING[p.slug].plans[0].price as number} unit={PRICING[p.slug].plans[0].unit ?? "month"} href={v2Href("/contact")} />
       )}
       <section className={`v2-page-hero v2-product-hero${video ? " v2-chapter--video" : ""}`}>
@@ -190,7 +190,7 @@ export default async function V2ProductDetail({
       </section>
       </div>
 
-      {PRICING[p.slug] && (<div className={band()}><V2Pricing slug={p.slug} /></div>)}
+      {PRICING[p.slug]?.confirmed && (<div className={band()}><V2Pricing slug={p.slug} /></div>)}
 
       {cases.length > 0 && (
         <div className={band()}>

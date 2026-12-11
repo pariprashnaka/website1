@@ -1,9 +1,10 @@
 // Edit prices and features here. Prices are in rupees, per month unless a plan sets another unit. Prices other than SF-LIMS are drafts.
 export type Plan = { name: string; price: number | null; unit?: string; blurb: string; popular?: boolean; cta: string; features: string[] };
-export type Pricing = { title: string; sub: string; plans: Plan[]; every: string[]; faq: { q: string; a: string }[] };
+export type Pricing = { confirmed?: boolean; title: string; sub: string; plans: Plan[]; every: string[]; faq: { q: string; a: string }[] };
 
 export const PRICING: Record<string, Pricing> = {
   "sf-lims": {
+    confirmed: true,
     title: "Priced for the lab you run today.",
     sub: "Start small and move up when the lab grows. Our team sits with you, sets up your tests and rates, and goes live with you.",
     plans: [

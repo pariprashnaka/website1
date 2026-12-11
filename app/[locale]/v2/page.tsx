@@ -5,7 +5,7 @@ import V2Feedback from "@/components/v2/V2Feedback";
 import V2ServiceComposer from "@/components/v2/V2ServiceComposer";
 import { services } from "@/lib/content";
 import { v2Href } from "@/components/v2/v2-nav-data";
-import { feedback } from "@/components/v2/v2-feedback";
+import { feedback, SAMPLE } from "@/components/v2/v2-feedback";
 
 export const metadata = {
   title: "SystemFriendly Labs — Operations, Reimagined",
@@ -104,7 +104,7 @@ export default function V2Page() {
       </section>
 
       {/* ── PROOF ────────────────────────────────────────────── */}
-      {feedback.length > 0 && (
+      {!SAMPLE && feedback.length > 0 && (
         <section className="v2-chapter" id="proofChapter">
           <p className="v2-chapter-kicker">In their words</p>
           <V2Feedback />

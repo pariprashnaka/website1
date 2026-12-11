@@ -15,7 +15,7 @@ export default function V2Footer() {
             <img src="/brand/mark.png" alt="" width={56} height={33} />
         <b>SystemFriendly <span>Labs</span></b>
           </Link>
-          <p>Software for the operations that keep industries running. Built in Buxar, Bihar.</p>
+          <p>Software for the operations that keep industries running.</p>
           <div className="v2-footer-contact">
             <a href="mailto:info@systemfriendly.com">info@systemfriendly.com</a>
             {WHATSAPP ? (

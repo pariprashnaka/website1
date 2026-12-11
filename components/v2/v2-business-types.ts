@@ -179,7 +179,7 @@ export const BUSINESS_TYPES: Record<string, BType[]> = {
     {
       slug: "small-manufacturing", label: "Small manufacturing", short: "Raw material to finished goods",
       h1: "Raw material to finished goods, tracked.",
-      sub: "Bills of materials, batches and warehouses in one system, already used by small manufacturers across Bihar and Jharkhand.",
+      sub: "Bills of materials, batches and warehouses in one system, already used by small manufacturers.",
       lead: "Every purchase, production and sale is recorded the moment it happens, so you know what you hold and what it cost.",
       changes: [
         { t: "Materials that follow production", d: "A bill of materials links each product to the raw material it needs." },

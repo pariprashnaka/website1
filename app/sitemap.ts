@@ -1,7 +1,7 @@
 import { TOOLS } from "@/components/v2/v2-tools";
 import type { MetadataRoute } from "next";
 import { getAllPostsMeta } from "@/lib/blog";
-import { caseStudies, products } from "@/lib/content";
+import { caseStudies, products, services } from "@/lib/content";
 import { BUSINESS_TYPES } from "@/components/v2/v2-business-types";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -19,6 +19,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { route: "/partner",     changeFrequency: "monthly", priority: 0.6 },
     { route: "/tools",       changeFrequency: "monthly", priority: 0.7 },
     { route: "/resources/e-invoice-checklist", changeFrequency: "monthly", priority: 0.6 },
+    { route: "/use-cases", changeFrequency: "monthly", priority: 0.7 },
+    { route: "/careers", changeFrequency: "monthly", priority: 0.4 },
     { route: "/about",       changeFrequency: "monthly", priority: 0.7 },
     { route: "/contact",     changeFrequency: "monthly", priority: 0.7 },
     { route: "/privacy",     changeFrequency: "monthly", priority: 0.3 },
@@ -59,5 +61,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const toolEntries = TOOLS.map((t) => ({ url: `${base}/tools/${t.slug}`, lastModified: new Date(), changeFrequency: "monthly" as const, priority: 0.7 }));
 
-  return [...staticEntries, ...toolEntries, ...productEntries, ...typeEntries, ...blogEntries, ...caseStudyEntries];
+  const serviceEntries = services.map((s) => ({ url: `${base}/services/${s.slug}`, lastModified: new Date(), changeFrequency: "monthly" as const, priority: 0.8 }));
+
+  return [...staticEntries, ...serviceEntries, ...toolEntries, ...productEntries, ...typeEntries, ...blogEntries, ...caseStudyEntries];
 }

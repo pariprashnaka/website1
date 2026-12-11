@@ -10,7 +10,7 @@ import V2Beliefs from "@/components/v2/V2Beliefs";
 
 export const metadata: Metadata = {
   title: "About — SystemFriendly Labs",
-  description: "SystemFriendly Labs builds software for real operations, from Buxar, Bihar. Why we exist, what we believe, and how we work with you.",
+  description: "SystemFriendly Labs builds software for real operations. Why we exist, what we believe, and how we work with you.",
   alternates: { canonical: "/about" },
 };
 
@@ -42,7 +42,7 @@ export default function V2About() {
         <div className="v2-contact-inner">
           <p className="v2-chapter-kicker">About</p>
           <h1 className="v2-page-h1">Built for everyone<br /><em>who builds a business.</em></h1>
-          <p className="v2-page-sub">Whatever your trade, whatever your scale, we build dependable software around the way you work. From Buxar, with care.</p>
+          <p className="v2-page-sub">Whatever your trade, whatever your scale, we build dependable software around the way you work. Built with care.</p>
         </div>
       </section>
 
@@ -53,8 +53,8 @@ export default function V2About() {
       <section className="v2-ab-sec v2-ab-where">
         <div className="v2-ab-pin" aria-hidden="true"><i /><i /><i /></div>
         <div>
-          <p className="v2-chapter-kicker">Where we build from</p>
-          <h2 className="v2-chapter-h2 v2-left">Buxar, Bihar.<br /><em>Not Silicon Valley.</em></h2>
+          <p className="v2-chapter-kicker">How we work</p>
+          <h2 className="v2-chapter-h2 v2-left">Close to the work.<br /><em>Not Silicon Valley.</em></h2>
           <p className="v2-ab-p">{foundingNote}</p>
           <p className="v2-ab-p">We live among the shops, labs, clinics and factories we build for. That is why the software is fast on a weak connection, speaks plain language and respects how a real day runs.</p>
         </div>
