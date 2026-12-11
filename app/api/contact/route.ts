@@ -38,36 +38,45 @@ export async function POST(req: Request) {
     return NextResponse.json({ ok: true });
   }
 
-  // Send the real email via EmailJS's REST API. This works from a server route since it's
-  // a plain HTTP call — no browser-only SDK needed here.
+  // Send the real email via EmailJS's REST API (a plain HTTP call, so it works from a server route).
+  const { EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, EMAILJS_PUBLIC_KEY, EMAILJS_PRIVATE_KEY } = process.env;
+  if (!EMAILJS_SERVICE_ID || !EMAILJS_TEMPLATE_ID || !EMAILJS_PUBLIC_KEY || !EMAILJS_PRIVATE_KEY) {
+    console.error("CONTACT_EMAIL_NOT_CONFIGURED: missing EmailJS env vars", {
+      service: !!EMAILJS_SERVICE_ID, template: !!EMAILJS_TEMPLATE_ID, publicKey: !!EMAILJS_PUBLIC_KEY, privateKey: !!EMAILJS_PRIVATE_KEY,
+    });
+    console.log("LEAD (not emailed):", JSON.stringify(parsed.data));
+    return NextResponse.json({ ok: false, error: "Email is not configured." }, { status: 503 });
+  }
   try {
     const emailRes = await fetch("https://api.emailjs.com/api/v1.0/email/send", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
-        service_id: process.env.EMAILJS_SERVICE_ID,
-        template_id: process.env.EMAILJS_TEMPLATE_ID,
-        user_id: process.env.EMAILJS_PUBLIC_KEY,
-        accessToken: process.env.EMAILJS_PRIVATE_KEY,
+        service_id: EMAILJS_SERVICE_ID,
+        template_id: EMAILJS_TEMPLATE_ID,
+        user_id: EMAILJS_PUBLIC_KEY,
+        accessToken: EMAILJS_PRIVATE_KEY,
         template_params: {
           name: parsed.data.name || "Not provided",
           email: parsed.data.email,
           company: parsed.data.company || "Not provided",
           service: parsed.data.service || "Not specified",
+          source: parsed.data.source || "contact-form",
           message: parsed.data.message,
           phone: parsed.data.phone ? `${parsed.data.countryCode || ""} ${parsed.data.phone}` : "Not provided",
         },
       }),
     });
-
     if (!emailRes.ok) {
       const errText = await emailRes.text();
-      console.error("EmailJS send failed:", emailRes.status, errText);
-      console.log("New contact submission (email send failed, logging as fallback):", parsed.data);
+      console.error("CONTACT_EMAIL_FAILED: EmailJS", emailRes.status, errText);
+      console.log("LEAD (not emailed):", JSON.stringify(parsed.data));
+      return NextResponse.json({ ok: false, error: "We could not send your message. Please try WhatsApp instead." }, { status: 502 });
     }
   } catch (err) {
-    console.error("EmailJS request error:", err);
-    console.log("New contact submission (email send errored, logging as fallback):", parsed.data);
+    console.error("CONTACT_EMAIL_ERROR:", err);
+    console.log("LEAD (not emailed):", JSON.stringify(parsed.data));
+    return NextResponse.json({ ok: false, error: "We could not send your message. Please try WhatsApp instead." }, { status: 502 });
   }
 
   return NextResponse.json({ ok: true });
