@@ -1710,3 +1710,4 @@ html:has(.v2-root), body:has(.v2-root) { overflow-x: clip; }
   .v2-hero .v2-headline em,.v2-hero .v2-labs{color:#fff0dc}
   .v2-hero .v2-headline{font-size:clamp(40px,11vw,64px)}
 }
+.v2-hero .v2-eyebrow{font-size:clamp(16px,2.1vw,28px);font-weight:600;letter-spacing:.2em;margin-bottom:30px;color:#3a2210}
