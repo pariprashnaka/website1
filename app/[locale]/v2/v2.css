@@ -714,7 +714,7 @@
 
 /* hero video sits over the canvas; stays invisible until the file loads */
 .v2-hero-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1; }
-.v2-hero-video { filter: invert(1) sepia(.35) saturate(1.4) brightness(.55); opacity: .5; }
+.v2-hero-video { filter: none; opacity: 1; }
 .v2-labs { color: var(--v2-orange); }
 
 /* rotating feedback cards */
@@ -1688,3 +1688,25 @@ html:has(.v2-root), body:has(.v2-root) { overflow-x: clip; }
 @media(max-width:760px){.v2-br-in{grid-template-columns:1fr}.v2-br-cover{width:min(70%,280px)}}
 @media(prefers-reduced-motion:reduce){.v2-br-cover,.v2-br-cover:hover{transition:none}}
 @media(max-width:700px){.v2-hero-video{object-position:10% 50%}}
+
+/* hero: video in its own colours, text on the right so the globe stays clear */
+.v2-hero-bg canvas{display:none}
+.v2-hero-scrim{background:linear-gradient(180deg,rgba(30,14,4,.42) 0,rgba(30,14,4,0) 20%)}
+.v2-hero{justify-content:flex-end}
+.v2-hero-content{margin:0 clamp(24px,5vw,90px) 0 0;width:min(56vw,860px);max-width:none}
+.v2-hero .v2-eyebrow{color:#6b4528}
+.v2-hero .v2-labs{color:#c25a0c}
+.v2-hero .v2-headline{color:#2a1608!important}
+.v2-hero .v2-headline em{color:#b3470a}
+.v2-hero .v2-sub{color:#4a3320;font-weight:400}
+.v2-hero .v2-cta-link{color:#2a1608;border-color:rgba(42,22,8,.45)}
+.v2-hero .v2-scroll-cue{background:linear-gradient(#2a1608,transparent)}
+@media(max-width:860px){
+  .v2-hero{justify-content:center;align-items:flex-end;background:linear-gradient(180deg,#d3ab77 0,#d3ab77 28%,#b26422 46%,#b26422 100%)}
+  .v2-hero-bg{height:56.25vw;min-height:0;bottom:auto;inset:64px 0 auto 0}
+  .v2-hero-video{object-fit:cover;object-position:50% 50%;-webkit-mask-image:linear-gradient(#000 80%,transparent);mask-image:linear-gradient(#000 80%,transparent)}
+  .v2-hero-content{margin:0;width:100%;max-width:none;padding:0 24px 80px}
+  .v2-hero .v2-sub{color:#2a1608}
+  .v2-hero .v2-headline em,.v2-hero .v2-labs{color:#fff0dc}
+  .v2-hero .v2-headline{font-size:clamp(40px,11vw,64px)}
+}
