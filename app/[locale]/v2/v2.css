@@ -1687,3 +1687,4 @@ html:has(.v2-root), body:has(.v2-root) { overflow-x: clip; }
 .v2-br-link{color:var(--v2-peach);text-decoration:underline;text-underline-offset:3px}
 @media(max-width:760px){.v2-br-in{grid-template-columns:1fr}.v2-br-cover{width:min(70%,280px)}}
 @media(prefers-reduced-motion:reduce){.v2-br-cover,.v2-br-cover:hover{transition:none}}
+@media(max-width:700px){.v2-hero-video{object-position:10% 50%}}

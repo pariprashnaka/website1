@@ -31,7 +31,7 @@ export default function V2Page() {
       <section className="v2-hero">
         <div className="v2-hero-bg">
           <V2HeroCanvas />
-          <video className="v2-hero-video" src="/videos/hero-trial.mp4" poster="/videos/hero-trial-poster.jpg" autoPlay muted loop playsInline preload="auto" aria-hidden="true" />
+          <video className="v2-hero-video" src="/videos/sf-hero.mp4" poster="/videos/sf-hero-poster.jpg" autoPlay muted loop playsInline preload="auto" aria-hidden="true" />
         </div>
         <div className="v2-hero-scrim" />
         <div className="v2-hero-content">
