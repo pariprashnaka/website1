@@ -2,15 +2,25 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
+    id: "/",
     name: "SystemFriendly Labs",
     short_name: "SystemFriendly",
-    description: "Custom software engineering — SaaS, ERP, AI, mobile, web, and more.",
+    description: "Operations, reimagined. One platform for the industries that keep the world running.",
     start_url: "/",
+    scope: "/",
     display: "standalone",
-    background_color: "#ffffff",
-    theme_color: "#2563EB",
+    orientation: "portrait",
+    background_color: "#1a0e06",
+    theme_color: "#1a0e06",
+    categories: ["business", "productivity"],
     icons: [
-      { src: "/icon.svg", sizes: "any", type: "image/svg+xml" },
+      { src: "/icons/icon-192.png", sizes: "192x192", type: "image/png", purpose: "any" },
+      { src: "/icons/icon-512.png", sizes: "512x512", type: "image/png", purpose: "any" },
+      { src: "/icons/maskable-512.png", sizes: "512x512", type: "image/png", purpose: "maskable" },
+    ],
+    shortcuts: [
+      { name: "Book a demo", url: "/contact", icons: [{ src: "/icons/icon-192.png", sizes: "192x192" }] },
+      { name: "Products", url: "/products", icons: [{ src: "/icons/icon-192.png", sizes: "192x192" }] },
     ],
   };
 }

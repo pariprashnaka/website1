@@ -3,6 +3,7 @@
  * (main) route group now). Loads Instrument Serif (display) + Inter
  * (body) for the Apple-style redesign.
  */
+import V2PWA from "@/components/v2/V2PWA";
 import { Instrument_Serif } from "next/font/google";
 import V2Nav from "@/components/v2/V2Nav";
 import V2Footer from "@/components/v2/V2Footer";
@@ -42,6 +43,7 @@ export default function V2Layout({ children }: { children: React.ReactNode }) {
       <V2Concierge />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: ORG_LD }} />
       <V2LeadPop />
+      <V2PWA />
       <V2CookieBanner />
     </div>
   );
