@@ -7,8 +7,8 @@ import { services } from "@/lib/content";
 import { v2Href } from "@/components/v2/v2-nav-data";
 import { feedback, SAMPLE } from "@/components/v2/v2-feedback";
 
+export const metadata = {
   title: { absolute: "SystemFriendly Labs — Operations, Reimagined" },
-  title: "SystemFriendly Labs — Operations, Reimagined",
   description:
     "We engineer the operating layer for the industries that keep the world running — manufacturing, pharma, healthcare, and whatever comes next.",
 };
