@@ -57,7 +57,8 @@ export default function V2ProductReel({ name, slides }: { name: string; slides: 
             <img
               key={s.n}
               src={s.src ?? undefined}
-              alt={`${name}: ${s.title}`}
+              alt={`${name} ${s.title} screen: ${s.caption}`}
+              title={`${name} — ${s.title}`}
               loading={k < 2 ? "eager" : "lazy"}
               className={`v2-rs-page${s.tall ? " pan" : ""}${s.wide ? " wide" : ""}${k === i ? " on" : k === prev ? " out" : ""}`}
               style={s.tall && k === i && run ? { animationDuration: `${Math.max(dur - 1400, 2500)}ms` } : undefined}

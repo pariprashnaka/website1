@@ -128,6 +128,29 @@ export default async function V2ProductDetail({
       )}
       </div>
 
+      {screens.some((x) => x.src) && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "SoftwareApplication",
+              name: p.name,
+              applicationCategory: "BusinessApplication",
+              operatingSystem: "Web",
+              screenshot: screens.filter((x) => x.src).map((x) => ({
+                "@type": "ImageObject",
+                name: `${p.name} ${x.title} screen`,
+                caption: `${p.name}: ${x.title}`,
+                description: x.caption,
+                contentUrl: `https://systemfriendly.com${x.src}`,
+                encodingFormat: "image/png",
+              })),
+            }),
+          }}
+        />
+      )}
+
       {screens.length > 0 && (
         <div className={band()}>
         <section className="v2-shots" aria-label={`${p.name} screens`}>
@@ -150,7 +173,7 @@ export default async function V2ProductDetail({
                     <div className="v2-shot-bar"><i /><i /><i /><span>{p.name}</span></div>
                     {x.src ? (
                       // eslint-disable-next-line @next/next/no-img-element
-                      <img src={x.src} alt={`${p.name}: ${x.title}`} loading="lazy" />
+                      <img src={x.src} alt={`${p.name} ${x.title} screen: ${x.caption}`} title={`${p.name} — ${x.title}`} loading="lazy" />
                     ) : (
                       <div className="v2-shot-ph" aria-hidden="true"><b /><b /><b /><b /><b /><b /></div>
                     )}
