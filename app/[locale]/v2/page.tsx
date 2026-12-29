@@ -44,12 +44,17 @@ export default function V2Page() {
             We engineer the software underneath the industries that keep the
             world running — one platform, built to take on whatever comes next.
           </p>
-          <a href="#invChapter" className="v2-cta-link">
-            Explore the platform
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6">
-              <path d="M5 12h14M13 6l6 6-6 6" />
-            </svg>
-          </a>
+          <div className="v2-hero-ctas">
+            <a href={v2Href("/contact")} className="v2-hero-btn">
+              Book a demo
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </a>
+            <a href="#invChapter" className="v2-hero-btn v2-hero-btn--ghost">
+              Explore the platform
+            </a>
+          </div>
         </div>
         <div className="v2-scroll-cue" />
       </section>
