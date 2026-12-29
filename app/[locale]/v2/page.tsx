@@ -44,6 +44,9 @@ export default function V2Page() {
             We engineer the software underneath the industries that keep the
             world running — one platform, built to take on whatever comes next.
           </p>
+          <p className="v2-hero-belief">
+            When complexity is necessary, it should exist within the engineering &mdash; not within the experience of the people relying on it every day.
+          </p>
           <div className="v2-hero-ctas">
             <a href={v2Href("/contact")} className="v2-hero-btn">
               Book a demo

@@ -1727,3 +1727,6 @@ html:has(.v2-root), body:has(.v2-root) { overflow-x: clip; }
 .v2-product-hero .v2-page-sub{color:#fff;font-weight:500;text-shadow:0 1px 3px rgba(0,0,0,.7),0 2px 26px rgba(0,0,0,.7)}
 .v2-product-hero .v2-page-h1{text-shadow:0 2px 30px rgba(0,0,0,.7)}
 .v2-product-hero .v2-chapter-kicker{color:#ffa24a;font-weight:600;text-shadow:0 1px 3px rgba(0,0,0,.8),0 2px 18px rgba(0,0,0,.8)}
+.v2-hero-belief{font-family:var(--font-display),Georgia,serif;font-style:italic;font-size:clamp(17px,1.5vw,22px);line-height:1.45;color:#5a3a1e;max-width:34em;margin:22px auto 0;padding-top:20px;border-top:1px solid rgba(42,22,8,.25)}
+@media(max-width:860px){.v2-hero-belief{font-size:16px;margin-top:16px;padding-top:14px;color:#2a1608;border-color:rgba(42,22,8,.35)}}
+@media(max-width:860px){.v2-hero{min-height:100svh;height:auto;background:linear-gradient(180deg,#d3ab77 0,#d3ab77 56.25vw,#b26422 calc(56.25vw + 64px),#b26422 100%)}.v2-hero-content{padding-top:calc(56.25vw + 96px);padding-bottom:70px}}
