@@ -1720,3 +1720,10 @@ html:has(.v2-root), body:has(.v2-root) { overflow-x: clip; }
 .v2-hero-btn--ghost:hover{background:#2a1608;color:#fff0dc}
 @media(max-width:860px){.v2-hero-btn{padding:13px 24px;font-size:15px}.v2-hero .v2-hero-btn--ghost{color:#2a1608}}
 @media(max-width:860px){.v2-hero .v2-scroll-cue{display:none}.v2-hero-content{padding-bottom:96px}}
+.v2-product-hero .v2-chapter-scrim{background:radial-gradient(ellipse 55% 45% at 50% 50%,rgba(0,0,0,.38),transparent 100%),linear-gradient(rgba(0,0,0,.3),rgba(0,0,0,.08) 40%,rgba(0,0,0,.12) 65%,rgba(0,0,0,.6))}
+.v2-product-hero .v2-chapter-video{filter:saturate(1.1) contrast(1.05)}
+.v2-product-hero .v2-page-h1,.v2-product-hero .v2-page-sub,.v2-product-hero .v2-chapter-kicker{text-shadow:0 2px 24px rgba(0,0,0,.55)}
+.v2-product-hero .v2-chapter-scrim{background:radial-gradient(ellipse 60% 52% at 50% 52%,rgba(0,0,0,.55),transparent 100%),linear-gradient(rgba(0,0,0,.34),rgba(0,0,0,.1) 40%,rgba(0,0,0,.14) 65%,rgba(0,0,0,.6))}
+.v2-product-hero .v2-page-sub{color:#fff;font-weight:500;text-shadow:0 1px 3px rgba(0,0,0,.7),0 2px 26px rgba(0,0,0,.7)}
+.v2-product-hero .v2-page-h1{text-shadow:0 2px 30px rgba(0,0,0,.7)}
+.v2-product-hero .v2-chapter-kicker{color:#ffa24a;font-weight:600;text-shadow:0 1px 3px rgba(0,0,0,.8),0 2px 18px rgba(0,0,0,.8)}
