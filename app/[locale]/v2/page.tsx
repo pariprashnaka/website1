@@ -7,7 +7,7 @@ import { services } from "@/lib/content";
 import { v2Href } from "@/components/v2/v2-nav-data";
 import { feedback, SAMPLE } from "@/components/v2/v2-feedback";
 
-export const metadata = {
+  title: { absolute: "SystemFriendly Labs — Operations, Reimagined" },
   title: "SystemFriendly Labs — Operations, Reimagined",
   description:
     "We engineer the operating layer for the industries that keep the world running — manufacturing, pharma, healthcare, and whatever comes next.",
@@ -117,7 +117,7 @@ export default function V2Page() {
         <h2 className="v2-chapter-h2">
           Ready to see what<br /><em>purpose-built</em> feels like?
         </h2>
-        <a href="/contact" className="v2-cta-link">
+        <a href={v2Href("/contact")} className="v2-cta-link">
           Book a 30-minute demo
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6">
             <path d="M5 12h14M13 6l6 6-6 6" />
