@@ -14,7 +14,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   const { slug } = await params;
   const s = services.find((x) => x.slug === slug);
   if (!s) return {};
-  return { title: `${s.title} — SystemFriendly Labs`, description: s.short, alternates: { canonical: `/services/${s.slug}` } };
+  return { title: `${s.title}`, description: s.short, alternates: { canonical: `/services/${s.slug}` } };
 }
 
 export default async function V2Service({ params }: P) {

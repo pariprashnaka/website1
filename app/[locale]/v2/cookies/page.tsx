@@ -3,7 +3,7 @@ import V2Legal from "@/components/v2/V2Legal";
 import { COOKIES } from "@/components/v2/v2-legal-cookies";
 
 export const metadata: Metadata = {
-  title: `${COOKIES.title} — SystemFriendly Labs`,
+  title: `${COOKIES.title}`,
   description: COOKIES.desc,
   alternates: { canonical: "/cookies" },
 };

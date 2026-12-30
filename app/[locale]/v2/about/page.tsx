@@ -9,7 +9,7 @@ import V2Strike from "@/components/v2/V2Strike";
 import V2Beliefs from "@/components/v2/V2Beliefs";
 
 export const metadata: Metadata = {
-  title: "About — SystemFriendly Labs",
+  title: "About",
   description: "SystemFriendly Labs builds software for real operations. Why we exist, what we believe, and how we work with you.",
   alternates: { canonical: "/about" },
 };

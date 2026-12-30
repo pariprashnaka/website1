@@ -12,7 +12,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const c = caseStudies.find((x) => x.slug === slug);
   if (!c) return {};
-  return { title: `${c.title} — SystemFriendly Labs`, description: c.summary, alternates: { canonical: `/case-studies/${c.slug}` } };
+  return { title: `${c.title}`, description: c.summary, alternates: { canonical: `/case-studies/${c.slug}` } };
 }
 
 export default async function V2CaseStudy({ params }: { params: Promise<{ slug: string }> }) {

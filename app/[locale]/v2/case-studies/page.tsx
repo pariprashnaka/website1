@@ -5,7 +5,7 @@ import { caseStudies } from "@/lib/content";
 import { v2Href } from "@/components/v2/v2-nav-data";
 
 export const metadata: Metadata = {
-  title: "Case Studies — SystemFriendly Labs",
+  title: "Case Studies",
   description: "How real businesses replaced paper trails and guesswork with connected systems built by SystemFriendly Labs.",
   alternates: { canonical: "/case-studies" },
 };

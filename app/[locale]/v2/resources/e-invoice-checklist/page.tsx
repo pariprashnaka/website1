@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import V2ChecklistGate from "@/components/v2/V2ChecklistGate";
 
 export const metadata: Metadata = {
-  title: "GST E-Invoice 30-Day Readiness Checklist — SystemFriendly Labs",
+  title: "GST E-Invoice 30-Day Readiness Checklist",
   description: "A free 8-step checklist for businesses with turnover of ₹10 crore or more to stay inside the 30-day e-invoice reporting limit.",
   alternates: { canonical: "/resources/e-invoice-checklist" },
 };

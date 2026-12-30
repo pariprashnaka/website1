@@ -7,7 +7,7 @@ import { USE_CASES, slugOf } from "@/components/v2/v2-use-cases";
 import V2UseCaseLibrary from "@/components/v2/V2UseCaseLibrary";
 
 export const metadata: Metadata = {
-  title: "Use Cases — The Problem Library | SystemFriendly Labs",
+  title: "Use Cases — The Problem Library",
   description:
     "SystemFriendly Labs' problem library: real operational headaches in inventory and GST billing, pathology labs, cafés, HR and payroll, and agriculture, and how each is solved in production.",
   alternates: { canonical: "/use-cases" },

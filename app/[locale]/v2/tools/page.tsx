@@ -4,7 +4,7 @@ import { v2Href } from "@/components/v2/v2-nav-data";
 import { TOOLS } from "@/components/v2/v2-tools";
 
 export const metadata: Metadata = {
-  title: "Free Business Calculators — SystemFriendly Labs",
+  title: "Free Business Calculators",
   description: "Free GST, reorder point and PF & ESI calculators for Indian businesses.",
   alternates: { canonical: "/tools" },
 };

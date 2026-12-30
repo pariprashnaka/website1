@@ -3,7 +3,7 @@ import V2Legal from "@/components/v2/V2Legal";
 import { PRIVACY } from "@/components/v2/v2-legal-privacy";
 
 export const metadata: Metadata = {
-  title: `${PRIVACY.title} — SystemFriendly Labs`,
+  title: `${PRIVACY.title}`,
   description: PRIVACY.desc,
   alternates: { canonical: "/privacy" },
 };

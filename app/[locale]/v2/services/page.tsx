@@ -6,7 +6,7 @@ import { v2Href } from "@/components/v2/v2-nav-data";
 import V2ServiceStack from "@/components/v2/V2ServiceStack";
 
 export const metadata: Metadata = {
-  title: "Services — SystemFriendly Labs",
+  title: "Services",
   description: "Cloud, data, SaaS, ERP, CRM, automation, AI, web and mobile: every layer of the software your business runs on, built from the ground up by senior engineers.",
   alternates: { canonical: "/services" },
 };

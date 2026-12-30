@@ -4,7 +4,7 @@ import V2BlogBook from "@/components/v2/V2BlogBook";
 import { getAllPostsMeta } from "@/lib/blog";
 
 export const metadata: Metadata = {
-  title: "Blog — SystemFriendly Labs",
+  title: "Blog",
   description:
     "Practical writing on AI, automation, ERP and building software that fits how a business actually runs.",
   alternates: { canonical: "/blog" },

@@ -7,7 +7,7 @@ import { v2Href } from "@/components/v2/v2-nav-data";
 import { productVideo } from "@/components/v2/v2-product-media";
 
 export const metadata: Metadata = {
-  title: "Products — SystemFriendly Labs",
+  title: "Products",
   description:
     "Inventory, laboratory, café, HR and agriculture platforms built on one architecture and shaped around how each industry actually works.",
   alternates: { canonical: "/products" },

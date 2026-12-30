@@ -4,7 +4,7 @@ import V2LazyVideo from "@/components/v2/V2LazyVideo";
 import V2Reveal from "@/components/v2/V2Reveal";
 
 export const metadata: Metadata = {
-  title: "Contact — SystemFriendly Labs",
+  title: "Contact",
   description: "Tell SystemFriendly Labs about your operation. We reply within two business days with real next steps.",
   alternates: { canonical: "/contact" },
 };

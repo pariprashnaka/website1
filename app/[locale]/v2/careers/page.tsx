@@ -3,7 +3,7 @@ import { Link } from "@/i18n/navigation";
 import { v2Href } from "@/components/v2/v2-nav-data";
 
 export const metadata: Metadata = {
-  title: "Careers — SystemFriendly Labs",
+  title: "Careers",
   description: "Work with a small team building software for real operations.",
   alternates: { canonical: "/careers" },
 };
