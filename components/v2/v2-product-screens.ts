@@ -2,6 +2,10 @@
 // n = 1..4. A slot with no file shows a neutral placeholder frame.
 export type Screen = { n: number; title: string; caption: string; tall?: boolean; wide?: boolean };
 
+// Descriptive file name (SEO-friendly): <product-slug>-<screen-title>, e.g. sf-lims-register-patient
+export const shotBase = (slug: string, title: string) =>
+  `${slug}-${title.toLowerCase().replace(/['’]/g, "").replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}`;
+
 export const PRODUCT_SCREENS: Record<string, Screen[]> = {
   "sf-inventory-system": [
     { n: 1, title: "Dashboard", caption: "Revenue, profit, stock value and what needs attention, in one live view." },

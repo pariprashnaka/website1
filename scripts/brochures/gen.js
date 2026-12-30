@@ -7,13 +7,14 @@ const load = (f) => {
   const js = ts.transpileModule(fs.readFileSync(path.join(root, f), "utf8"), { compilerOptions: { module: 1, target: 99 } }).outputText;
   const m = { exports: {} }; new Function("module", "exports", "require", js)(m, m.exports, require); return m.exports;
 };
+const base = (slug, t) => `${slug}-${t.toLowerCase().replace(/['’]/g, "").replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}`;
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;");
 (async () => {
   const slug = process.argv[2];
   const p = load("lib/content.ts").products.find((x) => x.slug === slug);
   if (!p) throw new Error("unknown product " + slug);
   const screens = (load("components/v2/v2-product-screens.ts").PRODUCT_SCREENS[slug] || [])
-    .map((s) => { const e = ["png", "webp", "jpg"].find((x) => fs.existsSync(path.join(root, `public/screenshots/${slug}/${s.n}.${x}`))); return e && { ...s, src: path.join(root, `public/screenshots/${slug}/${s.n}.${e}`) }; })
+    .map((s) => { const e = ["png", "webp", "jpg"].find((x) => fs.existsSync(path.join(root, `public/screenshots/${slug}/${base(slug,s.title)}.${x}`))); return e && { ...s, src: path.join(root, `public/screenshots/${slug}/${base(slug,s.title)}.${e}`) }; })
     .filter(Boolean);
   const css = fs.readFileSync(path.join(__dirname, "sf-lims.html"), "utf8").match(/<style>([\s\S]*?)<\/style>/)[1];
   const mark = path.join(root, "public/brand/mark.png");

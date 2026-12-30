@@ -7,12 +7,13 @@ import { Link } from "@/i18n/navigation";
 import { products } from "@/lib/content";
 import { v2Href } from "@/components/v2/v2-nav-data";
 import V2ProductReel from "@/components/v2/V2ProductReel";
-import { PRODUCT_SCREENS } from "@/components/v2/v2-product-screens";
+import { PRODUCT_SCREENS, shotBase } from "@/components/v2/v2-product-screens";
 import { BUSINESS_TYPES } from "@/components/v2/v2-business-types";
 
-function shotSrc(slug: string, n: number): string | null {
+function shotSrc(slug: string, title: string): string | null {
+  const base = shotBase(slug, title);
   for (const ext of ["png", "webp", "jpg"]) {
-    if (fs.existsSync(path.join(process.cwd(), "public", "screenshots", slug, `${n}.${ext}`))) return `/screenshots/${slug}/${n}.${ext}`;
+    if (fs.existsSync(path.join(process.cwd(), "public", "screenshots", slug, `${base}.${ext}`))) return `/screenshots/${slug}/${base}.${ext}`;
   }
   return null;
 }
@@ -54,7 +55,7 @@ export default async function V2BusinessType({ params }: P) {
   const all = BUSINESS_TYPES[slug];
   const t = all?.find((x) => x.slug === type);
   if (!p || !t) notFound();
-  const screens = (PRODUCT_SCREENS[slug] ?? []).map((x) => ({ ...x, src: shotSrc(slug, x.n) }));
+  const screens = (PRODUCT_SCREENS[slug] ?? []).map((x) => ({ ...x, src: shotSrc(slug, x.title) }));
   const others = all.filter((x) => x.slug !== type);
   const acc = ACC[type] ?? ACC["retail-shop"];
   return (

@@ -13,7 +13,7 @@ import V2LazyVideo from "@/components/v2/V2LazyVideo";
 import V2ProductReel from "@/components/v2/V2ProductReel";
 import V2PriceStrip from "@/components/v2/V2PriceStrip";
 import V2Pricing from "@/components/v2/V2Pricing";
-import { PRODUCT_SCREENS } from "@/components/v2/v2-product-screens";
+import { PRODUCT_SCREENS, shotBase } from "@/components/v2/v2-product-screens";
 import { PRICING } from "@/components/v2/v2-pricing";
 import { BUSINESS_TYPES } from "@/components/v2/v2-business-types";
 import { USE_CASES } from "@/components/v2/v2-use-cases";
@@ -28,9 +28,10 @@ const STEPS = [
   { t: "Go live & stay supported", d: "Launch with us beside you, and keep support after launch." },
 ];
 
-function shotSrc(slug: string, n: number): string | null {
+function shotSrc(slug: string, title: string): string | null {
+  const base = shotBase(slug, title);
   for (const ext of ["png", "webp", "jpg"]) {
-    if (fs.existsSync(path.join(process.cwd(), "public", "screenshots", slug, `${n}.${ext}`))) return `/screenshots/${slug}/${n}.${ext}`;
+    if (fs.existsSync(path.join(process.cwd(), "public", "screenshots", slug, `${base}.${ext}`))) return `/screenshots/${slug}/${base}.${ext}`;
   }
   return null;
 }
@@ -70,7 +71,7 @@ export default async function V2ProductDetail({
   const p = products.find((x) => x.slug === slug);
   if (!p) notFound();
   const video = productVideo(p.slug);
-  const screens = (PRODUCT_SCREENS[p.slug] ?? []).map((x) => ({ ...x, src: shotSrc(p.slug, x.n) }));
+  const screens = (PRODUCT_SCREENS[p.slug] ?? []).map((x) => ({ ...x, src: shotSrc(p.slug, x.title) }));
   const cases = USE_CASES.filter((u) => u.productSlug === p.slug).slice(0, 6);
   const audiences = Array.from(new Set(USE_CASES.filter((u) => u.productSlug === p.slug).map((u) => WHO[u.who]).filter(Boolean)));
   let bi = 0;
