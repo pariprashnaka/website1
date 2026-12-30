@@ -345,7 +345,7 @@ export const products: Product[] = [
   {
     slug: 'sf-lims',
     tag: 'Diagnostics & Pathology',
-    name: 'SF-LIMS',
+    name: 'SF-Lab Information Management System',
     pitch: 'A cloud-based Laboratory Information Management System for pathology labs and diagnostic centres. From patient registration to WhatsApp report delivery — every step connected, traceable, and GST-compliant.',
     overview: 'SF-LIMS covers the complete patient journey across 16 connected modules — registration, test ordering, sample collection, lab queue, result entry, report generation, reagent stock, and billing. Built for independent pathology labs and diagnostic chains that need accuracy, full traceability, and zero lost results.',
     problem: 'Most pathology labs run across disconnected systems — a billing software, a manual report register, and a paper sample log that nobody reconciles. Samples get mislabelled. Results get delayed or lost. Reagents run out mid-shift. Billing misses tests that were actually run. And when a patient disputes a result, there is no audit trail to go back to.',
@@ -375,7 +375,7 @@ export const products: Product[] = [
   {
     slug: "sfhms",
     tag: "Hospitals & Clinics",
-    name: "SF-HMS",
+    name: "SF-Hospital Management System",
     pitch: "A cloud hospital and clinic management system. From WhatsApp appointment booking to consultation, prescription, lab, pharmacy and billing, doctors and staff work in one simple screen instead of juggling three systems.",
     overview: "SF-HMS brings the whole patient journey into one platform: online booking, registration, OPD queue, prescriptions, lab orders, pharmacy, billing and follow-ups. Each hospital or clinic is configured for its own speciality, modules, slot rules and fee schedule, but runs on the same proven system, so a new clinic can start without a custom build.",
     problem: "Most clinics and small hospitals run on paper registers, a billing tool, a separate pharmacy counter and phone calls for appointments. Patients wait without knowing their turn, prescriptions are handwritten, reports are chased by phone, and nobody has a clear daily picture of visits, collections and stock.",

@@ -16,8 +16,8 @@ export const NAV: NavItem[] = [
     href: "/products",
     children: [
       { label: "SF-Inventory System", href: "/products/sf-inventory-system", desc: "Stock, GST billing, suppliers" },
-      { label: "SF-LIMS", href: "/products/sf-lims", desc: "Pathology labs, sample to report" },
-      { label: "SF-HMS", href: "/products/sfhms", desc: "Hospitals, booking to billing" },
+      { label: "SF-Lab Information Management System", href: "/products/sf-lims", desc: "Pathology labs, sample to report" },
+      { label: "SF-Hospital Management System", href: "/products/sfhms", desc: "Hospitals, booking to billing" },
       { label: "SF-Café Platform", href: "/products/smart-cafe-platform", desc: "Direct ordering and operations" },
       { label: "SF-HRMS Platform", href: "/products/smart-hrms-platform", desc: "Attendance, leave, payroll" },
       { label: "SF-Agriculture Platform", href: "/products/smart-agriculture-platform", desc: "Soil, weather, satellite data" },
@@ -54,8 +54,8 @@ export const FOOTER_COLUMNS: { title: string; links: NavLeaf[] }[] = [
     links: [
       { label: "Platform", href: "/products" },
       { label: "SF-Inventory System", href: "/products/sf-inventory-system" },
-      { label: "SF-LIMS", href: "/products/sf-lims" },
-      { label: "SF-HMS", href: "/products/sfhms" },
+      { label: "SF-Lab Information Management System", href: "/products/sf-lims" },
+      { label: "SF-Hospital Management System", href: "/products/sfhms" },
       { label: "SF-Café Platform", href: "/products/smart-cafe-platform" },
       { label: "SF-HRMS Platform", href: "/products/smart-hrms-platform" },
       { label: "SF-Agriculture Platform", href: "/products/smart-agriculture-platform" },
