@@ -14,4 +14,34 @@ export const BROCHURES: Record<string, Brochure> = {
       "Plans and pricing",
     ],
   },
+  "sfhms": {
+    file: "/brochures/sfhms-brochure.pdf",
+    cover: "/brochures/sfhms-cover.webp",
+    pages: 3,
+    inside: [
+      "What SF-HMS does, from booking to billing",
+      "The everyday problem and how it is solved",
+      "Every feature included",
+    ],
+  },
+  "sf-inventory-system": {
+    file: "/brochures/sf-inventory-system-brochure.pdf",
+    cover: "/brochures/sf-inventory-system-cover.webp",
+    pages: 3,
+    inside: [
+      "How SF-Inventory System runs stock, sales and GST",
+      "The everyday problem and how it is solved",
+      "The screens, one by one",
+    ],
+  },
+  "smart-cafe-platform": {
+    file: "/brochures/smart-cafe-platform-brochure.pdf",
+    cover: "/brochures/smart-cafe-platform-cover.webp",
+    pages: 3,
+    inside: [
+      "How SF-Café Platform runs a café",
+      "The everyday problem and how it is solved",
+      "The guest and staff screens",
+    ],
+  },
 };
