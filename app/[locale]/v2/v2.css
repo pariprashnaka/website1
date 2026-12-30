@@ -1803,3 +1803,26 @@ html:has(.v2-root), body:has(.v2-root) { overflow-x: clip; }
 @media(prefers-reduced-motion:reduce){.v2-still{animation:none}}
 .v2-still + .v2-chapter-scrim{background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.5))}
 .v2-still + .v2-chapter-scrim{background:radial-gradient(ellipse 60% 50% at 50% 50%,rgba(0,0,0,.35),transparent),linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.58))}.v2-still ~ * p{text-shadow:0 1px 14px rgba(0,0,0,.6)}
+
+/* contact redesign */
+.v2-contact-hero{min-height:40svh;padding:8rem max(16px,5vw) 2.6rem}
+.v2-contact-grid{max-width:1240px;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:2.2rem;padding-top:2.4rem;padding-bottom:4rem}
+.v2-contact-grid .v2-cf-card{box-shadow:0 30px 80px -30px rgba(0,0,0,.45)}
+.v2-contact-side{gap:1rem;top:6rem}
+.v2-ct-live{display:flex;align-items:center;gap:.6rem;margin:0 0 .4rem;font-size:.85rem;color:var(--v2-md)}
+.v2-ct-live i{width:9px;height:9px;border-radius:50%;background:#3fe0c5;box-shadow:0 0 0 0 rgba(63,224,197,.6);animation:v2ctp 2s infinite}
+@keyframes v2ctp{70%{box-shadow:0 0 0 10px rgba(63,224,197,0)}100%{box-shadow:0 0 0 0 rgba(63,224,197,0)}}
+.v2-contact-card{text-decoration:none;gap:.25rem;padding:1.2rem 1.4rem;transition:transform .25s,border-color .25s,box-shadow .25s}
+.v2-contact-card:hover{transform:translateY(-3px);border-color:var(--v2-orange);box-shadow:0 14px 40px -18px rgba(232,115,26,.5)}
+.v2-contact-card b{font-family:var(--font-display);font-weight:400;font-size:1.35rem;color:var(--v2-hi);overflow-wrap:anywhere}
+.v2-contact-card small{color:var(--v2-md);font-size:.85rem}
+.v2-contact-social{margin-top:.6rem}
+.v2-ct-steps{max-width:1240px;margin:0 auto;padding:0 max(16px,5vw) 7rem}
+.v2-ct-steps h2{font-family:var(--font-display);font-weight:400;font-size:clamp(1.8rem,3.4vw,2.6rem);margin:0 0 1.6rem}
+.v2-ct-steps ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem}
+.v2-ct-steps li{border:1px solid var(--v2-line);border-radius:20px;padding:1.6rem;background:rgb(var(--v2-fg-rgb) / .02)}
+.v2-ct-steps b{font-family:var(--font-display);font-weight:400;font-size:2.4rem;color:var(--v2-orange);line-height:1}
+.v2-ct-steps h3{font-size:1.1rem;margin:.9rem 0 .35rem}
+.v2-ct-steps p{margin:0;color:var(--v2-md);line-height:1.55;font-size:.95rem}
+@media(max-width:860px){.v2-contact-hero{min-height:32svh;padding-top:7rem}.v2-contact-grid{grid-template-columns:1fr;padding-top:1.6rem}.v2-ct-steps ol{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.v2-ct-live i{animation:none}}
