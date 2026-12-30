@@ -105,7 +105,7 @@ export default function V2Page() {
           Compose your system.<br /><em>See how it fits.</em>
         </h2>
         <p className="v2-lead">
-          Four industries run on one platform. Pick the layers your business needs and see how they connect, and what we would build first.
+          Every industry runs on one platform. Pick the layers your business needs and see how they connect, and what we would build first.
         </p>
 
         <V2ServiceComposer items={COMPOSER_ITEMS} ctaHref={v2Href("/contact")} />

@@ -1752,3 +1752,4 @@ html:has(.v2-root), body:has(.v2-root) { overflow-x: clip; }
   .v2-hero .v2-hero-btn--ghost{color:#fff}
   .v2-hero-video{object-position:0% 50%}
 }
+.v2-product-hero::before{content:"";position:absolute;left:0;right:0;top:0;height:150px;z-index:1;background:linear-gradient(rgba(0,0,0,.6),transparent);pointer-events:none}
