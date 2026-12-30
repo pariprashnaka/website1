@@ -1805,7 +1805,7 @@ html:has(.v2-root), body:has(.v2-root) { overflow-x: clip; }
 .v2-still + .v2-chapter-scrim{background:radial-gradient(ellipse 60% 50% at 50% 50%,rgba(0,0,0,.35),transparent),linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.58))}.v2-still ~ * p{text-shadow:0 1px 14px rgba(0,0,0,.6)}
 
 /* contact redesign */
-.v2-contact-hero{min-height:40svh;padding:8rem max(16px,5vw) 2.6rem}
+.v2-root:has(.v2-contact-grid) .v2-contact-hero{min-height:40svh;padding:8rem max(16px,5vw) 2.6rem}
 .v2-contact-grid{max-width:1240px;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:2.2rem;padding-top:2.4rem;padding-bottom:4rem}
 .v2-contact-grid .v2-cf-card{box-shadow:0 30px 80px -30px rgba(0,0,0,.45)}
 .v2-contact-side{gap:1rem;top:6rem}
@@ -1824,7 +1824,7 @@ html:has(.v2-root), body:has(.v2-root) { overflow-x: clip; }
 .v2-ct-steps b{font-family:var(--font-display);font-weight:400;font-size:2.4rem;color:var(--v2-orange);line-height:1}
 .v2-ct-steps h3{font-size:1.1rem;margin:.9rem 0 .35rem}
 .v2-ct-steps p{margin:0;color:var(--v2-md);line-height:1.55;font-size:.95rem}
-@media(max-width:860px){.v2-contact-hero{min-height:32svh;padding-top:7rem}.v2-contact-grid{grid-template-columns:1fr;padding-top:1.6rem}.v2-ct-steps ol{grid-template-columns:1fr}}
+@media(max-width:860px){.v2-root:has(.v2-contact-grid) .v2-contact-hero{min-height:32svh;padding-top:7rem}.v2-contact-grid{grid-template-columns:1fr;padding-top:1.6rem}.v2-ct-steps ol{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.v2-ct-live i{animation:none}}
 
 /* blog charts: sit on the cream page, not a dark panel */
@@ -1864,3 +1864,5 @@ html:has(.v2-root), body:has(.v2-root) { overflow-x: clip; }
 .v2-bs-prog i{display:block;height:100%;background:var(--v2-orange);transition:width .35s ease}
 .v2-bs-hint{margin:.7rem 0 0;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--v2-md)}
 @media(max-width:860px){.v2-bs-stage .v2-bel-list{display:none}.v2-bs-stage .v2-bel-panel{min-height:46svh}}
+
+.v2-contact-hero.v2-ab-full{min-height:100vh;min-height:100svh;align-items:center}

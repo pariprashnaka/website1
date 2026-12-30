@@ -36,7 +36,7 @@ export default function V2About() {
   return (
     <main>
       <V2Reveal />
-      <section className="v2-contact-hero">
+      <section className="v2-contact-hero v2-ab-full">
         <V2LazyVideo className="v2-chapter-video v2-svc-vid v2-pl-vid" src="/videos/about-hero.mp4" />
         <div className="v2-chapter-scrim" />
         <div className="v2-contact-inner">
