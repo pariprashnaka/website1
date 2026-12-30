@@ -1866,3 +1866,4 @@ html:has(.v2-root), body:has(.v2-root) { overflow-x: clip; }
 @media(max-width:860px){.v2-bs-stage .v2-bel-list{display:none}.v2-bs-stage .v2-bel-panel{min-height:46svh}}
 
 .v2-contact-hero.v2-ab-full{min-height:100vh;min-height:100svh;align-items:center}
+.v2-root[data-theme="light"] .v2-bel-num{-webkit-text-stroke:1.5px rgba(207,98,15,.55)}
