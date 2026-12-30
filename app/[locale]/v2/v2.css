@@ -1826,3 +1826,6 @@ html:has(.v2-root), body:has(.v2-root) { overflow-x: clip; }
 .v2-ct-steps p{margin:0;color:var(--v2-md);line-height:1.55;font-size:.95rem}
 @media(max-width:860px){.v2-contact-hero{min-height:32svh;padding-top:7rem}.v2-contact-grid{grid-template-columns:1fr;padding-top:1.6rem}.v2-ct-steps ol{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.v2-ct-live i{animation:none}}
+
+/* blog charts: sit on the cream page, not a dark panel */
+.v2-root .bk-charts{background:transparent;color:#2b241c;color-scheme:light;padding:0}
