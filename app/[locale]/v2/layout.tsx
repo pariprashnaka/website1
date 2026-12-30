@@ -36,7 +36,12 @@ const ORG_LD = JSON.stringify({
 
 export default function V2Layout({ children }: { children: React.ReactNode }) {
   return (
-    <div className={`${instrumentSerif.variable} v2-root`}>
+    <div className={`${instrumentSerif.variable} v2-root`} data-theme="light" suppressHydrationWarning>
+      <script
+        dangerouslySetInnerHTML={{
+          __html: `try{var t=localStorage.getItem("sfl-theme");if(t==="dark")document.currentScript.parentElement.setAttribute("data-theme","dark")}catch(e){}`,
+        }}
+      />
       <V2Nav />
       {children}
       <V2Footer />

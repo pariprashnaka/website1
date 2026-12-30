@@ -1,4 +1,5 @@
 "use client";
+import V2ThemeToggle from "./V2ThemeToggle";
 import { useEffect, useRef, useState } from "react";
 import { Link, usePathname } from "@/i18n/navigation";
 import { PRODUCT_CODE } from "./v2-product-codes";
@@ -82,6 +83,7 @@ export default function V2Nav() {
       </nav>
 
       <div className="v2-nav-right">
+        <V2ThemeToggle />
         <Link href={v2Href(NAV_CTA.href)} className="v2-nav-cta">{NAV_CTA.label}</Link>
         <button
           className="v2-burger"
