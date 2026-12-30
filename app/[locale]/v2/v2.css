@@ -1765,7 +1765,7 @@ html:has(.v2-root), body:has(.v2-root) { overflow-x: clip; }
   --color-border:rgba(20,17,13,.14);--color-border-strong:rgba(20,17,13,.28);
 }
 /* surfaces that sit on photos / video / always-dark panels keep the dark palette */
-.v2-root[data-theme="light"] :is(.v2-hero,.v2-product-hero,.v2-chapter--video,.v2-lp-card,.v2-dropdown,.v2-contact-hero,.v2-cf-card,.v2-cl-gate,.v2-br,.v2-cc-panel,.v2-ck,.v2-cookie){
+.v2-root[data-theme="light"] :is(.v2-hero,.v2-product-hero,.v2-chapter--video,.v2-lp-card,.v2-strip,.v2-dropdown,.v2-contact-hero,.v2-cf-card,.v2-cl-gate,.v2-br,.v2-cc-panel,.v2-ck,.v2-cookie){
   --v2-bg:#000;--v2-bg2:#0a0a0c;--v2-card:#0f0f12;--v2-orange:#e8731a;--v2-peach:#f5c49a;--v2-cyan:#3fe0c5;
   --v2-hi:#f5f4f2;--v2-md:#86868b;--v2-lo:#3a3a3d;--v2-line:rgba(255,255,255,.1);
   --v2-fg-rgb:255 255 255;--v2-strong:#fff;--v2-t1:#d6d6da;--v2-t2:#c9c9ce;--v2-t3:#b4b4b9;--v2-t4:#9a9aa2;color:var(--v2-t1);
