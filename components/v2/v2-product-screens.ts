@@ -24,11 +24,10 @@ export const PRODUCT_SCREENS: Record<string, Screen[]> = {
     { n: 6, title: "Patient report", caption: "A clean, branded report with QR verification and the pathologist's sign-off." },
   ],
   "sf-hms": [
-    { n: 1, title: "Today's work", caption: "Front desk, billing, doctor and ward work, each with what needs attention now." },
-    { n: 2, title: "Patients", caption: "Find any patient, register a walk-in, upload reports and see full history." },
-    { n: 3, title: "Appointments", caption: "Book by real doctor slots, run today's queue and track services to do." },
-    { n: 4, title: "Admissions & wards", caption: "Nursing station, inpatients, bed board and alerts for vitals, medicines and discharges." },
-    { n: 5, title: "Administration", caption: "Team, roles and permissions, departments, audit logs and settings in one place." },
+    { n: 1, title: "Inpatients", caption: "Who is admitted, in which bed and under which doctor, with live ward occupancy and today's tasks." },
+    { n: 2, title: "Nursing station", caption: "Every patient's latest vitals, abnormal values flagged, next medicine and handover notes." },
+    { n: 3, title: "Billing dashboard", caption: "Billed, collected and owed at a glance, with dues by age and charges by kind of item." },
+    { n: 4, title: "Administration", caption: "Team, roles and permissions, departments, audit logs and settings in one place." },
   ],
   "sf-cafe": [
     { n: 1, title: "Customer · Menu", caption: "Guests browse the menu and add items from their own phone." },
