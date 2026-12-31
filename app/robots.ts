@@ -12,6 +12,6 @@ export default function robots(): MetadataRoute.Robots {
       { userAgent: "*", allow: "/", disallow: ["/api/"] },
       ...AI_BOTS.map((userAgent) => ({ userAgent, allow: "/", disallow: ["/api/"] })),
     ],
-    sitemap: "https://systemfriendly.com/sitemap.xml",
+    sitemap: "https://www.systemfriendly.com/sitemap.xml",
   };
 }

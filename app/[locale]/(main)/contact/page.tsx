@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Contact — SystemFriendly Labs",
     description: "Send a brief and get real next steps within two business days — no discovery call required.",
-    url: "https://systemfriendly.com/contact",
+    url: "https://www.systemfriendly.com/contact",
     siteName: "SystemFriendly Labs",
     type: "website",
   },

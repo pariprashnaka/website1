@@ -3,7 +3,7 @@ COMPANY: SystemFriendly Labs (OPC) Private Limited
 Location: Buxar, Bihar, India
 Website: systemfriendly.com
 Contact email: info@systemfriendly.com
-Live URL: https://systemfriendly.com
+Live URL: https://www.systemfriendly.com
 
 ABOUT:
 SystemFriendly Labs is a software company based in Buxar, Bihar, India. We build software products and custom systems for businesses — from small local shops to growing enterprises. We are honest about what we build: no fake testimonials, no inflated claims. We have two core SaaS products in active use — SF-Inventory System and SF-LIMS — plus four additional products across food & beverage, HR, agriculture, and drone services.

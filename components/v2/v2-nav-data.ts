@@ -1,9 +1,9 @@
 /**
  * Single source of truth for the v2 site structure (nav + footer).
  * V2_BASE is "/v2" while the redesign lives beside the old site.
- * When v2 replaces the old site at the root, set it to "".
+ * On systemfriendly.com (NEXT_PUBLIC_V2_ON_COM=1) v2 lives at the root, so it is "".
  */
-export const V2_BASE = "/v2";
+export const V2_BASE = process.env.NEXT_PUBLIC_V2_ON_COM === "1" ? "" : "/v2";
 
 export const v2Href = (path: string) => `${V2_BASE}${path}` || "/";
 

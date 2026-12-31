@@ -33,7 +33,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
     title: `${p.name} for ${t.label}`,
     description: `${t.h1} ${t.sub}`,
     alternates: { canonical: `/products/${slug}/${type}` },
-    openGraph: { title: `${p.name} for ${t.label} | SystemFriendly Labs`, description: t.sub, url: `https://systemfriendly.com/products/${slug}/${type}`, siteName: "SystemFriendly Labs", type: "website" },
+    openGraph: { title: `${p.name} for ${t.label} | SystemFriendly Labs`, description: t.sub, url: `https://www.systemfriendly.com/products/${slug}/${type}`, siteName: "SystemFriendly Labs", type: "website" },
   };
 }
 

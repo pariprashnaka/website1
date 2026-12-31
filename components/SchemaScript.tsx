@@ -1,6 +1,6 @@
 import { homeFaqs, contactFaqs } from "@/lib/content";
 
-const BASE = "https://systemfriendly.com";
+const BASE = "https://www.systemfriendly.com";
 
 export function FaqSchema({ faqs }: { faqs: { q: string; a: string }[] }) {
   const schema = {
@@ -35,18 +35,18 @@ export function ArticleSchema({ title, description, url, datePublished, author }
     "@type": "Article",
     headline: title,
     description,
-    url: `https://systemfriendly.com${url}`,
+    url: `https://www.systemfriendly.com${url}`,
     datePublished,
     dateModified: datePublished,
     author: {
       "@type": "Organization",
       name: author || "SystemFriendly Labs",
-      url: "https://systemfriendly.com",
+      url: "https://www.systemfriendly.com",
     },
     publisher: {
       "@type": "Organization",
       name: "SystemFriendly Labs",
-      url: "https://systemfriendly.com",
+      url: "https://www.systemfriendly.com",
     },
   };
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />;
@@ -83,7 +83,7 @@ export function ProductSchema({ name, description, url, features, category, os }
       "@type": "Organization",
       name: "SystemFriendly Labs",
       url: BASE,
-      sameAs: ["https://systemfriendly.com"],
+      sameAs: ["https://www.systemfriendly.com"],
     },
     publisher: {
       "@type": "Organization",

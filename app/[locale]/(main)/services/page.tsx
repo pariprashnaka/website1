@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Services — SystemFriendly Labs",
     description: "Nine software engineering disciplines — SaaS, ERP, AI, mobile, web, CRM, automation, cloud, and data — delivered by one senior team.",
-    url: "https://systemfriendly.com/services",
+    url: "https://www.systemfriendly.com/services",
     siteName: "SystemFriendly Labs",
     type: "website",
   },

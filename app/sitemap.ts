@@ -5,7 +5,7 @@ import { caseStudies, products, services } from "@/lib/content";
 import { BUSINESS_TYPES } from "@/components/v2/v2-business-types";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base = "https://systemfriendly.com";
+  const base = "https://www.systemfriendly.com";
 
   const staticRoutes: { route: string; changeFrequency: "daily" | "weekly" | "monthly"; priority: number }[] = [
     { route: "",              changeFrequency: "daily",   priority: 1.0 },
@@ -23,8 +23,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { route: "/careers", changeFrequency: "monthly", priority: 0.4 },
     { route: "/about",       changeFrequency: "monthly", priority: 0.7 },
     { route: "/contact",     changeFrequency: "monthly", priority: 0.7 },
-    { route: "/privacy",     changeFrequency: "monthly", priority: 0.3 },
-    { route: "/terms",       changeFrequency: "monthly", priority: 0.3 },
   ];
 
   const staticEntries = staticRoutes.map(({ route, changeFrequency, priority }) => ({

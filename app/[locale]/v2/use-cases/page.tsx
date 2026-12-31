@@ -30,7 +30,7 @@ export default function V2UseCasesPage() {
     "@type": "CollectionPage",
     name: "Use Cases — The Problem Library",
     description: "Operational problems SystemFriendly Labs solves for Indian businesses, with the product and case study behind each.",
-    publisher: { "@type": "Organization", name: "SystemFriendly Labs", url: "https://systemfriendly.com" },
+    publisher: { "@type": "Organization", name: "SystemFriendly Labs", url: "https://www.systemfriendly.com" },
     mainEntity: {
       "@type": "ItemList",
       numberOfItems: books.length,

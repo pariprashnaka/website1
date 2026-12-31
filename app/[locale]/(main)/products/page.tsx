@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Products — SystemFriendly Labs",
     description: "SF-Inventory System, SF-LIMS, SF-Café Platform, SF-HRMS Platform — software products built and maintained by SystemFriendly Labs.",
-    url: "https://systemfriendly.com/products",
+    url: "https://www.systemfriendly.com/products",
     siteName: "SystemFriendly Labs",
     type: "website",
   },

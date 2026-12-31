@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Case Studies — SystemFriendly Labs",
     description: "Real engagements, real problems solved — every case study is a genuine project, not an illustrative scenario.",
-    url: "https://systemfriendly.com/case-studies",
+    url: "https://www.systemfriendly.com/case-studies",
     siteName: "SystemFriendly Labs",
     type: "website",
   },

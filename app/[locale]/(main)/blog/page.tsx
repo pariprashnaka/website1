@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Blog — SystemFriendly Labs",
     description: "Real experience from building SaaS, ERP, and AI systems — written so anyone can understand it.",
-    url: "https://systemfriendly.com/blog",
+    url: "https://www.systemfriendly.com/blog",
     siteName: "SystemFriendly Labs",
     type: "website",
   },

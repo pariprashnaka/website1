@@ -5,9 +5,9 @@ import { routing } from "./i18n/routing";
 const intl = createMiddleware(routing);
 const IN_HOST = /(^|\.)systemfriendly\.in(:\d+)?$/;
 const COM_HOST = /(^|\.)systemfriendly\.com(:\d+)?$/;
-// Migration switch: set V2_ON_COM=1 on Vercel to serve the v2 site on systemfriendly.com.
+// Migration switch: set NEXT_PUBLIC_V2_ON_COM=1 on Vercel (Production) and redeploy to serve the v2 site on systemfriendly.com.
 // Unset it to roll back to the old site without touching code.
-const V2_ON_COM = process.env.V2_ON_COM === "1";
+const V2_ON_COM = process.env.NEXT_PUBLIC_V2_ON_COM === "1" || process.env.V2_ON_COM === "1";
 
 export default function proxy(req: NextRequest) {
   const host = (req.headers.get("host") ?? "").toLowerCase();

@@ -2,7 +2,7 @@ import { products } from "@/lib/content";
 import { getAllPostsMeta } from "@/lib/blog";
 
 export const dynamic = "force-static";
-const BASE = "https://systemfriendly.com";
+const BASE = "https://www.systemfriendly.com";
 
 export function GET() {
   const lines = [

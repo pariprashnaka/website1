@@ -31,7 +31,7 @@ export async function generateMetadata({
     openGraph: {
       title: `${p.name} | SystemFriendly Labs`,
       description: p.pitch,
-      url: `https://systemfriendly.com/products/${p.slug}`,
+      url: `https://www.systemfriendly.com/products/${p.slug}`,
       siteName: "SystemFriendly Labs",
       type: "website",
     },

@@ -55,7 +55,7 @@ export async function generateMetadata({
     openGraph: {
       title: `${p.name} | SystemFriendly Labs`,
       description: p.pitch,
-      url: `https://systemfriendly.com/products/${p.slug}`,
+      url: `https://www.systemfriendly.com/products/${p.slug}`,
       siteName: "SystemFriendly Labs",
       type: "website",
     },
@@ -144,7 +144,7 @@ export default async function V2ProductDetail({
                 name: `${p.name} ${x.title} screen`,
                 caption: `${p.name}: ${x.title}`,
                 description: x.caption,
-                contentUrl: `https://systemfriendly.com${x.src}`,
+                contentUrl: `https://www.systemfriendly.com${x.src}`,
                 encodingFormat: "image/png",
               })),
             }),

@@ -14,7 +14,7 @@ const inter = Inter({ variable: "--font-inter", subsets: ["latin"], weight: ["30
 const jetbrainsMono = JetBrains_Mono({ variable: "--font-jetbrains-mono", subsets: ["latin"], weight: ["400", "500"] });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://systemfriendly.com"),
+  metadataBase: new URL("https://www.systemfriendly.com"),
   title: { default: "SystemFriendly Labs — Enterprise Software Engineering", template: "%s — SystemFriendly Labs" },
   description: "SystemFriendly Labs builds custom software — SaaS, ERP, AI, mobile, web, CRM, automation, cloud, and data engineering — for businesses that need software built around how they actually work.",
   openGraph: {

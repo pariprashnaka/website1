@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       title: `${c.title} — SystemFriendly Labs`,
       description: c.summary,
       type: "article",
-      url: `https://systemfriendly.com/case-studies/${c.slug}`,
+      url: `https://www.systemfriendly.com/case-studies/${c.slug}`,
       siteName: "SystemFriendly Labs",
     },
     twitter: {
