@@ -12,9 +12,16 @@ const V2_ON_COM = process.env.NEXT_PUBLIC_V2_ON_COM === "1" || process.env.V2_ON
 export default function proxy(req: NextRequest) {
   const host = (req.headers.get("host") ?? "").toLowerCase();
   const isIn = IN_HOST.test(host);
+  // Once the switch is on, the two addresses swap: .com serves v2, and .in serves the old site (kept out of search engines)
+  // until the dedicated .in site is built. Until then (switch off), .in serves v2 and .com serves the old site.
+  if (isIn && V2_ON_COM) {
+    const res = intl(req) as NextResponse;
+    res.headers.set("X-Robots-Tag", "noindex, nofollow");
+    return res;
+  }
   if (!isIn && !(V2_ON_COM && COM_HOST.test(host))) return intl(req);
 
-  // v2 is served at the root of systemfriendly.in (kept out of search engines) and, once V2_ON_COM=1, systemfriendly.com.
+  // v2 is served at the root of systemfriendly.in (kept out of search engines) until the switch is on, then at systemfriendly.com.
   let res: NextResponse;
   const path = req.nextUrl.pathname;
   if (path === "/" || !(path === "/v2" || path.startsWith("/v2/") || path === "/en" || path.startsWith("/en/"))) {
