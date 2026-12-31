@@ -23,7 +23,7 @@ Read more about all services: [Our Services](/services)
 
 PRODUCTS (6 total):
 
-SF INVENTORY SYSTEM — [View product](/products/sf-inventory-system)
+SF INVENTORY SYSTEM — [View product](/products/sf-inventory)
 Who it is for: Retail shops, trading businesses, distributors, and small manufacturers.
 What it does: SF-Inventory System is a cloud-based inventory and billing platform. Every sale is invoiced instantly with automatic GST computation — CGST, SGST, and IGST handled correctly without manual calculation. Stock is deducted in real time. Purchase orders go to suppliers and update what you owe when goods arrive. A live dashboard shows revenue, gross profit, inventory value, outstanding receivables, and low-stock alerts — all updated continuously, accessible from a phone or a desktop.
 Key capabilities:
@@ -63,16 +63,16 @@ Key capabilities:
 - Multi-lab and branch support — run multiple locations from one system
 Pricing: Subscription-based. Depends on number of users, branches, and test volume. Book a demo and we will give you exact pricing for your situation. [Book a demo](/contact)
 
-SMART CAFÉ PLATFORM — [View product](/products/smart-cafe-platform)
+SMART CAFÉ PLATFORM — [View product](/products/sf-cafe)
 Deployed at 7 café locations. Complete café management — digital ordering, billing, inventory, and real-time owner visibility across multiple locations. No dependency on third-party food aggregators.
 
-SMART HRMS PLATFORM — [View product](/products/smart-hrms-platform)
+SMART HRMS PLATFORM — [View product](/products/sf-hrms)
 Complete HR management — attendance, payroll, leave, employee records, and statutory compliance in one system.
 
-SMART AGRICULTURE PLATFORM — [View product](/products/smart-agriculture-platform)
+SMART AGRICULTURE PLATFORM — [View product](/products/sf-agriculture)
 Government pilot. Crop monitoring, advisory, and market linkage for agricultural businesses and programmes.
 
-DRONE-AS-A-SERVICE FOR TEA ESTATES — [View product](/products/drone-tea-estate)
+DRONE-AS-A-SERVICE FOR TEA ESTATES — [View product](/products/sf-drone)
 Government pilot. Drone spraying and aerial monitoring service for tea estate management.
 
 Read more about all products: [Our Products](/products)

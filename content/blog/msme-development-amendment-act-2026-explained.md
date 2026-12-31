@@ -48,7 +48,7 @@ Interim relief does not apply merely because an invoice is overdue. As a worked 
 2. **If you sell to larger buyers:** keep proof of delivery and acceptance dates. Disputes now run on fixed clocks, and those dates start them.
 3. **If you are unsure which rules apply:** confirm the commencement notification and your category with a chartered accountant.
 
-When purchase orders, goods received and supplier bills sit in one system, every payable carries its own due date. We sit with businesses and set this up together so the deadlines are visible before they matter. See the [SF-Inventory System](/products/sf-inventory-system).
+When purchase orders, goods received and supplier bills sit in one system, every payable carries its own due date. We sit with businesses and set this up together so the deadlines are visible before they matter. See the [SF-Inventory System](/products/sf-inventory).
 
 ## Frequently asked questions
 

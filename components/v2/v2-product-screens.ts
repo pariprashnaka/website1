@@ -7,7 +7,7 @@ export const shotBase = (slug: string, title: string) =>
   `${slug}-${title.toLowerCase().replace(/['’]/g, "").replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}`;
 
 export const PRODUCT_SCREENS: Record<string, Screen[]> = {
-  "sf-inventory-system": [
+  "sf-inventory": [
     { n: 1, title: "Dashboard", caption: "Revenue, profit, stock value and what needs attention, in one live view." },
     { n: 2, title: "Record a sale", caption: "Add items to the cart, pick a warehouse and complete the sale in one go." , tall: true, wide: true },
     { n: 3, title: "Stock levels", caption: "Quantities by warehouse, low-stock and expiry alerts, and orders waiting for stock." },
@@ -23,13 +23,13 @@ export const PRODUCT_SCREENS: Record<string, Screen[]> = {
     { n: 5, title: "Approve & share", caption: "View, download, print or share the approved report on WhatsApp.", tall: true },
     { n: 6, title: "Patient report", caption: "A clean, branded report with QR verification and the pathologist's sign-off." },
   ],
-  "sfhms": [
+  "sf-hms": [
     { n: 1, title: "Appointments", caption: "Slots, walk-ins and the waitlist for the day, in one view." },
     { n: 2, title: "OPD queue", caption: "Who is waiting, who is next, who has arrived." },
     { n: 3, title: "Prescription", caption: "Medicine autocomplete with dose defaults, ready to print." },
     { n: 4, title: "Billing", caption: "Consultation and pharmacy bills, raised separately." },
   ],
-  "smart-cafe-platform": [
+  "sf-cafe": [
     { n: 1, title: "Customer · Menu", caption: "Guests browse the menu and add items from their own phone." },
     { n: 2, title: "Customer · Your order", caption: "A clear total, and a choice of paying by UPI or at the counter." },
     { n: 3, title: "Customer · Order status", caption: "Guests see when their order is received, being prepared and ready." },
@@ -37,19 +37,19 @@ export const PRODUCT_SCREENS: Record<string, Screen[]> = {
     { n: 5, title: "Owner · Stock", caption: "What is in the kitchen, and what is running low." },
     { n: 6, title: "Owner · Sales", caption: "Sales by hour and the items guests order most." },
   ],
-  "smart-hrms-platform": [
+  "sf-hrms": [
     { n: 1, title: "Workforce overview", caption: "Headcount, attendance and leave for today, by department." },
     { n: 2, title: "Payroll run", caption: "Salaries and statutory deductions, worked out for you." },
     { n: 3, title: "Attendance", caption: "Biometric check-ins feeding straight into payroll." },
     { n: 4, title: "Employee portal", caption: "Payslips, leave balance and requests, self-service." },
   ],
-  "smart-agriculture-platform": [
+  "sf-agriculture": [
     { n: 1, title: "Farm overview", caption: "Every field, its crop and its soil moisture on one screen." },
     { n: 2, title: "Soil health", caption: "Live soil readings, with a suggested action when something drifts." },
     { n: 3, title: "Crop health map", caption: "A satellite view of plant vigour across all your fields." },
     { n: 4, title: "Alerts & advice", caption: "What needs attention today, and what to do about it." },
   ],
-  "drone-tea-estate": [
+  "sf-drone": [
     { n: 1, title: "Missions", caption: "Every survey and spray flight on your estate, in one list." },
     { n: 2, title: "Plantation health map", caption: "An aerial survey showing which sections need attention." },
     { n: 3, title: "Spray mission", caption: "Area covered, liquid used and a saved log for every flight." },

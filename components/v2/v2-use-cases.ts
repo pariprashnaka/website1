@@ -28,7 +28,7 @@ export const USE_CASES: UseCase[] = [
     who: "shop",
     problem: "We don't know what's in stock until someone counts it.",
     change: "Every sale deducts stock the moment it happens, across every warehouse and branch, with low-stock alerts before shelves run out.",
-    productSlug: "sf-inventory-system",
+    productSlug: "sf-inventory",
     blogSlug: "inventory-management-warehouse-blind-spots",
     blogLabel: "Where warehouse blind spots hide",
     caseStudySlug: "plastic-container-manufacturer",
@@ -39,7 +39,7 @@ export const USE_CASES: UseCase[] = [
     who: "shop",
     problem: "GST filing is a month-end scramble through registers and spreadsheets.",
     change: "Invoices compute CGST, SGST and IGST automatically, and purchases update payables as goods are received, so the numbers are ready when you need them.",
-    productSlug: "sf-inventory-system",
+    productSlug: "sf-inventory",
     matters: "Since 22 September 2025 most goods moved to 5% or 18%, with 0% and 40% for a few, so every rate in your item master deserves a check.",
     blogSlug: "gst-2-0-new-rates-item-master-audit",
     blogLabel: "GST 2.0: how to audit your item master",
@@ -50,7 +50,7 @@ export const USE_CASES: UseCase[] = [
     who: "shop",
     problem: "Batches expire and nobody notices until it's too late.",
     change: "Batch and serial tracking with expiry management and stock ageing shows what to sell, move or write off first.",
-    productSlug: "sf-inventory-system",
+    productSlug: "sf-inventory",
     blogSlug: "batch-expiry-tracking-pharma-fmcg",
     blogLabel: "Batch and expiry tracking, explained",
   },
@@ -60,7 +60,7 @@ export const USE_CASES: UseCase[] = [
     who: "shop",
     problem: "We track what we owe suppliers in a notebook, and due dates slip past.",
     change: "Purchase orders go to suppliers, goods received update payables, and payments are recorded against each supplier, so you can see who is owed what.",
-    productSlug: "sf-inventory-system",
+    productSlug: "sf-inventory",
     matters: "Since 1 April 2024, payments to micro and small suppliers must meet 15 or 45-day limits, or the tax deduction is deferred until you pay.",
     blogSlug: "msme-45-day-payment-rule-supplier-payments",
     blogLabel: "The MSME 45-day payment rule explained",
@@ -71,7 +71,7 @@ export const USE_CASES: UseCase[] = [
     who: "shop",
     problem: "We bought too much of the wrong things, and it just sits on the shelf.",
     change: "Inventory health shows low-stock alerts, stock ageing and turnover, so you can see which items sit unsold for months and which sell out first.",
-    productSlug: "sf-inventory-system",
+    productSlug: "sf-inventory",
   },
   {
     short: "Everyone sees everything",
@@ -79,7 +79,7 @@ export const USE_CASES: UseCase[] = [
     who: "shop",
     problem: "Anyone with the billing password can see our profit and change things.",
     change: "Role-based access (Owner, Manager, Staff) means each person sees only what their job needs, and a full audit trail records every stock movement, sale, purchase and payment.",
-    productSlug: "sf-inventory-system",
+    productSlug: "sf-inventory",
     matters: "Under India's data protection rules, failing to keep reasonable security safeguards can cost up to ₹250 crore.",
     blogSlug: "dpdp-rules-2025-small-business-compliance-checklist",
     blogLabel: "DPDP Rules: a compliance checklist for small businesses",
@@ -90,7 +90,7 @@ export const USE_CASES: UseCase[] = [
     who: "shop",
     problem: "Customer returns and supplier returns are adjusted by hand, and the books never match.",
     change: "Credit notes and purchase returns are recorded as proper documents in the same system as your sales and purchases, instead of being fixed by hand in a register.",
-    productSlug: "sf-inventory-system",
+    productSlug: "sf-inventory",
   },
   {
     short: "Orders lost in chat",
@@ -98,7 +98,7 @@ export const USE_CASES: UseCase[] = [
     who: "shop",
     problem: "Quotations and orders live in WhatsApp chats, and dispatches get missed.",
     change: "Quotations turn into sales orders with dispatch tracking, so every customer commitment is recorded and you can see what has gone out and what is pending.",
-    productSlug: "sf-inventory-system",
+    productSlug: "sf-inventory",
   },
   {
     short: "Profit by guesswork",
@@ -106,7 +106,7 @@ export const USE_CASES: UseCase[] = [
     who: "shop",
     problem: "We know our sales, but not our actual profit.",
     change: "A live dashboard shows revenue, gross profit, inventory value and outstanding receivables, with profit and loss by day, week and month.",
-    productSlug: "sf-inventory-system",
+    productSlug: "sf-inventory",
   },
   {
     short: "When the net drops",
@@ -114,7 +114,7 @@ export const USE_CASES: UseCase[] = [
     who: "shop",
     problem: "The internet goes down and billing stops with it.",
     change: "Mobile-first fast-tap sales recording, with offline support for core operations, keeps the counter moving.",
-    productSlug: "sf-inventory-system",
+    productSlug: "sf-inventory",
   },
   {
     short: "Lost samples",
@@ -198,7 +198,7 @@ export const USE_CASES: UseCase[] = [
     who: "cafe",
     problem: "We pay a commission to food apps on every order.",
     change: "Customers order directly from your café for dine-in, takeaway or delivery, and you keep the customer relationship and the margin.",
-    productSlug: "smart-cafe-platform",
+    productSlug: "sf-cafe",
     matters: "Restaurants report paying roughly 18% to 26% in commission, plus platform fees and GST.",
     blogSlug: "zomato-swiggy-commission-cafe-direct-ordering",
     blogLabel: "What a café really pays the delivery apps",
@@ -209,7 +209,7 @@ export const USE_CASES: UseCase[] = [
     who: "cafe",
     problem: "As an owner, I can't see what's happening across my outlets.",
     change: "One dashboard shows live orders, sales and operations across every location, so problems surface the same day.",
-    productSlug: "smart-cafe-platform",
+    productSlug: "sf-cafe",
     caseStudySlug: "seven-cafe-chain",
   },
   {
@@ -218,7 +218,7 @@ export const USE_CASES: UseCase[] = [
     who: "cafe",
     problem: "Customers queue at the counter, and some walk away.",
     change: "Customers order directly in the app or on the web for dine-in, takeaway, curbside or delivery, which replaced counter queues in the seven-café chain we serve.",
-    productSlug: "smart-cafe-platform",
+    productSlug: "sf-cafe",
     caseStudySlug: "seven-cafe-chain",
   },
   {
@@ -227,7 +227,7 @@ export const USE_CASES: UseCase[] = [
     who: "cafe",
     problem: "Every price change means updating menus at every outlet by hand.",
     change: "Menus, pricing and promotions are managed from one dashboard, with bulk menu import.",
-    productSlug: "smart-cafe-platform",
+    productSlug: "sf-cafe",
   },
   {
     short: "Happy hour by hand",
@@ -235,7 +235,7 @@ export const USE_CASES: UseCase[] = [
     who: "cafe",
     problem: "Happy hours and combo deals are scribbled on a board and applied inconsistently.",
     change: "Dynamic pricing handles happy hours and combo deals automatically.",
-    productSlug: "smart-cafe-platform",
+    productSlug: "sf-cafe",
   },
   {
     short: "Nobody finds us",
@@ -243,7 +243,7 @@ export const USE_CASES: UseCase[] = [
     who: "cafe",
     problem: "Hungry people nearby don't know we exist.",
     change: "Location-based discovery lets customers find nearby cafés, browse the digital menu and order directly.",
-    productSlug: "smart-cafe-platform",
+    productSlug: "sf-cafe",
   },
   {
     short: "Cash with no trail",
@@ -251,7 +251,7 @@ export const USE_CASES: UseCase[] = [
     who: "cafe",
     problem: "Cash changes hands and nothing connects what was ordered to what was paid.",
     change: "Every transaction becomes a digital record connecting the order, the payment and the stock movement behind it.",
-    productSlug: "smart-cafe-platform",
+    productSlug: "sf-cafe",
     caseStudySlug: "seven-cafe-chain",
   },
   {
@@ -260,7 +260,7 @@ export const USE_CASES: UseCase[] = [
     who: "cafe",
     problem: "We guess which items to keep and which to drop.",
     change: "Sales analytics show exactly what sells, so menu decisions rest on real numbers.",
-    productSlug: "smart-cafe-platform",
+    productSlug: "sf-cafe",
     caseStudySlug: "seven-cafe-chain",
   },
   {
@@ -269,7 +269,7 @@ export const USE_CASES: UseCase[] = [
     who: "cafe",
     problem: "A customer complains and nobody can prove what was ordered.",
     change: "A full digital order history lets staff resolve complaints on the spot.",
-    productSlug: "smart-cafe-platform",
+    productSlug: "sf-cafe",
     caseStudySlug: "seven-cafe-chain",
   },
   {
@@ -278,7 +278,7 @@ export const USE_CASES: UseCase[] = [
     who: "employer",
     problem: "Attendance, leave and payroll live in three different tools.",
     change: "Biometric attendance, leave and payroll stay in sync, with statutory deductions handled for you and employees getting self-service access.",
-    productSlug: "smart-hrms-platform",
+    productSlug: "sf-hrms",
     matters: "The new labour codes, in force since 21 November 2025, introduced one definition of wages that feeds PF, gratuity and bonus.",
     blogSlug: "new-labour-codes-payroll-hr-checklist-india",
     blogLabel: "The new labour codes: a payroll and HR checklist",
@@ -289,7 +289,7 @@ export const USE_CASES: UseCase[] = [
     who: "employer",
     problem: "Every month we dread the PF, ESI, PT and TDS calculations.",
     change: "The payroll engine handles complex salary structures and statutory deductions (PF, ESI, PT, TDS), and generates salary slips and statutory returns with minimal manual effort.",
-    productSlug: "smart-hrms-platform",
+    productSlug: "sf-hrms",
     matters: "Under the new labour codes, fixed-term employees qualify for gratuity after one year instead of five.",
     blogSlug: "new-labour-codes-payroll-hr-checklist-india",
     blogLabel: "The new labour codes: a payroll and HR checklist",
@@ -300,7 +300,7 @@ export const USE_CASES: UseCase[] = [
     who: "employer",
     problem: "Attendance is a signature in a register that proves nothing.",
     change: "The platform integrates with biometric devices, RFID and access control systems, so attendance and leave flow straight into payroll.",
-    productSlug: "smart-hrms-platform",
+    productSlug: "sf-hrms",
   },
   {
     short: "Leave by email",
@@ -308,7 +308,7 @@ export const USE_CASES: UseCase[] = [
     who: "employer",
     problem: "Leave is approved over email and WhatsApp, and nobody trusts the balances.",
     change: "Leave is requested and approved in the system, and stays synchronised with attendance and payroll.",
-    productSlug: "smart-hrms-platform",
+    productSlug: "sf-hrms",
   },
   {
     short: "Resumes in inboxes",
@@ -316,7 +316,7 @@ export const USE_CASES: UseCase[] = [
     who: "employer",
     problem: "Hiring runs through inboxes and spreadsheets, and onboarding is a pile of forms.",
     change: "Recruitment and onboarding follow a workflow, so every candidate and new joiner is tracked in one place.",
-    productSlug: "smart-hrms-platform",
+    productSlug: "sf-hrms",
   },
   {
     short: "Appraisal season",
@@ -324,7 +324,7 @@ export const USE_CASES: UseCase[] = [
     who: "employer",
     problem: "Appraisals are a yearly scramble with no clear goals to measure against.",
     change: "Performance management with KRAs, KPIs and OKRs ties reviews to goals set during the year.",
-    productSlug: "smart-hrms-platform",
+    productSlug: "sf-hrms",
   },
   {
     short: "Where's my payslip?",
@@ -332,7 +332,7 @@ export const USE_CASES: UseCase[] = [
     who: "employer",
     problem: "HR spends days answering payslip and leave balance questions.",
     change: "An employee self-service portal lets staff see their own information without asking HR, and salary slips are generated by the payroll engine.",
-    productSlug: "smart-hrms-platform",
+    productSlug: "sf-hrms",
   },
   {
     short: "Many entities, one HR",
@@ -340,7 +340,7 @@ export const USE_CASES: UseCase[] = [
     who: "employer",
     problem: "We run several companies and branches, and each has its own HR files.",
     change: "A multi-tenant architecture supports multiple companies, branches and legal entities from one deployment, with role-based access and a full audit trail.",
-    productSlug: "smart-hrms-platform",
+    productSlug: "sf-hrms",
   },
   {
     short: "Scattered field data",
@@ -348,7 +348,7 @@ export const USE_CASES: UseCase[] = [
     who: "farm",
     problem: "Field data comes from sensors, satellites and notebooks that never meet.",
     change: "Soil, weather, satellite and field data land in one validated place, with alerts and recommendations built on top.",
-    productSlug: "smart-agriculture-platform",
+    productSlug: "sf-agriculture",
   },
   {
     short: "Irrigating by habit",
@@ -356,7 +356,7 @@ export const USE_CASES: UseCase[] = [
     who: "farm",
     problem: "We water and fertilise on routine, not on what the crop needs.",
     change: "An analytics engine applies machine learning to generate irrigation, fertilizer, planting and pest-risk recommendations.",
-    productSlug: "smart-agriculture-platform",
+    productSlug: "sf-agriculture",
   },
   {
     short: "Silent soil",
@@ -364,7 +364,7 @@ export const USE_CASES: UseCase[] = [
     who: "farm",
     problem: "Soil problems show up only after the crop has suffered.",
     change: "Soil health monitoring raises alerts from real-time sensor data, so problems are flagged early.",
-    productSlug: "smart-agriculture-platform",
+    productSlug: "sf-agriculture",
   },
   {
     short: "Carbon claims need proof",
@@ -372,7 +372,7 @@ export const USE_CASES: UseCase[] = [
     who: "farm",
     problem: "Carbon programmes ask for measurement, reporting and verification we can't produce.",
     change: "Carbon accounting and MRV (measurement, reporting and verification) reporting are built into the platform.",
-    productSlug: "smart-agriculture-platform",
+    productSlug: "sf-agriculture",
   },
   {
     short: "Blanket spraying",
@@ -380,7 +380,7 @@ export const USE_CASES: UseCase[] = [
     who: "farm",
     problem: "We spray the whole estate because we can't see which areas need it.",
     change: "Multispectral drones map vegetation health, and spray missions are planned around actual crop condition instead of blanket application.",
-    productSlug: "drone-tea-estate",
+    productSlug: "sf-drone",
   },
   {
     short: "Stress seen too late",
@@ -388,7 +388,7 @@ export const USE_CASES: UseCase[] = [
     who: "farm",
     problem: "By the time stress shows on the leaf, it is already spreading.",
     change: "Aerial health maps are intended to identify stressed zones before symptoms are visible.",
-    productSlug: "drone-tea-estate",
+    productSlug: "sf-drone",
   },
   {
     short: "Spraying steep slopes",
@@ -396,7 +396,7 @@ export const USE_CASES: UseCase[] = [
     who: "farm",
     problem: "Manual spraying on difficult terrain is slow, uneven and exposes workers to chemicals.",
     change: "GPS-guided drones carry out precision spraying, designed to reduce chemical waste and remove direct worker exposure during spraying.",
-    productSlug: "drone-tea-estate",
+    productSlug: "sf-drone",
   },
   {
     short: "Spray logs on paper",
@@ -404,7 +404,7 @@ export const USE_CASES: UseCase[] = [
     who: "farm",
     problem: "Spray records are kept on paper, if at all.",
     change: "Digital mission and compliance logs record every spray mission.",
-    productSlug: "drone-tea-estate",
+    productSlug: "sf-drone",
   },
   {
     short: "Drones without owning",
@@ -412,6 +412,6 @@ export const USE_CASES: UseCase[] = [
     who: "farm",
     problem: "Buying drones and training pilots is too big a bet for one estate.",
     change: "The service is subscription-based, so a trained field team handles aerial mapping, spraying and digital reporting without your own drone hardware.",
-    productSlug: "drone-tea-estate",
+    productSlug: "sf-drone",
   },
 ];

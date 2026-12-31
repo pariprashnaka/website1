@@ -67,7 +67,7 @@ const FAQ = (what: string): { q: string; a: string }[] => [
   { q: "What if we need something that is not listed?", a: "Tell us. We build with you, and Enterprise is shaped around how you work." },
 ];
 
-PRICING["sf-inventory-system"] = {
+PRICING["sf-inventory"] = {
   title: "Priced for the business you run today.", sub: "Start with one shop and move up as you add godowns, suppliers and branches.",
   plans: [
     { name: "Starter", price: 499, blurb: "For one shop getting its stock in order.", cta: "Get started", features: ["GST-compliant invoicing", "Real-time stock tracking", "Mobile-first, fast-tap sales", "Low-stock alerts", "Receivables and payables", "Role-based access"] },
@@ -76,7 +76,7 @@ PRICING["sf-inventory-system"] = {
   ],
   every: EVERY, faq: FAQ("products and stock"),
 };
-PRICING["smart-cafe-platform"] = {
+PRICING["sf-cafe"] = {
   title: "Priced for the café you run today.", sub: "Start with ordering and move up as your guests and outlets grow.",
   plans: [
     { name: "Starter", price: 799, blurb: "For a café taking its first online orders.", cta: "Get started", features: ["Online ordering: dine-in, takeaway, delivery", "Menu management", "Real-time order tracking", "Secure OTP login"] },
@@ -85,7 +85,7 @@ PRICING["smart-cafe-platform"] = {
   ],
   every: EVERY, faq: FAQ("menu and outlets"),
 };
-PRICING["smart-hrms-platform"] = {
+PRICING["sf-hrms"] = {
   title: "Priced for the team you run today.", sub: "Start with payroll and attendance, and add hiring and performance as the team grows.",
   plans: [
     { name: "Starter", price: 499, blurb: "For a small team getting payroll right.", cta: "Get started", features: ["Automated payroll and statutory compliance", "Biometric attendance and leave", "Employee self-service portal"] },
@@ -94,7 +94,7 @@ PRICING["smart-hrms-platform"] = {
   ],
   every: EVERY, faq: FAQ("team and payroll"),
 };
-PRICING["smart-agriculture-platform"] = {
+PRICING["sf-agriculture"] = {
   title: "Priced for the farm you run today.", sub: "Start with soil and weather, and add satellite views and advice as you grow.",
   plans: [
     { name: "Starter", price: 999, blurb: "For a farm starting with soil and weather.", cta: "Get started", features: ["Soil health monitoring and alerts", "Sensor and weather data in one place"] },
@@ -103,7 +103,7 @@ PRICING["smart-agriculture-platform"] = {
   ],
   every: EVERY, faq: FAQ("fields and sensors"),
 };
-PRICING["drone-tea-estate"] = {
+PRICING["sf-drone"] = {
   title: "Priced by the acre we fly.", sub: "Pay for the work done on your estate. We agree the schedule together before the first flight.",
   plans: [
     { name: "Survey", price: 120, unit: "acre", blurb: "To see how every block is doing.", cta: "Get a quote", features: ["Aerial crop health mapping", "Estate analytics dashboard", "Mission record for every flight"] },

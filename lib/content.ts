@@ -316,7 +316,7 @@ export type Product = {
 
 export const products: Product[] = [
   {
-    slug: 'sf-inventory-system',
+    slug: 'sf-inventory',
     tag: 'Retail & Trading',
     name: 'SF-Inventory System',
     pitch: 'A cloud-based inventory and billing platform for retail shops, trading businesses, and food & beverage operations. Track stock in real time, record sales, manage suppliers, generate GST-compliant invoices, and understand your business — from any device, anywhere.',
@@ -373,7 +373,7 @@ export const products: Product[] = [
     caseStudySlug: 'pathology-lab-machine-integration',
   },
   {
-    slug: "sfhms",
+    slug: "sf-hms",
     tag: "Hospitals & Clinics",
     name: "SF-Hospital Management System",
     pitch: "A cloud hospital and clinic management system. From WhatsApp appointment booking to consultation, prescription, lab, pharmacy and billing, doctors and staff work in one simple screen instead of juggling three systems.",
@@ -384,7 +384,7 @@ export const products: Product[] = [
     features: ["WhatsApp-first appointment booking with web fallback", "Fixed-slot scheduling with walk-in buffer and waitlist", "Patient registration with unique ID and full history", "OPD queue and consultation workflow", "Digital prescriptions with medicine autocomplete", "Prescription slip printing", "Lab orders linked to SF-LIMS", "Pharmacy POS and stock, linked to SF-Inventory System", "Separate consultation and pharmacy billing", "Follow-up reminders on WhatsApp with a direct booking link", "Role-based access for doctors, reception and pharmacy", "One screen for every role: doctors never switch systems"],
   },
   {
-    slug: "smart-cafe-platform",
+    slug: "sf-cafe",
     tag: "FoodTech",
     name: "SF-Café Platform",
     pitch: "A complete digital ordering and operations platform for cafés, cloud kitchens, and restaurant chains — customer app, web ordering, and a business dashboard, without depending on commission-based food aggregators.",
@@ -398,7 +398,7 @@ export const products: Product[] = [
     caseStudySlug: "seven-cafe-chain",
   },
   {
-    slug: "smart-hrms-platform",
+    slug: "sf-hrms",
     tag: "HR Tech",
     name: "SF-HRMS Platform",
     pitch: "A complete HR management system covering the full employee lifecycle — recruitment, attendance, payroll, compliance, and performance — in one integrated platform.",
@@ -411,7 +411,7 @@ export const products: Product[] = [
     screens: ["PayrollBreakdownCard", "AttendanceTodayCard", "WorkforceAnalyticsCard"],
   },
   {
-    slug: "smart-agriculture-platform",
+    slug: "sf-agriculture",
     tag: "AgriTech",
     name: "SF-Agriculture Platform",
     pitch: "A cloud-based digital agriculture platform combining IoT sensors, satellite imagery, weather intelligence, and AI into one system — built to scale from a single farm to a national agricultural programme.",
@@ -424,7 +424,7 @@ export const products: Product[] = [
     screens: ["DataSourcesStatusCard", "SoilHealthAlertCard", "ScaleStatCard"],
   },
   {
-    slug: "drone-tea-estate",
+    slug: "sf-drone",
     tag: "AgriTech",
     name: "SF-Drone Service",
     pitch: "Precision agriculture for tea estates, delivered as a managed service — aerial crop monitoring and precision spraying without buying drone hardware or building an in-house team.",

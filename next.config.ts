@@ -26,6 +26,24 @@ const securityHeaders = [
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  async redirects() {
+    const m: Record<string, string> = {
+      "sf-inventory-system": "sf-inventory",
+      sfhms: "sf-hms",
+      "smart-cafe-platform": "sf-cafe",
+      "smart-hrms-platform": "sf-hrms",
+      "smart-agriculture-platform": "sf-agriculture",
+      "drone-tea-estate": "sf-drone",
+    };
+    return Object.entries(m).flatMap(([o, n]) => [
+      { source: `/products/${o}`, destination: `/products/${n}`, permanent: true },
+      { source: `/v2/products/${o}`, destination: `/v2/products/${n}`, permanent: true },
+      { source: `/en/products/${o}`, destination: `/products/${n}`, permanent: true },
+      { source: `/products/${o}/:path*`, destination: `/products/${n}/:path*`, permanent: true },
+      { source: `/brochures/${o}-brochure.pdf`, destination: `/brochures/${n}-brochure.pdf`, permanent: true },
+      { source: `/brochures/${o}-cover.webp`, destination: `/brochures/${n}-cover.webp`, permanent: true },
+    ]);
+  },
   async headers() {
     const longCache = [{ key: "Cache-Control", value: "public, max-age=86400, stale-while-revalidate=604800" }];
     return [

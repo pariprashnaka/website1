@@ -91,7 +91,7 @@ export const BUSINESS_TYPES: Record<string, BType[]> = {
       ],
     },
   ],
-  "sf-inventory-system": [
+  "sf-inventory": [
     {
       slug: "retail-shop", label: "Retail shop", short: "Billing, stock and the day's profit",
       h1: "Inventory and billing for your shop.",
