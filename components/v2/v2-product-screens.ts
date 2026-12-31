@@ -16,12 +16,9 @@ export const PRODUCT_SCREENS: Record<string, Screen[]> = {
     { n: 6, title: "Profit & loss", caption: "Revenue, cost of goods, waste and net profit for any period." },
   ],
   "sf-lims": [
-    { n: 1, title: "Register", caption: "Patient, tests, sample IDs and payment on one screen." },
-    { n: 2, title: "Samples saved", caption: "Every tube gets its sample ID, marked received, with payment settled." },
-    { n: 3, title: "Today's work", caption: "What needs attention, what is running and what is waiting to print." },
-    { n: 4, title: "Enter results", caption: "Reference ranges and abnormal flags appear as values are typed.", tall: true },
-    { n: 5, title: "Approve & share", caption: "View, download, print or share the approved report on WhatsApp.", tall: true },
-    { n: 6, title: "Patient report", caption: "A clean, branded report with QR verification and the pathologist's sign-off." },
+    { n: 1, title: "New sample", caption: "Patient, tests, sample IDs and payment on one screen." },
+    { n: 2, title: "Today's work", caption: "What needs attention, what is running and what is waiting to print." },
+    { n: 3, title: "Patient report", caption: "A clean, branded report with QR verification and the pathologist's sign-off.", tall: true },
   ],
   "sf-hms": [
     { n: 1, title: "Inpatients", caption: "Who is admitted, in which bed and under which doctor, with live ward occupancy and today's tasks." },
