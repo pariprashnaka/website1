@@ -132,10 +132,10 @@ ${foot(6)}</section>
 
 <section class="pg dark end">${brand}
 <div class="kick" style="margin-top:20mm">Getting started</div>
-<h3 style="font-size:31pt;margin-top:3mm">Live in three months, <em>in three phases.</em></h3>
-<p class="lead" style="margin-top:2mm">We configure SF-HMS for your hospital and move you across in stages, so day-to-day work never stops.</p>
-<div class="ph"><div><em>Month 1</em><h5>The front desk</h5><p>Patient onboarding, billing, report dispatch, pharmacy stock and follow-up reminders.</p></div><div><em>Month 2</em><h5>The clinic</h5><p>OPD queue, prescriptions, lab, the scheduling engine, admissions and radiology.</p></div><div><em>Month 3</em><h5>The whole hospital</h5><p>Operation theatre, full ward management, campaigns, reports and analytics, and mobile.</p></div></div>
-<div class="chips dk" style="margin-top:9mm"><span>Cloud-based, nothing to install</span><span>Your data stays yours</span><span>Role-based access</span><span>Configured for your hospital</span></div>
+<h3 style="font-size:31pt;margin-top:3mm">Configured for your hospital, <em>not rebuilt.</em></h3>
+<p class="lead" style="margin-top:2mm">SF-HMS runs on one proven platform. Your hospital is set up around its own specialities, modules, slot rules and fee schedule, so you start from a working system, not a blank page.</p>
+<div class="ph"><div><em>Step 1</em><h5>We configure it</h5><p>Departments, doctors, fee schedule, slot rules and the modules you need.</p></div><div><em>Step 2</em><h5>Each role gets its screen</h5><p>Front desk, doctors, nurses, pharmacy and billing each land on their own workspace.</p></div><div><em>Step 3</em><h5>You go live</h5><p>Bookings, registration, wards and billing run from one screen, from day one.</p></div></div>
+<div class="chips dk" style="margin-top:9mm"><span>Cloud-based, nothing to install</span><span>Your data stays yours</span><span>Role-based access</span></div>
 <div class="inc"><div class="kick" style="margin-bottom:3mm">Included with every hospital</div><ul><li>WhatsApp-first appointment booking</li><li>Patient registration with a unique ID</li><li>Digital prescriptions and slip printing</li><li>Pharmacy POS and stock</li><li>Lab orders linked to SF-LIMS</li><li>Separate consultation and pharmacy bills</li><li>Follow-up reminders with a booking link</li><li>Audit logs and role-based access</li></ul></div>
 <div class="cta"><div><h6>See SF-HMS<br>working for your hospital.</h6></div><div>WhatsApp&nbsp; +91 95088 76846<br>info@systemfriendly.com<br>systemfriendly.com</div></div>
 <div class="pf" style="border-color:rgba(255,255,255,.18);color:#b9b0a4"><span>SF-Hospital Management System</span><span>systemfriendly.com</span><span>7 / 7</span></div></section>
